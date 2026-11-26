@@ -1,6 +1,6 @@
 <w>
   <split_item x="256" y="200" width="512" height="260" stretch="1" override="replace">
-    <texture>ui_drop_amount_split_bg</texture>
+    <texture>ui_sleep_wnd_new_bg</texture>
 
     <item_title x="0" y="16" width="512" height="24" complex_mode="1">
       <text font="ui_font_graffiti18" align="c">st_drop_amount_title</text>

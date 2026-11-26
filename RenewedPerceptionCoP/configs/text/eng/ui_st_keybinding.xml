@@ -237,4 +237,7 @@
 	<string id="kb_inv_unload_ruck">
 		<text>Unload all weapons in backpack</text>
 	</string>
+	<string id="kb_contacts">
+		<text>Contacts in PDA</text>
+	</string>
 </string_table>

@@ -108,18 +108,6 @@
 	<string id="pda_btn_quests_hint">
 		<text>Show Zone map and mission log</text>
 	</string>
-	<string id="pda_btn_ranking_hint">
-		<text>Show personal stats</text>
-	</string>
-	<string id="pda_calendar_hint">
-		<text>Open calendar</text>
-	</string>
-	<string id="pda_calendar_next_month_hint">
-		<text>Next month</text>
-	</string>
-	<string id="pda_calendar_prev_month_hint">
-		<text>Previous month</text>
-	</string>
 	<string id="pda_date_filter">
 		<text>Date filter</text>
 	</string>
@@ -189,9 +177,6 @@
 	<string id="pda_log_journal_events">
 		<text>Event log</text>
 	</string>
-	<string id="pda_log_pin_last_hint">
-		<text>Pin last contact to top</text>
-	</string>
 	<string id="pda_log_sort_newest_hint">
 		<text>Show latest lines at the top</text>
 	</string>
@@ -204,63 +189,6 @@
 	<string id="pda_missions_list_caption">
 		<text>Mission list</text>
 	</string>
-	<string id="pda_ranking_achievements">
-		<text>Achievements</text>
-	</string>
-	<string id="pda_ranking_favorite_weapon">
-		<text>Favorite weapon</text>
-	</string>
-	<string id="pda_ranking_mutant_killed">
-		<text>Most powerful mutant killed</text>
-	</string>
-	<string id="pda_ranking_valuable_artifact">
-		<text>Most valuable artifact found</text>
-	</string>
-	<string id="pda_stat_1">
-		<text>Zone time:</text>
-	</string>
-	<string id="pda_stat_10">
-		<text>Help to stalkers</text>
-	</string>
-	<string id="pda_stat_11">
-		<text>Headshot kills</text>
-	</string>
-	<string id="pda_stat_12">
-		<text>Player deaths</text>
-	</string>
-	<string id="pda_stat_13">
-		<text>Distance traveled</text>
-	</string>
-	<string id="pda_stat_2">
-		<text>Emissions survived:</text>
-	</string>
-	<string id="pda_stat_3">
-		<text>Missions completed:</text>
-	</string>
-	<string id="pda_stat_4">
-		<text>Mutants killed:</text>
-	</string>
-	<string id="pda_stat_5">
-		<text>Stalkers killed:</text>
-	</string>
-	<string id="pda_stat_6">
-		<text>Artifacts found:</text>
-	</string>
-	<string id="pda_stat_7">
-		<text>Stashes found:</text>
-	</string>
-	<string id="pda_stat_8">
-		<text>Money earned</text>
-	</string>
-	<string id="pda_stat_9">
-		<text>Money spent</text>
-	</string>
-	<string id="pda_stat_favorite_weapon">
-		<text>Favorite weapon</text>
-	</string>
-	<string id="pda_stat_mutant_killed">
-		<text>Most powerful mutant killed</text>
-	</string>
 	<string id="pda_tab_journal">
 		<text>Journal</text>
 	</string>
@@ -272,33 +200,6 @@
 	</string>
 	<string id="pda_tab_planner_hint">
 		<text>Zone map and missions</text>
-	</string>
-	<string id="pda_tab_statistics">
-		<text>Statistics</text>
-	</string>
-	<string id="pda_tab_statistics_hint">
-		<text>Personal stats and achievements</text>
-	</string>
-	<string id="pda_weekday_fri">
-		<text>Fr</text>
-	</string>
-	<string id="pda_weekday_mon">
-		<text>Mo</text>
-	</string>
-	<string id="pda_weekday_sat">
-		<text>Sa</text>
-	</string>
-	<string id="pda_weekday_sun">
-		<text>Su</text>
-	</string>
-	<string id="pda_weekday_thu">
-		<text>Th</text>
-	</string>
-	<string id="pda_weekday_tue">
-		<text>Tu</text>
-	</string>
-	<string id="pda_weekday_wed">
-		<text>We</text>
 	</string>
 	<string id="pripyat">
 		<text>Pripyat</text>
@@ -456,12 +357,6 @@
 	<string id="st_ui_pda_personal_spot_rmb">
 		<text>Personal spot. LMB: spot mode. RMB on spot: context menu.</text>
 	</string>
-	<string id="st_ui_pda_ranking_general">
-		<text>General</text>
-	</string>
-	<string id="st_ui_pda_ranking_valuable_artifact">
-		<text>Most valuable artifact found</text>
-	</string>
 	<string id="st_ui_pda_secret">
 		<text>Stash</text>
 	</string>
@@ -600,9 +495,6 @@
 	<string id="ui_pda_tabs">
 		<text>$$ACTION_UI_TAB_LEFT$$/$$ACTION_UI_TAB_RIGHT$$ Tabs</text>
 	</string>
-	<string id="ui_ranking_center_caption">
-		<text>Achievements</text>
-	</string>
 	<string id="ui_show_second_task_wnd">
 		<text>Show/Hide Missions</text>
 	</string>
@@ -632,5 +524,26 @@
 	</string>
 	<string id="zombied">
 		<text>Zombie</text>
+	</string>
+	<string id="pda_btn_contacts">
+		<text>Contacts</text>
+	</string>
+	<string id="pda_btn_contacts_hint">
+		<text>Show stalker contact list</text>
+	</string>
+	<string id="pda_tab_contacts">
+		<text>Contacts</text>
+	</string>
+	<string id="pda_tab_contacts_hint">
+		<text>Stalker contact list</text>
+	</string>
+	<string id="pda_tab_encyclopedia">
+		<text>Reference</text>
+	</string>
+	<string id="pda_tab_encyclopedia_hint">
+		<text>Reference information about the Zone</text>
+	</string>
+	<string id="pda_contacts_dossier">
+		<text>Dossier</text>
 	</string>
 </string_table>

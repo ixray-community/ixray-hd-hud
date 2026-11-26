@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<game_information_portions>
+	<info_portion id="hd_hud_ach_pioneer">
+		<article>hd_hud_ach_pioneer</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_mutant_hunter">
+		<article>hd_hud_ach_mutant_hunter</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_detective">
+		<article>hd_hud_ach_detective</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_one_of_the_lads">
+		<article>hd_hud_ach_one_of_the_lads</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_kingpin">
+		<article>hd_hud_ach_kingpin</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_herald_of_justice">
+		<article>hd_hud_ach_herald_of_justice</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_seeker">
+		<article>hd_hud_ach_seeker</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_battle_systems_master">
+		<article>hd_hud_ach_battle_systems_master</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_high_tech_master">
+		<article>hd_hud_ach_high_tech_master</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_skilled_stalker">
+		<article>hd_hud_ach_skilled_stalker</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_leader">
+		<article>hd_hud_ach_leader</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_diplomat">
+		<article>hd_hud_ach_diplomat</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_research_man">
+		<article>hd_hud_ach_research_man</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_friend_of_duty">
+		<article>hd_hud_ach_friend_of_duty</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_friend_of_freedom">
+		<article>hd_hud_ach_friend_of_freedom</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_balance_advocate">
+		<article>hd_hud_ach_balance_advocate</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_wealthy">
+		<article>hd_hud_ach_wealthy</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_keeper_of_secrets">
+		<article>hd_hud_ach_keeper_of_secrets</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_marked_by_zone">
+		<article>hd_hud_ach_marked_by_zone</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_information_dealer">
+		<article>hd_hud_ach_information_dealer</article>
+	</info_portion>
+	<info_portion id="hd_hud_ach_friend_of_stalkers">
+		<article>hd_hud_ach_friend_of_stalkers</article>
+	</info_portion>
+</game_information_portions>

@@ -1,0 +1,51 @@
+local CheckInterval = 3000
+local NextCheck = 0
+local Achievements = nil
+
+local function LoadAchievements()
+	Achievements = {}
+	local ini = ini_file("misc\\achievements.ltx")
+	if not ini or not ini:section_exist("achievements") then
+		return
+	end
+	for i = 0, ini:line_count("achievements") - 1 do
+		local _, id = ini:r_line("achievements", i, "", "")
+		if id and id ~= "" and ini:section_exist(id) and ini:line_exist(id, "functor") then
+			local functor = ini:r_string(id, "functor")
+			local module_name, function_name = string.match(functor, "^([%w_]+)%.([%w_]+)$")
+			if module_name then
+				table.insert(Achievements, {id = id, module_name = module_name, function_name = function_name})
+			end
+		end
+	end
+end
+
+local function IsGained(entry)
+	local module = _G[entry.module_name]
+	local check = module and module[entry.function_name]
+	if type(check) ~= "function" then
+		return false
+	end
+	local ok, result = pcall(check)
+	return ok and result == true
+end
+
+local function Update()
+	if not db.actor or time_global() < NextCheck then
+		return
+	end
+	NextCheck = time_global() + CheckInterval
+	if not Achievements then
+		LoadAchievements()
+	end
+	for _, entry in ipairs(Achievements) do
+		local info = "hd_hud_ach_" .. entry.id
+		if not has_alife_info(info) and IsGained(entry) then
+			db.actor:give_info_portion(info)
+		end
+	end
+end
+
+function on_game_start()
+	RegisterScriptCallback("actor_on_update", Update)
+end

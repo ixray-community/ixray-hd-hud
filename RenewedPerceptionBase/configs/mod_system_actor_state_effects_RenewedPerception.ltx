@@ -1,0 +1,72 @@
+[actor_state_effects]
+enabled				= true
+profiles			= actor_fx_fatigue, actor_fx_bleeding, actor_fx_radiation
+
+[actor_fx_fatigue]
+source				= power
+start				= 0.35
+full				= 0.0
+smooth				= true
+attack				= 1.5
+release				= 0.5
+shaders				= actor_fx_fatigue_tunnel
+sounds				= actor_fx_fatigue_breath
+
+[actor_fx_fatigue_tunnel]
+shader				= actor_fx_fatigue
+order				= 100
+param0				= 0.55, 0.32, 0.45, 0.30
+param1				= 0.035, 0.006, 0.25, 0.08
+
+[actor_fx_fatigue_breath]
+sound				= actor\breath_1
+start				= 0.3
+volume				= 0.0, 0.9
+freq				= 0.95, 1.05
+
+[actor_fx_bleeding]
+source				= bleeding
+start				= 0.02
+full				= 0.80
+curve_power			= 0.6
+attack				= 2.0
+release				= 0.6
+pulse_rate			= 1.0, 2.0
+shaders				= actor_fx_bleeding_vision
+sounds				= actor_fx_bleeding_heart
+replaces			= heavy_blood
+
+[actor_fx_bleeding_vision]
+shader				= actor_fx_bleeding
+order				= 105
+param0				= 0.42, 0.04, 0.035, 0.85
+param1				= 0.78, 0.45, 0.35, 0.08
+param2				= 3.00, 1.20, 0.65, 0.60
+param3				= 0.60, 0.18, 0.55, 0.00
+
+[actor_fx_bleeding_heart]
+sound				= affects\heartbeat
+start				= 0.15
+volume				= 0.0, 0.9
+freq				= 0.9, 1.35
+
+[actor_fx_radiation]
+source				= radiation_exposure
+start				= 0.0005
+full				= 0.02
+curve_power			= 0.6
+attack				= 2.5
+release				= 0.5
+shaders				= actor_fx_radiation_chamber
+flash				= geiger
+replaces			= zone_radiation
+
+[actor_fx_radiation_chamber]
+shader				= actor_fx_radiation
+order				= 110
+param0				= 0.70, 1.00, 0.78, 1.60
+param1				= 0.0015, 6.0, 1.5, 18.0
+param2				= 0.55, 3.00, 1.30, 0.35
+param3				= 0.45, 3.00, 0.72, 0.35
+param4				= 0.035, 24.0, 0.06, 0.00
+param5				= 0.10, 1.80, 0.15, 0.95

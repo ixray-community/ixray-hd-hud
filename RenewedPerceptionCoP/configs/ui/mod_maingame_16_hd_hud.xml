@@ -10,9 +10,10 @@
 	<indicator_bleeding override="remove"/>
 	<indicator_thirst override="remove"/>
 	<indicator_sleepiness override="remove"/>
+	<indicator_intoxication override="remove"/>
 
 	<indicator_stack_panel override="remove"/>
-	<indicator_stack_panel x="8" y="420" width="21" height="350" sp_align="bottom" spacing="6" override="add"/>
+	<indicator_stack_panel x="765" y="664" width="198" height="30" sp_align="right" spacing="6" override="add"/>
 	<indicator_starvation x="0" y="0" width="22" height="30" stretch="1" override="add"/>
 	<indicator_helmet_broken x="0" y="0" width="22" height="30" stretch="1" override="add"/>
 	<indicator_outfit_broken x="0" y="0" width="22" height="30" stretch="1" override="add"/>
@@ -22,6 +23,7 @@
 	<indicator_bleeding x="0" y="0" width="22" height="30" stretch="1" override="add"/>
 	<indicator_thirst x="0" y="0" width="22" height="30" stretch="1" override="add"/>
 	<indicator_sleepiness x="0" y="0" width="22" height="30" stretch="1" override="add"/>
+	<indicator_intoxication x="0" y="0" width="22" height="30" stretch="1" override="add"/>
 
 	<indicator_booster_psy override="remove"/>
 	<indicator_booster_radia override="remove"/>
@@ -32,8 +34,8 @@
 	<indicator_booster_power override="remove"/>
 	<indicator_booster_rad override="remove"/>
 
-	<indicator_booster_stack_panel x="670" y="575" width="300" height="28" sp_align="right" spacing="-10" override="add"/>
-	<indicator_booster_psy x="0" y="0" width="36" height="40" stretch="1"
+	<indicator_booster_stack_panel x="10" y="680" width="300" height="40" sp_align="left" spacing="-10" override="add"/>
+	<indicator_booster_psy x="0" y="0" width="40" height="40" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
 		<back x="0" y="0" width="26" height="36" stretch="1">
@@ -122,60 +124,60 @@
 
 	<quick_slots_panel override="remove"/>
 
-	<quick_slot0 x="880" y="620" width="30" height="36" stretch="1" override="replace">
-		<counter x="0" y="0" width="16" height="16" stretch="1">
+	<quick_slot0 x="10" y="725" width="28" height="34" stretch="1" override="replace">
+		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
-			<texture a="255">ui_rp_quick_slot_counter</texture>
+			<texture a="128">ui_rp_quick_slot_counter</texture>
 			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture>ui_rp_quick_slot_back</texture>
+			<texture a="0">ui_rp_quick_slot_back</texture>
 		</auto_frameline>
 	</quick_slot0>
 
-	<quick_slot1 x="915" y="620" width="30" height="36" stretch="1" override="replace">
-		<counter x="0" y="0" width="16" height="16" stretch="1">
+	<quick_slot1 x="44" y="725" width="28" height="34" stretch="1" override="replace">
+		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
-			<texture a="255">ui_rp_quick_slot_counter</texture>
+			<texture a="128">ui_rp_quick_slot_counter</texture>
 			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture>ui_rp_quick_slot_back</texture>
+			<texture a="0">ui_rp_quick_slot_back</texture>
 		</auto_frameline>
 	</quick_slot1>
 
-	<quick_slot2 x="950" y="620" width="30" height="36" stretch="1" override="replace">
-		<counter x="0" y="0" width="16" height="16" stretch="1">
+	<quick_slot2 x="78" y="725" width="28" height="34" stretch="1" override="replace">
+		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
-			<texture a="255">ui_rp_quick_slot_counter</texture>
+			<texture a="128">ui_rp_quick_slot_counter</texture>
 			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture>ui_rp_quick_slot_back</texture>
+			<texture a="0">ui_rp_quick_slot_back</texture>
 		</auto_frameline>
 	</quick_slot2>
 
-	<quick_slot3 x="985" y="620" width="30" height="36" stretch="1" override="replace">
-		<counter x="0" y="0" width="16" height="16" stretch="1">
+	<quick_slot3 x="112" y="725" width="28" height="34" stretch="1" override="replace">
+		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
-			<texture a="255">ui_rp_quick_slot_counter</texture>
+			<texture a="128">ui_rp_quick_slot_counter</texture>
 			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture a="255">ui_rp_quick_slot_back</texture>
+			<texture a="0">ui_rp_quick_slot_back</texture>
 		</auto_frameline>
 	</quick_slot3>
 
-	<quick_slot0_text x="892" y="644" width="17" height="13" override="replace">
+	<quick_slot0_text x="-89200" y="644" width="17" height="13" override="replace">
 		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_1</text>
 	</quick_slot0_text>
-	<quick_slot1_text x="926" y="644" width="17" height="13" override="replace">
+	<quick_slot1_text x="-926000" y="644" width="17" height="13" override="replace">
 		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_2</text>
 	</quick_slot1_text>
-	<quick_slot2_text x="961" y="644" width="17" height="13" override="replace">
+	<quick_slot2_text x="-96100" y="644" width="17" height="13" override="replace">
 		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_3</text>
 	</quick_slot2_text>
-	<quick_slot3_text x="996" y="644" width="17" height="13" override="replace">
+	<quick_slot3_text x="-99600" y="644" width="17" height="13" override="replace">
 		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_4</text>
 	</quick_slot3_text>
 
@@ -191,18 +193,18 @@
 		<indik_psi x="0" y="0" width="25" height="30" stretch="1" override="add"/>
 		<indik_acid x="0" y="0" width="25" height="30" stretch="1" override="add"/>
 
-		<back x="880.000" y="663.000" width="140.000" height="100.000" stretch="1" override="replace">
+		<back x="890" y="700" width="125" height="60" stretch="1" override="replace">
 			<texture a="255">ui_inGame2_Patroni_HUD_main_window</texture>
 		</back>
 
-		<progress_bar_health x="889" y="715" width="114.000" height="16.000" stretch="1" horz="1" min="0" max="1" pos="0"
+		<progress_bar_health x="911" y="738" width="95" height="16" stretch="1" horz="1" min="0" max="1" pos="0"
 			expression="floor(fltPlayerHealth * 55.0) / 55.0" override="replace">
 			<progress stretch="1">
-				<texture r="157" g="35" b="35">ui_inGame2_Patroni_HUD_red_bar</texture>
+				<texture r="161" g="76" b="66" gradient="h" gradient_r="242" gradient_g="110" gradient_b="82">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
 		</progress_bar_health>
 
-		<progress_bar_stamina x="889" y="734" width="114.000" height="11.000" stretch="1" horz="1" min="0" max="1" pos="0"
+		<progress_bar_stamina x="-88900" y="-73400" width="114.000" height="11.000" stretch="1" horz="1" min="0" max="1" pos="0"
 			expression="floor(fltPlayerPower * 55.0) / 55.0" override="replace">
 			<progress stretch="1">
 				<texture r="43" g="118" b="170">ui_inGame2_Patroni_HUD_blue_bar</texture>
@@ -213,12 +215,12 @@
 		<static_fmj_ammo override="remove"/>
 		<static_ap_ammo override="remove"/>
 
-		<static_ammo_adaptive x="910.000" y="670.000" width="72.000" height="36.000" separator="/" override="add">
+		<static_ammo_adaptive x="910.000" y="698" width="72.000" height="36.000" separator="/" override="add">
 			<clip_text x="-2" y="0" width="30" height="36">
-				<text complex_mode="0" font="font_oswald_semibold_40" r="201" g="198" b="198" a="255" align="r" vert_align="c"/>
+				<text complex_mode="0" font="font_oswald_semibold_40" r="233" g="229" b="214" a="255" align="r" vert_align="c"/>
 			</clip_text>
 			<total_text x="30" y="0" width="30" height="36">
-				<text complex_mode="0" font="font_oswald_18" r="201" g="198" b="198" a="200" align="l" vert_align="c"/>
+				<text complex_mode="0" font="font_oswald_18" r="233" g="229" b="214" a="128" align="l" vert_align="c"/>
 			</total_text>
 		</static_ammo_adaptive>
 <!--
@@ -234,12 +236,13 @@
 		</static_ammo_qualitative>
 -->
 
-		<static_wpn_icon x="990.000" y="682.000" width="45" height="24" align="c" alignment="c" stretch="1" 
+		<static_wpn_icon x="990.000" y="710" width="45" height="24" align="c" alignment="c" stretch="1" 
 						caliber="1" hud_group_catalog="hud_group_catalog.xml" override="replace">
 			<caliber_text x="-4" y="9" width="30" height="20" stretch="1">
-				<text font="font_oswald_20" align="r" vert_align="l" r="201" g="198" b="198"/>
+				<text font="font_oswald_18" align="r" vert_align="l" r="233" g="229" b="214" a="128"/>
 			</caliber_text>
 			<caliber_icon x="30" y="10" width="10" height="13" align="l" stretch="1">
+				<texture>ui_ammo_caliber_icon_regular</texture>
 				<svg icon="ui_ammo_caliber_icon_regular">ui_ammo_caliber_icon_regular_hud.svg</svg>
 				<svg icon="ui_ammo_caliber_icon_ap">ui_ammo_caliber_icon_ap_hud.svg</svg>
 				<svg icon="ui_ammo_caliber_icon_expansive">ui_ammo_caliber_icon_expansive_hud.svg</svg>
@@ -254,7 +257,7 @@
 			</caliber_text>
 		</static_wpn_icon>
 -->
-
+<!--
 		<static_fire_mode x="885" y="680" width="30" height="20" stretch="1" use_text_labels="1" override="replace">
 			<mode_label text="1" st="ui_fire_mode_single"/>
 			<mode_label text="A" st="ui_fire_mode_auto"/>
@@ -263,16 +266,14 @@
 			<mode_label text="3" st="ui_fire_mode_burst_3"/>
 			<text font="font_oswald_20" r="201" g="198" b="198" a="255" align="c" vert_align="c"/>
 		</static_fire_mode>
-
-<!--
-		<static_fire_mode x="902.000" y="694.000" width="14" height="17" stretch="1" use_icon="1" override="replace">
+-->
+		<static_fire_mode x="899" y="707" width="14" height="17" stretch="1" use_icon="1" override="replace">
 			<mode_mapping text="1" icon="ui_inGame2_icon_fmode_1"/>
 			<mode_mapping text="A" icon="ui_inGame2_icon_fmode_a"/>
 			<mode_mapping text="a" icon="ui_inGame2_icon_fmode_a"/>
 			<mode_mapping text="2" icon="ui_inGame2_icon_fmode_2"/>
 			<mode_mapping text="3" icon="ui_inGame2_icon_fmode_3"/>
 		</static_fire_mode>
--->
 
 		<contextual_display show_speed="4" hide_speed="3" hide_delay="2.5" health_threshold="0.002" override="add"/>
 	</hud_states>

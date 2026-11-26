@@ -1,64 +1,67 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
-	<string id="st_ui_group_hd_hud">
-		<text>HD Hud</text>
+	<string id="st_rp_options_title">
+		<text>Renewed Perception</text>
+	</string>
+	<string id="st_rp_options_addon">
+		<text>Renewed Perception</text>
 	</string>
 
-	<string id="st_ui_hud_show">
-		<text>Показывать HUD</text>
+	<string id="st_rp_group_general">
+		<text>Общие</text>
 	</string>
-	<string id="st_ui_hud_navigation_mode">
-		<text>Режим навигации</text>
+	<string id="st_rp_show_hud">
+		<text>Отображать HUD</text>
 	</string>
-	<string id="st_ui_hud_nav_compass">
-		<text>Компас</text>
+	<string id="st_rp_show_quick_slots">
+		<text>Панель быстрых слотов</text>
 	</string>
-	<string id="st_ui_hud_nav_minimap">
-		<text>Мини-карта</text>
-	</string>
-	<string id="st_ui_hud_show_navigation">
-		<text>Показывать навигацию</text>
-	</string>
-	<string id="st_ui_hud_show_minimap">
-		<text>Показывать навигацию</text>
-	</string>
-	<string id="st_ui_hud_use_compass_bar">
-		<text>Горизонтальный компас</text>
-	</string>
-
-	<string id="st_ui_hud_show_quick_slots">
-		<text>Показывать панель быстрых слотов</text>
-	</string>
-	
-		<string id="st_ui_hud_contextual_status">
+	<string id="st_rp_contextual_status">
 		<text>Контекстный виджет состояния</text>
 	</string>
-	
-<string id="st_ui_hud_inventory_sort_system">
+
+	<string id="st_rp_group_navigation">
+		<text>Навигация</text>
+	</string>
+	<string id="st_rp_navigation_mode">
+		<text>Режим навигации</text>
+	</string>
+	<string id="st_rp_nav_compass">
+		<text>Компас</text>
+	</string>
+	<string id="st_rp_nav_minimap">
+		<text>Мини-карта</text>
+	</string>
+	<string id="st_rp_show_navigation">
+		<text>Отображать навигацию</text>
+	</string>
+
+	<string id="st_rp_group_inventory">
+		<text>Инвентарь</text>
+	</string>
+	<string id="st_rp_inventory_sort_mode">
 		<text>Режим сортировки инвентаря</text>
 	</string>
-	<string id="st_ui_hud_inv_sort_categories">
+	<string id="st_rp_inv_sort_categories">
 		<text>По категориям</text>
 	</string>
-	<string id="st_ui_hud_inv_sort_ordering">
+	<string id="st_rp_inv_sort_ordering">
 		<text>По порядку</text>
 	</string>
-	<string id="st_ui_hud_inventory_grid">
+	<string id="st_rp_inventory_grid">
 		<text>Сетка инвентаря</text>
 	</string>
 
-
-	<string id="st_ui_group_crosshair">
+	<string id="st_rp_group_crosshair">
 		<text>Прицел</text>
 	</string>
-	
-	<string id="st_ui_hud_show_crosshair">
-		<text>Показывать перекрестие прицела</text>
+	<string id="st_rp_show_crosshair">
+		<text>Отображать прицел</text>
 	</string>
-	<string id="st_ui_hud_use_crosshair_point_mode">
-		<text>Точка прицела</text>
+	<string id="st_rp_crosshair_dot">
+		<text>Точечный прицел</text>
 	</string>
-	<string id="st_ui_hud_show_crosshair_target_distance">
-		<text>Показывать дистанцию до цели при прицеливании</text>
+	<string id="st_rp_crosshair_distance">
+		<text>Дистанция до цели при прицеливании</text>
 	</string>
 </string_table>

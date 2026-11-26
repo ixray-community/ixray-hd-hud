@@ -1,10 +1,13 @@
 <w>
     <file name="ui\ui_actor_compass_bar" scale="2">
-        <texture id="ui_inGame2_compass_bar_window" x="0" y="15" width="537" height="36" />
+        <texture id="ui_inGame2_compass_bar_window" x="0" y="0" width="454" height="102" />
         <texture id="ui_inGame2_compass_dial" x="0" y="64" width="1024" height="10" />
         <texture id="ui_inGame2_compass_cardinal_tick" x="26" y="632" width="8" height="8" />
         <texture id="ui_inGame2_compass_altitude_up" x="25" y="660" width="16" height="16" />
         <texture id="ui_inGame2_compass_altitude_down" x="55" y="660" width="16" height="16" />
-        <texture id="ui_inGame2_compass_motion_icon" x="0" y="122" width="520" height="134" />
+        <texture id="ui_inGame2_compass_motion_icon" x="0" y="102" width="454" height="102" />
+   </file>
+    <file name="ui\ui_compass_bar_scale">
+        <texture id="ui_RP2_compass_scale" x="0" y="0" width="4096" height="64" />
    </file>
 </w>

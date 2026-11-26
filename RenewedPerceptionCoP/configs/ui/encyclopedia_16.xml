@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<window>
+	<main_wnd x="0" y="0" width="1024" height="768"/>
+
+	<right_frame_window x="33" y="62" width="380" height="648">
+		<texture>ui_RP2_MidFrame</texture>
+		<auto_static x="2" y="3" width="370" height="30" stretch="1">
+			<texture a="128">ui_RP2_Header_Template</texture>
+		</auto_static>
+	</right_frame_window>
+
+	<right_frame_line x="2" y="3" width="370" height="30">
+		<title x="15" y="8" width="344" height="16">
+			<text font="font_roboto_16" r="36" g="39" b="40" a="255" align="l">pda_tab_encyclopedia</text>
+		</title>
+		<texture a="0">ui_RP2_top_back</texture>
+	</right_frame_line>
+
+	<tree_root_font font="font_roboto_16" r="214" g="223" b="232"/>
+	<tree_item_font font="font_roboto_16" r="193" g="201" b="209"/>
+
+	<idx_list x="3" y="33" width="374" height="612" item_height="24">
+		<font font="font_roboto_16" r="193" g="201" b="209"/>
+	</idx_list>
+
+	<a_static x="2500" y="-3" width="24" height="32" frames="16" duration="1000" columns="8" frame_width="32" frame_height="32" cyclic="1" autoplay="1" stretch="1">
+		<texture></texture>
+	</a_static>
+
+	<left_frame_window x="415" y="62" width="592" height="648">
+		<texture>ui_RP2_MidFrame</texture>
+		<auto_static x="2" y="3" width="582" height="30" stretch="1">
+			<texture a="128">ui_RP2_Header_Template</texture>
+		</auto_static>
+	</left_frame_window>
+
+	<left_frame_line x="2" y="3" width="582" height="30">
+		<title x="15" y="8" width="556" height="16">
+			<text font="font_roboto_16" r="36" g="39" b="40" a="255" align="l"></text>
+		</title>
+		<texture a="0">ui_RP2_top_back</texture>
+	</left_frame_line>
+
+	<article_header_static x="11" y="38" width="570" height="24">
+		<text font="font_roboto_16" r="214" g="223" b="232" a="255" align="l" vert_align="c"/>
+	</article_header_static>
+
+	<info_list x="8" y="64" width="581" height="581" item_height="15" right_ident="5" top_indent="0" scroll_profile="default">
+		<font font="font_roboto_16" r="193" g="201" b="209"/>
+	</info_list>
+</window>

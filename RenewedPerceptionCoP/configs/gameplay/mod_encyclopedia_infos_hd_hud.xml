@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<encyclopedia>
+	<article id="hd_hud_ach_pioneer" name="st_sp_achievement_1_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Pervootkrivatel</texture>
+		<text>st_sp_achievement_1_descr</text>
+	</article>
+	<article id="hd_hud_ach_mutant_hunter" name="st_sp_achievement_2_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Ohotnik_na_mutantov</texture>
+		<text>st_sp_achievement_2_descr</text>
+	</article>
+	<article id="hd_hud_ach_detective" name="st_sp_achievement_3_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Syshik</texture>
+		<text>st_sp_achievement_3_descr</text>
+	</article>
+	<article id="hd_hud_ach_one_of_the_lads" name="st_sp_achievement_4_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Svoy_paren</texture>
+		<text>st_sp_achievement_4_descr</text>
+	</article>
+	<article id="hd_hud_ach_kingpin" name="st_sp_achievement_5_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Avtoritet</texture>
+		<text>st_sp_achievement_5_descr</text>
+	</article>
+	<article id="hd_hud_ach_herald_of_justice" name="st_sp_achievement_6_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Gonets_pravosudiya</texture>
+		<text>st_sp_achievement_6_descr</text>
+	</article>
+	<article id="hd_hud_ach_seeker" name="st_sp_achievement_7_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Iskatel</texture>
+		<text>st_sp_achievement_7_descr</text>
+	</article>
+	<article id="hd_hud_ach_battle_systems_master" name="st_sp_achievement_8_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Master_boevih_sistem</texture>
+		<text>st_sp_achievement_8_descr</text>
+	</article>
+	<article id="hd_hud_ach_high_tech_master" name="st_sp_achievement_9_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Master_visokih_tehnologiy</texture>
+		<text>st_sp_achievement_9_descr</text>
+	</article>
+	<article id="hd_hud_ach_skilled_stalker" name="st_sp_achievement_10_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Opitniy_stalker</texture>
+		<text>st_sp_achievement_10_descr</text>
+	</article>
+	<article id="hd_hud_ach_leader" name="st_sp_achievement_11_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Lider</texture>
+		<text>st_sp_achievement_11_descr</text>
+	</article>
+	<article id="hd_hud_ach_diplomat" name="st_sp_achievement_12_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Diplomat</texture>
+		<text>st_sp_achievement_12_descr</text>
+	</article>
+	<article id="hd_hud_ach_research_man" name="st_sp_achievement_13_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Nauchniy_sotrudnik</texture>
+		<text>st_sp_achievement_13_descr</text>
+	</article>
+	<article id="hd_hud_ach_friend_of_duty" name="st_sp_achievement_14_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Drug_dolga</texture>
+		<text>st_sp_achievement_14_descr</text>
+	</article>
+	<article id="hd_hud_ach_friend_of_freedom" name="st_sp_achievement_15_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Drug_svobodi</texture>
+		<text>st_sp_achievement_15_descr</text>
+	</article>
+	<article id="hd_hud_ach_balance_advocate" name="st_sp_achievement_16_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Storonnik_ravnovesiya</texture>
+		<text>st_sp_achievement_16_descr</text>
+	</article>
+	<article id="hd_hud_ach_wealthy" name="st_sp_achievement_17_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Sostoyatelniy_Klient</texture>
+		<text>st_sp_achievement_17_descr</text>
+	</article>
+	<article id="hd_hud_ach_keeper_of_secrets" name="st_sp_achievement_18_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Hranitel_tayn</texture>
+		<text>st_sp_achievement_18_descr</text>
+	</article>
+	<article id="hd_hud_ach_marked_by_zone" name="st_sp_achievement_19_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Otmecheniy_zonoy</texture>
+		<text>st_sp_achievement_19_descr</text>
+	</article>
+	<article id="hd_hud_ach_information_dealer" name="st_sp_achievement_20_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Torgovets_informatsiey</texture>
+		<text>st_sp_achievement_20_descr</text>
+	</article>
+	<article id="hd_hud_ach_friend_of_stalkers" name="st_sp_achievement_21_name" group="pda_ency_grp_achievements">
+		<texture>ui_inGame2_Drug_stalkerov</texture>
+		<text>st_sp_achievement_21_descr</text>
+	</article>
+</encyclopedia>

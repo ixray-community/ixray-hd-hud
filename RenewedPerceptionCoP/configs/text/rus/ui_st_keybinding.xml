@@ -237,4 +237,7 @@
 	<string id="kb_inv_unload_ruck">
 		<text>Разрядить все оружие в рюкзаке</text>
 	</string>
+	<string id="kb_contacts">
+		<text>Контакты в КПК</text>
+	</string>
 </string_table>

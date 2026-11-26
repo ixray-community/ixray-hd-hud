@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding="windows-1251"?>
+<!-- CHARACTER INFO IN THE PDA CONTACT -->
+<window>
+	<name_static x="96" y="4" width="290" height="18">
+		<text x="0" y="0" font="font_rubik_18" r="230" g="232" b="232"/>
+	</name_static>
+
+	<!-- ICON -->
+	<icon_static x="10" y="6" width="75" height="71" stretch="1"/>
+
+	<community_caption x="96" y="24" width="68" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_community</text>
+	</community_caption>
+	<community_static x="168" y="24" width="220" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+	</community_static>
+
+	<reputation_caption x="96" y="38" width="68" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_reputation</text>
+	</reputation_caption>
+	<reputation_static x="168" y="38" width="220" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+	</reputation_static>
+
+	<relation_caption x="96" y="52" width="68" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_relation</text>
+	</relation_caption>
+	<relation_static x="168" y="52" width="220" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+	</relation_static>
+
+	<rank_caption x="96" y="66" width="68" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_rank</text>
+	</rank_caption>
+	<rank_static x="168" y="66" width="220" height="14">
+		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+	</rank_static>
+
+	<pda_char_auto_statics>
+		<auto_static x="10" y="81" width="380" height="1" stretch="1">
+			<texture r="120" g="128" b="132" a="90">ui_RP2_HorzDivide_back</texture>
+		</auto_static>
+	</pda_char_auto_statics>
+</window>
