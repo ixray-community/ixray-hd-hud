@@ -2,7 +2,7 @@
 	<main x="0" y="0" width="1024" height="768"/>
 	<background_static x="0" y="0" width="1024" height="768" stretch="1">
 		<texture>ui_RP2_back</texture>
-		<auto_frameline x="35" y="32" width="431" height="26" vertical="0">
+		<auto_frameline x="35" y="32" width="445" height="26" vertical="0">
 			<texture a="255">ui_RP2_top_back</texture>
 		</auto_frameline>
 		<auto_frameline  x="852" y="32" width="152" height="25" vertical="0">
@@ -50,7 +50,7 @@
 	<snd_open>device\pda\pda_open</snd_open>
 	<snd_close>device\pda\pda_close</snd_close>
 
-	<tab x="400" y="31" width="420" height="25">
+	<tab x="414" y="31" width="420" height="25">
 		<button x="52" y="0" width="110" height="25" id="eptTasks" hint="pda_tab_planner_hint" frame_mode="1">
 			<texture_e>ui_RP2_BtnTab_e</texture_e>
 			<texture_h>ui_RP2_BtnTab_h</texture_h>
