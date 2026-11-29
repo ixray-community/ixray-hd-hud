@@ -2,39 +2,36 @@
 	<main x="0" y="0" width="1024" height="768"/>
 	<background_static x="0" y="0" width="1024" height="768" stretch="1">
 		<texture>ui_RP2_back</texture>
-		<auto_framewindow x="37" y="37" width="962" height="695">
-			<texture>ui_RP2_MainFrame</texture>
-		</auto_framewindow>
-		<auto_frameline x="37" y="37" width="962" height="35" vertical="0">
+		<auto_frameline x="35" y="32" width="431" height="26" vertical="0">
 			<texture a="255">ui_RP2_top_back</texture>
 		</auto_frameline>
-		<auto_frameline x="37" y="697" width="962" height="35" vertical="0">
-			<texture a="255">ui_RP2_bottom_back</texture>
-		</auto_frameline>
-		<auto_frameline x="37" y="37" width="120" height="35" vertical="0">
+		<auto_frameline  x="852" y="32" width="152" height="25" vertical="0">
 			<texture a="255">ui_RP2_form_1</texture>
 		</auto_frameline>
+		<auto_frameline x="32.5" y="28.5" width="975" height="32" vertical="0">
+			<texture a="255">ui_RP2_top_frame</texture>
+		</auto_frameline>
+		<auto_frameline x="32.5" y="712" width="975" height="32" vertical="0">
+			<texture a="255">ui_RP2_bottom_frame</texture>
+		</auto_frameline>
+		<auto_framewindow x="30" y="23" width="980" height="725">
+			<texture>ui_RP2_MainFrame</texture>
+		</auto_framewindow>
 	</background_static>
 
-	<tab_backgrounds></tab_backgrounds>
+	<tab_backgrounds>
+	</tab_backgrounds>
 
-	<!-- Baked glass replaced by model_pda_screen glass layer (pda_glass.hlsli) -->
-	<!--
-	-->
-
-	<caption_location_static x="160" y="35.5" width="200" height="34">
-		<text font="font_rubik_16" align="l" x="0" y="12" r="214" g="223" b="232" a="150"/>
+	<caption_location_static x="50" y="25" width="200" height="32">
+		<text font="font_roboto_16" align="l" x="0" y="12" r="119" g="123" b="123" a="255"/>
 	</caption_location_static>
 
-	<caption_date_static x="45" y="35.5" width="100" height="34">
-		<text font="font_rubik_16" align="l" x="0" y="12" r="214" g="223" b="232" a="150"/>
+	<caption_date_static x="880" y="25.000" width="102" height="32">
+		<text font="font_roboto_16" align="r" x="0" y="12" r="119" g="123" b="123" a="255"/>
 	</caption_date_static>
 
-	<close_button x="937" y="37" width="50" height="35" hint="pda_btn_close" frame_mode="0">
-		<texture_e>ui_RP2_BtnClose</texture_e>
-		<texture_h>ui_RP2_BtnClose</texture_h>
-		<texture_t>ui_RP2_BtnClose</texture_t>
-		<texture_d>ui_RP2_BtnClose</texture_d>
+	<close_button x="-95500" y="-37000" width="40" height="36" hint="pda_btn_close" frame_mode="0">
+		<texture>ui_RP2_BtnClose</texture>
 	</close_button>
 
 	<hint_wnd x="0" y="0" width="210" height="120">
@@ -53,55 +50,55 @@
 	<snd_open>device\pda\pda_open</snd_open>
 	<snd_close>device\pda\pda_close</snd_close>
 
-	<tab x="480" y="35" width="480" height="40">
-		<button x="0" y="3" width="120" height="35" id="eptContacts" hint="pda_tab_contacts_hint" frame_mode="0">
-			<texture_e>ui_RP2_TaskBtn_e</texture_e>
-			<texture_h>ui_RP2_TaskBtn_h</texture_h>
-			<texture_t>ui_RP2_TaskBtn_t</texture_t>
-			<texture_d>ui_RP2_TaskBtn_e</texture_d>
-			<text align="c" vert_align="c" x="0" y="0" font="font_oswald_22">pda_tab_contacts</text>
+	<tab x="400" y="31" width="420" height="25">
+		<button x="52" y="0" width="110" height="25" id="eptTasks" hint="pda_tab_planner_hint" frame_mode="1">
+			<texture_e>ui_RP2_BtnTab_e</texture_e>
+			<texture_h>ui_RP2_BtnTab_h</texture_h>
+			<texture_t>ui_RP2_BtnTab_t</texture_t>
+			<texture_d>ui_RP2_BtnTab_d</texture_d>
+			<text align="c" vert_align="c" x="0" y="0" font="font_roboto_16">pda_tab_planner</text>
 			<text_color>
 				<e r="193" g="201" b="209" a="100"/>
-				<t r="214" g="223" b="232" a="255"/>
+				<t r="233" g="251" b="255" a="255"/>
 				<d r="122" g="135" b="148" a="255"/>
 				<h r="160" g="175" b="190" a="255"/>
 			</text_color>
 		</button>
-		<button x="115" y="3" width="120" height="35" id="eptTasks" hint="pda_tab_planner_hint" frame_mode="0">
-			<texture_e>ui_RP2_TaskBtn_e</texture_e>
-			<texture_h>ui_RP2_TaskBtn_h</texture_h>
-			<texture_t>ui_RP2_TaskBtn_t</texture_t>
-			<texture_d>ui_RP2_TaskBtn_e</texture_d>
-			<text align="c" vert_align="c" x="0" y="0" font="font_oswald_22">pda_tab_planner</text>
+		<button x="148" y="0" width="110" height="25" id="eptLogs" hint="pda_tab_journal_hint" frame_mode="1">
+			<texture_e>ui_RP2_BtnTab_e</texture_e>
+			<texture_h>ui_RP2_BtnTab_h</texture_h>
+			<texture_t>ui_RP2_BtnTab_t</texture_t>
+			<texture_d>ui_RP2_BtnTab_d</texture_d>
+			<text align="c" vert_align="c" x="0" y="0" font="font_roboto_16">pda_tab_journal</text>
 			<text_color>
 				<e r="193" g="201" b="209" a="100"/>
-				<t r="214" g="223" b="232" a="255"/>
+				<t r="233" g="251" b="255" a="255"/>
 				<d r="122" g="135" b="148" a="255"/>
 				<h r="160" g="175" b="190" a="255"/>
 			</text_color>
 		</button>
-		<button x="230" y="3" width="120" height="35" id="eptEncyclopedia" hint="pda_tab_encyclopedia_hint" frame_mode="0">
-			<texture_e>ui_RP2_TaskBtn_e</texture_e>
-			<texture_h>ui_RP2_TaskBtn_h</texture_h>
-			<texture_t>ui_RP2_TaskBtn_t</texture_t>
-			<texture_d>ui_RP2_TaskBtn_e</texture_d>
-			<text align="c" vert_align="c" x="0" y="0" font="font_oswald_22">pda_tab_encyclopedia</text>
+		<button x="244" y="0" width="110" height="25" id="eptContacts" hint="pda_tab_contacts_hint" frame_mode="1">
+			<texture_e>ui_RP2_BtnTab_e</texture_e>
+			<texture_h>ui_RP2_BtnTab_h</texture_h>
+			<texture_t>ui_RP2_BtnTab_t</texture_t>
+			<texture_d>ui_RP2_BtnTab_d</texture_d>
+			<text align="c" vert_align="c" x="0" y="0" font="font_roboto_16">pda_tab_contacts</text>
 			<text_color>
 				<e r="193" g="201" b="209" a="100"/>
-				<t r="214" g="223" b="232" a="255"/>
+				<t r="233" g="251" b="255" a="255"/>
 				<d r="122" g="135" b="148" a="255"/>
 				<h r="160" g="175" b="190" a="255"/>
 			</text_color>
 		</button>
-		<button x="345" y="3" width="120" height="35" id="eptLogs" hint="pda_tab_journal_hint" frame_mode="0">
-			<texture_e>ui_RP2_TaskBtn_e</texture_e>
-			<texture_h>ui_RP2_TaskBtn_h</texture_h>
-			<texture_t>ui_RP2_TaskBtn_t</texture_t>
-			<texture_d>ui_RP2_TaskBtn_e</texture_d>
-			<text align="c" vert_align="c" x="0" y="0" font="font_oswald_22">pda_tab_journal</text>
+		<button x="340.000" y="0" width="110" height="25" id="eptEncyclopedia" hint="pda_tab_encyclopedia_hint" frame_mode="1">
+			<texture_e>ui_RP2_BtnTab_e</texture_e>
+			<texture_h>ui_RP2_BtnTab_h</texture_h>
+			<texture_t>ui_RP2_BtnTab_t</texture_t>
+			<texture_d>ui_RP2_BtnTab_d</texture_d>
+			<text align="c" vert_align="c" x="0" y="0" font="font_roboto_16">pda_tab_encyclopedia</text>
 			<text_color>
 				<e r="193" g="201" b="209" a="100"/>
-				<t r="214" g="223" b="232" a="255"/>
+				<t r="233" g="251" b="255" a="255"/>
 				<d r="122" g="135" b="148" a="255"/>
 				<h r="160" g="175" b="190" a="255"/>
 			</text_color>

@@ -1,5 +1,5 @@
 name: RenewedPerception3DPDAGunslinger
-platform: disabled
+platform: cop
 depends:
   - RenewedPerceptionCoP
   - GunslingerModCop
