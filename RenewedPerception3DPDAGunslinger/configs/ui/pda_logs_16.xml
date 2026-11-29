@@ -57,7 +57,7 @@
         </logs_item>
     </logs_list_news>
 
-    <logs_list_dialogs x="3" y="3" width="636" height="642" item_height="35" top_indent="36"
+    <logs_list_dialogs x="3" y="3" width="636" height="642" item_height="35" top_indent="36" vert_interval="12"
         scroll_profile="pda_logs" always_show_scroll="1">
         <font font="letterica18" color="ui_4"/>
         <auto_static x="0" y="0" width="630" height="30" stretch="1">
@@ -73,17 +73,20 @@
             <texture>ui_RP2_Btn_Down</texture>
         </btn_talk_sort_newest>
 
-        <logs_item x="0" y="0" width="618" height="38">
-            <date_static x="65" y="1" width="120" height="14">
-                <text align="l" font="font_roboto_16" color="ui_3"/>
+        <logs_item x="0" y="0" width="618" height="52">
+            <date_static x="90" y="2" width="56" height="18">
+                <text align="l" font="font_roboto_16" r="120" g="130" b="140" a="255"/>
             </date_static>
-            <caption_static x="190" y="1" width="420" height="14">
-                <text align="l" font="font_roboto_16" color="ui_1"/>
+            <caption_static x="151" y="2" width="447" height="18">
+                <text align="l" font="font_roboto_16" r="230" g="200" b="130" a="255"/>
             </caption_static>
-            <text_static x="65" y="16" width="545" height="14" complex_mode="1">
-                <text align="l" font="font_roboto_16" color="ui_4"/>
+            <text_static x="90" y="24" width="500" height="18" complex_mode="1">
+                <text align="l" font="font_roboto_16" r="214" g="223" b="232" a="255"/>
             </text_static>
-            <image x="5" y="0" width="53" height="29" stretch="1"/>
+            <dialog_replica_line x="90" y="24" width="500" height="18" complex_mode="1">
+                <text align="l" font="font_roboto_16" r="214" g="223" b="232" a="255"/>
+            </dialog_replica_line>
+            <image x="10" y="2" width="65" height="46" stretch="1"/>
         </logs_item>
     </logs_list_dialogs>
 
