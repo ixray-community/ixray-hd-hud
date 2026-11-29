@@ -59,25 +59,25 @@
 		<empty x="17" y="48" width="556" height="20">
 			<text align="l" font="font_roboto_16" r="140" g="148" b="156">pda_ref_select</text>
 		</empty>
-		<subtitle x="367" y="42" width="210" height="22">
+		<subtitle x="357" y="42" width="220" height="22" complex_mode="1">
 			<text align="r" vert_align="c" font="font_roboto_16" r="214" g="223" b="232"/>
 		</subtitle>
-		<icon x="417" y="78" width="160" height="120" gap="8" stretch="1" keep_aspect="1" push_body="0" use_3d="1"/>
+		<icon x="397" y="78" width="180" height="120" gap="12" stretch="1" keep_aspect="1" push_body="0" use_3d="1" anchor="stats"/>
 		<body x="5" y="39" width="582" height="603" vert_interval="6" top_indent="2" scroll_profile="pda_logs" always_show_scroll="0"/>
 
-		<line_path x="12" y="0" width="340" height="22" complex_mode="1">
+		<line_path x="12" y="0" width="330" height="22" complex_mode="1">
 			<text align="l" vert_align="c" font="font_roboto_16" r="130" g="138" b="146"/>
 		</line_path>
-		<line_heading x="12" y="0" width="390" height="34" complex_mode="1">
+		<line_heading x="12" y="0" width="548" height="34" complex_mode="1">
 			<text align="l" vert_align="c" font="font_oswald_24" r="230" g="235" b="240"/>
 		</line_heading>
-		<line_text x="12" y="0" width="390" height="16" complex_mode="1">
+		<line_text x="12" y="0" width="548" height="16" complex_mode="1">
 			<text align="l" font="font_roboto_16" r="193" g="201" b="209"/>
 		</line_text>
-		<line_caption x="12" y="0" width="390" height="30">
+		<line_caption x="12" y="0" width="360" height="30">
 			<text align="l" vert_align="b" font="font_oswald_20" r="214" g="223" b="232"/>
 		</line_caption>
-		<line_stat x="24" y="0" width="378" height="18" complex_mode="1">
+		<line_stat x="24" y="0" width="348" height="18" complex_mode="1">
 			<text align="l" font="font_roboto_16" r="193" g="201" b="209"/>
 		</line_stat>
 	</details>
