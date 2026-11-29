@@ -4,7 +4,7 @@
 		<text>Intoxication</text>
 	</string>
 	<string id="st_ui_intoxication_sensor">
-		<text>Medication intoxication. Stacks from drugs and chemicals. Lowers stamina, and past a threshold weakens healing and damages health. Cleared by antidote, drinks, a medic, or over time.</text>
+		<text>Medication intoxication. Stacks from drugs, chemicals and energy drinks. Lowers stamina, and past a threshold weakens healing and damages health. Cleared by antidote, water, a medic, or over time.</text>
 	</string>
 	<string id="ui_inv_intoxication_clear">
 		<text>Clears intoxication</text>
