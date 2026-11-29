@@ -3,4 +3,676 @@
 	<string id="pda_ency_grp_achievements">
 		<text>Достижения</text>
 	</string>
+	<string id="pda_enc_index_caption">
+		<text>Разделы</text>
+	</string>
+	<string id="pda_enc_article_caption">
+		<text>Статья</text>
+	</string>
+	<string id="pda_ref_list_caption">
+		<text>Разделы</text>
+	</string>
+	<string id="pda_ref_empty">
+		<text>Справка пока пуста. Здесь появится всё, что вы найдёте и встретите в Зоне.</text>
+	</string>
+	<string id="pda_ref_select">
+		<text>Выберите статью.</text>
+	</string>
+	<string id="pda_ref_grp_artefacts">
+		<text>Артефакты</text>
+	</string>
+	<string id="pda_ref_grp_weapons">
+		<text>Оружие</text>
+	</string>
+	<string id="pda_ref_grp_outfits">
+		<text>Снаряжение</text>
+	</string>
+	<string id="pda_ref_grp_mutants">
+		<text>Мутанты</text>
+	</string>
+	<string id="pda_ref_price">
+		<text>Цена</text>
+	</string>
+	<string id="pda_ref_unit_money">
+		<text>RU</text>
+	</string>
+	<string id="pda_ref_unit_kg">
+		<text>кг</text>
+	</string>
+	<string id="pda_ref_stat_caliber">
+		<text>Калибр</text>
+	</string>
+	<string id="pda_ref_stat_damage">
+		<text>Урон</text>
+	</string>
+	<string id="pda_ref_stat_rpm">
+		<text>Скорострельность</text>
+	</string>
+	<string id="pda_ref_stat_magazine">
+		<text>Магазин</text>
+	</string>
+	<string id="pda_ref_stat_weight">
+		<text>Вес</text>
+	</string>
+	<string id="pda_ref_stat_belt">
+		<text>Слоты для артефактов</text>
+	</string>
+	<string id="pda_ref_mon_tushkano">
+		<text>Тушкан</text>
+	</string>
+	<string id="pda_ref_mon_tushkano_text">
+		<text>Мелкий грызун-мутант. В одиночку почти безвреден, но в стае нападает толпой и быстро изматывает.</text>
+	</string>
+	<string id="pda_ref_mon_flesh">
+		<text>Плоть</text>
+	</string>
+	<string id="pda_ref_mon_flesh_text">
+		<text>Мутировавшая свинья. Медлительна и неуклюжа, но может сбить с ног и затоптать.</text>
+	</string>
+	<string id="pda_ref_mon_dog">
+		<text>Слепой пёс</text>
+	</string>
+	<string id="pda_ref_mon_dog_text">
+		<text>Потерял зрение, но отлично ориентируется по нюху и слуху. Охотится стаями и окружает добычу.</text>
+	</string>
+	<string id="pda_ref_mon_boar">
+		<text>Кабан</text>
+	</string>
+	<string id="pda_ref_mon_boar_text">
+		<text>Крупный и выносливый мутант. Атакует с разбега и выдерживает много попаданий.</text>
+	</string>
+	<string id="pda_ref_mon_pseudodog">
+		<text>Псевдособака</text>
+	</string>
+	<string id="pda_ref_mon_pseudodog_text">
+		<text>Сильный и быстрый хищник. Часто водит за собой стаю слепых псов.</text>
+	</string>
+	<string id="pda_ref_mon_psy_dog">
+		<text>Пси-собака</text>
+	</string>
+	<string id="pda_ref_mon_psy_dog_text">
+		<text>Создаёт фантомные копии себя. Убейте настоящую, и копии исчезнут.</text>
+	</string>
+	<string id="pda_ref_mon_snork">
+		<text>Снорк</text>
+	</string>
+	<string id="pda_ref_mon_snork_text">
+		<text>Бывший человек в рваном противогазе. Передвигается на четвереньках и прыгает с большого расстояния.</text>
+	</string>
+	<string id="pda_ref_mon_bloodsucker">
+		<text>Кровосос</text>
+	</string>
+	<string id="pda_ref_mon_bloodsucker_text">
+		<text>Умеет становиться почти невидимым. Выдаёт себя тяжёлым дыханием и шорохом шагов.</text>
+	</string>
+	<string id="pda_ref_mon_poltergeist">
+		<text>Полтергейст</text>
+	</string>
+	<string id="pda_ref_mon_poltergeist_text">
+		<text>Невидимая аномальная сущность. Швыряет предметы, а огненная разновидность атакует пламенем.</text>
+	</string>
+	<string id="pda_ref_mon_controller">
+		<text>Контролёр</text>
+	</string>
+	<string id="pda_ref_mon_controller_text">
+		<text>Мутант с мощным пси-воздействием. Подавляет волю и бьёт по сознанию на расстоянии.</text>
+	</string>
+	<string id="pda_ref_mon_burer">
+		<text>Бюрер</text>
+	</string>
+	<string id="pda_ref_mon_burer_text">
+		<text>Телекинетик: вырывает оружие из рук, отбрасывает гранаты и закрывается силовым щитом.</text>
+	</string>
+	<string id="pda_ref_mon_chimera">
+		<text>Химера</text>
+	</string>
+	<string id="pda_ref_mon_chimera_text">
+		<text>Один из самых опасных хищников Зоны. Прыгает на огромные расстояния и наносит тяжёлые раны.</text>
+	</string>
+	<string id="pda_ref_mon_gigant">
+		<text>Псевдогигант</text>
+	</string>
+	<string id="pda_ref_mon_gigant_text">
+		<text>Огромный мутант. Удар о землю сбивает с ног всех вокруг.</text>
+	</string>
+	<string id="pda_enc_grp_ammo">
+		<text>Боеприпасы</text>
+	</string>
+	<string id="pda_enc_grp_helmets">
+		<text>Шлемы</text>
+	</string>
+	<string id="pda_enc_grp_medicine">
+		<text>Медицина и еда</text>
+	</string>
+	<string id="pda_enc_grp_devices">
+		<text>Детекторы</text>
+	</string>
+	<string id="pda_enc_grp_anomalies">
+		<text>Аномалии</text>
+	</string>
+	<string id="pda_enc_caption_stats">
+		<text>Характеристики</text>
+	</string>
+	<string id="pda_enc_caption_protection">
+		<text>Защита</text>
+	</string>
+	<string id="pda_enc_caption_effects">
+		<text>Эффекты</text>
+	</string>
+	<string id="pda_enc_caption_vulnerability">
+		<text>Получаемый урон</text>
+	</string>
+	<string id="pda_enc_stat_box">
+		<text>Патронов в пачке</text>
+	</string>
+	<string id="pda_enc_stat_k_hit">
+		<text>Множитель урона</text>
+	</string>
+	<string id="pda_enc_stat_k_ap">
+		<text>Бронебойность</text>
+	</string>
+	<string id="pda_enc_stat_pellets">
+		<text>Дробин в заряде</text>
+	</string>
+	<string id="pda_enc_stat_k_dist">
+		<text>Дальность</text>
+	</string>
+	<string id="pda_enc_stat_uses">
+		<text>Число применений</text>
+	</string>
+	<string id="pda_enc_stat_detect_radius">
+		<text>Радиус обнаружения</text>
+	</string>
+	<string id="pda_enc_unit_m">
+		<text>м</text>
+	</string>
+	<string id="pda_enc_stat_anomaly_power">
+		<text>Сила удара</text>
+	</string>
+	<string id="pda_enc_stat_anomaly_radius">
+		<text>Радиус действия</text>
+	</string>
+	<string id="pda_enc_anom_mbald">
+		<text>Трамплин</text>
+	</string>
+	<string id="pda_enc_anom_mbald_text">
+		<text>Гравитационная аномалия. Подбрасывает и бьёт о землю всё, что попадает в неё. Выдаёт себя дрожанием воздуха и опавшей листвой.</text>
+	</string>
+	<string id="pda_enc_anom_galan">
+		<text>Электра</text>
+	</string>
+	<string id="pda_enc_anom_galan_text">
+		<text>Электрическая аномалия. Бьёт разрядом всё, что приближается. Видна по голубым всполохам и треску.</text>
+	</string>
+	<string id="pda_enc_anom_mince">
+		<text>Воронка</text>
+	</string>
+	<string id="pda_enc_anom_mince_text">
+		<text>Гравитационная аномалия. Затягивает жертву к центру и разрывает. Самая смертоносная из гравитационных.</text>
+	</string>
+	<string id="pda_enc_anom_bfuzz">
+		<text>Жгучий пух</text>
+	</string>
+	<string id="pda_enc_anom_bfuzz_text">
+		<text>Свисающие с деревьев и стен нити, которые обжигают при касании. Опасна для тех, кто идёт напролом.</text>
+	</string>
+	<string id="pda_enc_anom_torrd">
+		<text>Жарка</text>
+	</string>
+	<string id="pda_enc_anom_torrd_text">
+		<text>Термическая аномалия. Выпускает столб огня, когда в неё кто-то входит.</text>
+	</string>
+	<string id="pda_enc_anom_radio">
+		<text>Радиационное пятно</text>
+	</string>
+	<string id="pda_enc_anom_radio_text">
+		<text>Участок с высоким радиационным фоном. Без защиты и антирада долго здесь не продержаться.</text>
+	</string>
+	<string id="pda_enc_grp_guide">
+		<text>Путеводитель по Зоне</text>
+	</string>
+	<string id="pda_enc_grp_places_zaton">
+		<text>Места: Затон</text>
+	</string>
+	<string id="pda_enc_grp_places_jupiter">
+		<text>Места: Юпитер</text>
+	</string>
+	<string id="pda_enc_grp_places_pripyat">
+		<text>Места: Припять</text>
+	</string>
+	<string id="pda_enc_grp_characters">
+		<text>Персонажи</text>
+	</string>
+	<string id="pda_enc_grp_factions">
+		<text>Группировки</text>
+	</string>
+	<string id="pda_enc_ach_earned">
+		<text>Достижение получено</text>
+	</string>
+	<string id="pda_enc_region_zaton">
+		<text>Затон</text>
+	</string>
+	<string id="pda_enc_region_jupiter">
+		<text>Окрестности «Юпитера»</text>
+	</string>
+	<string id="pda_enc_region_pripyat">
+		<text>Припять</text>
+	</string>
+	<string id="pda_enc_guide_zone">
+		<text>Зона</text>
+	</string>
+	<string id="pda_enc_guide_zone_text">
+		<text>Аномальная область вокруг Чернобыльской АЭС, образовавшаяся после второго взрыва 2006 года. Аномалии, мутанты и выбросы делают её смертельно опасной, а артефакты — притягательной.</text>
+	</string>
+	<string id="pda_enc_guide_survival">
+		<text>Основы выживания</text>
+	</string>
+	<string id="pda_enc_guide_survival_text">
+		<text>Следи за кровотечением и радиацией: бинты и аптечки останавливают первое, антирад — второе. Не забывай о еде и сне. Тяжёлый рюкзак быстро выматывает, поэтому лишнее лучше оставлять в личном ящике.\nПеред вылазкой проверь патроны, состояние оружия и защиту костюма.</text>
+	</string>
+	<string id="pda_enc_guide_emission">
+		<text>Выброс</text>
+	</string>
+	<string id="pda_enc_guide_emission_text">
+		<text>Выброс аномальной энергии из центра Зоны. Небо краснеет, начинается сильный гул. Единственное спасение — надёжное укрытие: корабль, бункер, подземелье или крепкое здание. Оставшийся под открытым небом погибает. После выброса аномалии заново порождают артефакты.</text>
+	</string>
+	<string id="pda_enc_guide_psi">
+		<text>Пси-воздействие</text>
+	</string>
+	<string id="pda_enc_guide_psi_text">
+		<text>Излучение, которое бьёт по разуму: мутнеет зрение, появляются голоса и видения. Его порождают некоторые мутанты и установки Зоны. Помогают костюмы с пси-защитой и препараты, но лучший способ — быстро уйти из зоны поражения.</text>
+	</string>
+	<string id="pda_enc_guide_radiation">
+		<text>Радиация</text>
+	</string>
+	<string id="pda_enc_guide_radiation_text">
+		<text>Невидимые заражённые участки и многие артефакты накапливают в организме дозу. Счётчик в КПК предупреждает об опасности. Выводить радиацию помогают антирад, водка и некоторые артефакты.</text>
+	</string>
+	<string id="pda_enc_guide_anomalies">
+		<text>Аномалии</text>
+	</string>
+	<string id="pda_enc_guide_anomalies_text">
+		<text>Участки пространства с нарушенными физическими законами. Их выдают искажения воздуха, электрические разряды или едкий туман. Брошенный болт помогает проверить путь. Внутри крупных аномалий рождаются артефакты.</text>
+	</string>
+	<string id="pda_enc_guide_artefacts">
+		<text>Артефакты</text>
+	</string>
+	<string id="pda_enc_guide_artefacts_text">
+		<text>Порождения аномалий с необычными свойствами. Носятся в контейнерах на поясе: чем лучше костюм, тем больше ячеек. Почти каждый артефакт что-то даёт и что-то отнимает, поэтому набор стоит подбирать под задачу.</text>
+	</string>
+	<string id="pda_enc_guide_detectors">
+		<text>Детекторы</text>
+	</string>
+	<string id="pda_enc_guide_detectors_text">
+		<text>Без детектора артефакт не увидеть. «Отклик» лишь сообщает о близости находки, «Медведь» показывает направление, «Велес» выводит положение на экран, а «Сварог» улавливает самые редкие образцы и аномалии.</text>
+	</string>
+	<string id="pda_enc_guide_mutants">
+		<text>Мутанты</text>
+	</string>
+	<string id="pda_enc_guide_mutants_text">
+		<text>Существа, изменённые Зоной. Стайные хищники берут числом, крупные звери — силой, а самые опасные действуют на разум или прячутся. Для каждого противника стоит подбирать дистанцию, оружие и патроны.</text>
+	</string>
+	<string id="pda_enc_guide_upgrades">
+		<text>Ремонт и модернизация</text>
+	</string>
+	<string id="pda_enc_guide_upgrades_text">
+		<text>Техники чинят оружие и костюмы и устанавливают улучшения. Сложные доработки открываются после того, как мастер получит наборы инструментов — для простой, тонкой и калибровочной работы.</text>
+	</string>
+	<string id="pda_enc_guide_travel">
+		<text>Переходы</text>
+	</string>
+	<string id="pda_enc_guide_travel_text">
+		<text>Между районами ведут проводники: они знают безопасные тропы и берут плату за услугу. Проводник также может быстро отвести к известным местам внутри района.</text>
+	</string>
+	<string id="pda_enc_place_skadovsk_text">
+		<text>Выброшенный на мель сухогруз, ставший главным убежищем сталкеров Затона. Здесь бар, торговля, мастерская и надёжное укрытие от выброса.</text>
+	</string>
+	<string id="pda_enc_place_sawmill_text">
+		<text>Заброшенная лесопилка. Среди штабелей и цехов часто бродят зомбированные.</text>
+	</string>
+	<string id="pda_enc_place_forestry_text">
+		<text>Старое лесничество — удобное место для встреч, поэтому здесь нередко сходятся интересы сталкеров и бандитов.</text>
+	</string>
+	<string id="pda_enc_place_swamp_text">
+		<text>Низина с вязкой водой и туманом. Идти лучше по твёрдым участкам и не терять бдительности.</text>
+	</string>
+	<string id="pda_enc_place_emerald_text">
+		<text>Заброшенное место, где хозяйничают крупные хищники. Сюда приходят охотники за опасной добычей.</text>
+	</string>
+	<string id="pda_enc_place_shevchenko_text">
+		<text>Застрявшее судно посреди высохшего русла. Рядом удобно устраивать засады, и бандиты этим пользуются.</text>
+	</string>
+	<string id="pda_enc_place_dredger_text">
+		<text>Брошенный земснаряд, облюбованный небольшой группой сталкеров.</text>
+	</string>
+	<string id="pda_enc_place_cranes_text">
+		<text>Ржавые портовые краны у бывших причалов. Открытое место с хорошим обзором.</text>
+	</string>
+	<string id="pda_enc_place_waste_station_text">
+		<text>Станция переработки отходов с запутанными постройками. Хорошая позиция для хорошо вооружённого отряда.</text>
+	</string>
+	<string id="pda_enc_place_circle_text">
+		<text>Бывший научный комплекс. Тёмные помещения выбрали своим логовом кровососы.</text>
+	</string>
+	<string id="pda_enc_place_burnt_farm_text">
+		<text>Выгоревший хутор: обугленные стены и тишина, которой не стоит доверять.</text>
+	</string>
+	<string id="pda_enc_place_barge_text">
+		<text>Старая баржа вдали от лагерей. Здесь живёт отшельник со своими собаками.</text>
+	</string>
+	<string id="pda_enc_place_gas_station_text">
+		<text>Заброшенная заправка у дороги. Среди руин можно встретить как мутантов, так и сомнительных личностей.</text>
+	</string>
+	<string id="pda_enc_place_bridge_text">
+		<text>Разрушенный мост — приметный ориентир, возле которого часто держатся мутанты.</text>
+	</string>
+	<string id="pda_enc_place_plateau_text">
+		<text>Возвышенность на юге Затона. Открытая местность, где охотятся снорки.</text>
+	</string>
+	<string id="pda_enc_place_substation_text">
+		<text>Цеха у подстанции. Крепкие стены привлекают вооружённые отряды.</text>
+	</string>
+	<string id="pda_enc_place_claw_text">
+		<text>Крупное аномальное образование. Среди опасных участков можно найти артефакты.</text>
+	</string>
+	<string id="pda_enc_place_cauldron_text">
+		<text>Аномальное поле в низине, привлекающее искателей артефактов.</text>
+	</string>
+	<string id="pda_enc_place_scar_text">
+		<text>Аномалия, разрезающая местность. Заходить в неё стоит только с детектором.</text>
+	</string>
+	<string id="pda_enc_place_iron_forest_text">
+		<text>Лес металлических конструкций, наполненный электрическими разрядами.</text>
+	</string>
+	<string id="pda_enc_place_circus_text">
+		<text>Аномалия, в которой предметы кружатся словно по арене. Будь готов к полтергейсту.</text>
+	</string>
+	<string id="pda_enc_place_pine_oak_text">
+		<text>Приметная аномальная роща, где часто рыщут собаки.</text>
+	</string>
+	<string id="pda_enc_place_yanov_text">
+		<text>Железнодорожная станция — главный лагерь района. Под одной крышей уживаются сталкеры, «Долг» и «Свобода»; есть бар, техник и медик.</text>
+	</string>
+	<string id="pda_enc_place_scientists_text">
+		<text>Мобильная лаборатория учёных. Здесь покупают образцы, дают задания и помогают снаряжением.</text>
+	</string>
+	<string id="pda_enc_place_kopachi_text">
+		<text>Заброшенная деревня. Среди домов часто разворачиваются перестрелки и бродят зомбированные.</text>
+	</string>
+	<string id="pda_enc_place_cement_text">
+		<text>Старые производственные корпуса цементного завода, где в изобилии водятся тушканы.</text>
+	</string>
+	<string id="pda_enc_place_quarry_text">
+		<text>Карьер с крутыми склонами. Место поисков и случайных встреч.</text>
+	</string>
+	<string id="pda_enc_place_plant_text">
+		<text>Громадный комплекс завода «Юпитер», давшего имя всему району.</text>
+	</string>
+	<string id="pda_enc_place_containers_text">
+		<text>Склад контейнеров, удобный для тех, кто не хочет лишних глаз.</text>
+	</string>
+	<string id="pda_enc_place_checkpoint_text">
+		<text>Контрольно-пропускной пункт, занятый бандитами.</text>
+	</string>
+	<string id="pda_enc_place_volkhov_text">
+		<text>Позиции зенитного комплекса. Техника давно мертва, а мутанты — нет.</text>
+	</string>
+	<string id="pda_enc_place_cooling_tower_text">
+		<text>Заметная издалека градирня и руины вокруг неё.</text>
+	</string>
+	<string id="pda_enc_place_halt_text">
+		<text>Маленький полустанок у путей, где ищут привала самые разные люди.</text>
+	</string>
+	<string id="pda_enc_place_parking_text">
+		<text>Площадка с брошенной техникой.</text>
+	</string>
+	<string id="pda_enc_place_vent_text">
+		<text>Вентиляционный комплекс — логово крупного хищника. Соваться без хорошего оружия опасно.</text>
+	</string>
+	<string id="pda_enc_place_tunnel_text">
+		<text>Тёмный туннель, где обитают бюреры.</text>
+	</string>
+	<string id="pda_enc_place_grove_text">
+		<text>Роща, изменённая аномальной активностью. Здесь растёт необычное растение.</text>
+	</string>
+	<string id="pda_enc_place_ash_heap_text">
+		<text>Крупная огненная аномалия, интересующая учёных.</text>
+	</string>
+	<string id="pda_enc_place_fens_text">
+		<text>Аномальное болото с едкими испарениями.</text>
+	</string>
+	<string id="pda_enc_place_bitumen_text">
+		<text>Участок с вязким битумом и аномалиями, где держатся снорки.</text>
+	</string>
+	<string id="pda_enc_place_laundry_text">
+		<text>Прачечная, превращённая в опорную базу военных — главное безопасное место в городе.</text>
+	</string>
+	<string id="pda_enc_place_kindergarten_text">
+		<text>Детский сад с гнетущей тишиной. Здесь замечали полтергейстов.</text>
+	</string>
+	<string id="pda_enc_place_prometheus_text">
+		<text>Кинотеатр и окружающая площадь в центре города. Открытое пространство простреливается со всех сторон.</text>
+	</string>
+	<string id="pda_enc_place_hospital_text">
+		<text>Городской госпиталь, где засели фанатики «Монолита».</text>
+	</string>
+	<string id="pda_enc_place_books_text">
+		<text>Здание книжного магазина, за которое ведутся бои с «Монолитом».</text>
+	</string>
+	<string id="pda_enc_place_grocery_text">
+		<text>Пустой гастроном на одной из центральных улиц.</text>
+	</string>
+	<string id="pda_enc_place_school_text">
+		<text>Старая школа. Тесные классы и коридоры, в которых любят прятаться снорки.</text>
+	</string>
+	<string id="pda_enc_place_old_service_text">
+		<text>Старый комбинат бытового обслуживания, где обосновался бюрер.</text>
+	</string>
+	<string id="pda_enc_place_department_store_text">
+		<text>Универмаг, ставший домом для стай мелких и средних хищников.</text>
+	</string>
+	<string id="pda_enc_place_jubilee_text">
+		<text>Многоэтажный комбинат «Юбилейный». Каждый этаж приходится брать с боем.</text>
+	</string>
+	<string id="pda_enc_place_dormitory_text">
+		<text>Общежитие, вокруг которого сталкиваются военные и наёмники.</text>
+	</string>
+	<string id="pda_enc_place_river_port_text">
+		<text>Речной порт с удобными позициями для снайперов «Монолита».</text>
+	</string>
+	<string id="pda_enc_place_vine_text">
+		<text>Аномалия с причудливыми сплетениями, скрывающая артефакты.</text>
+	</string>
+	<string id="pda_enc_place_volcano_text">
+		<text>Огненная аномалия прямо среди городских кварталов.</text>
+	</string>
+	<string id="pda_enc_char_degtyarev_text">
+		<text>Майор СБУ, отправленный в Зону расследовать крушения вертолётов операции «Фарватер». Действует под видом сталкера.</text>
+	</string>
+	<string id="pda_enc_char_beard_text">
+		<text>Хозяин бара на «Скадовске» и торговец. Держит порядок на корабле и знает, что творится на Затоне.</text>
+	</string>
+	<string id="pda_enc_char_kardan_text">
+		<text>Техник «Скадовска». Руки золотые, но не прочь выпить. С хорошими инструментами берётся за сложные доработки.</text>
+	</string>
+	<string id="pda_enc_char_nimble_text">
+		<text>Сталкер, способный достать редкое снаряжение, если готовы платить и ждать.</text>
+	</string>
+	<string id="pda_enc_char_owl_text">
+		<text>Торгует тем, что в Зоне ценится не меньше патронов, — сведениями.</text>
+	</string>
+	<string id="pda_enc_char_tremor_text">
+		<text>Лекарь Затона. Поможет раненому и даст медицинский совет.</text>
+	</string>
+	<string id="pda_enc_char_sultan_text">
+		<text>Главарь бандитов на Затоне, мечтающий прибрать к рукам «Скадовск».</text>
+	</string>
+	<string id="pda_enc_char_noah_text">
+		<text>Чудаковатый отшельник со старой баржи. Живёт с собаками и готовится к большому бедствию.</text>
+	</string>
+	<string id="pda_enc_char_pilot_text">
+		<text>Проводник, знающий дороги между районами.</text>
+	</string>
+	<string id="pda_enc_char_gonta_text">
+		<text>Опытный охотник на мутантов и командир небольшой артели.</text>
+	</string>
+	<string id="pda_enc_char_morgan_text">
+		<text>Долговец, приторговывающий имуществом группировки на стороне.</text>
+	</string>
+	<string id="pda_enc_char_snag_text">
+		<text>Скользкий тип, наводки которого часто пахнут подставой.</text>
+	</string>
+	<string id="pda_enc_char_hawaiian_text">
+		<text>Бармен и торговец «Янова», радушно встречающий гостей станции.</text>
+	</string>
+	<string id="pda_enc_char_nitro_text">
+		<text>Техник «Янова», изобретательный и увлекающийся. Из подручных деталей соберёт что угодно.</text>
+	</string>
+	<string id="pda_enc_char_loki_text">
+		<text>Командир отряда «Свободы» на «Янове».</text>
+	</string>
+	<string id="pda_enc_char_shulga_text">
+		<text>Подполковник, возглавляющий отряд «Долга» на «Янове».</text>
+	</string>
+	<string id="pda_enc_char_yar_text">
+		<text>Немолодой боец «Свободы», осторожный и обстоятельный.</text>
+	</string>
+	<string id="pda_enc_char_ozersky_text">
+		<text>Биохимик научной экспедиции. Изучает образцы из аномалий и тел существ Зоны.</text>
+	</string>
+	<string id="pda_enc_char_hermann_text">
+		<text>Физик экспедиции, занятый измерениями аномальной активности.</text>
+	</string>
+	<string id="pda_enc_char_novikov_text">
+		<text>Техник научного бункера, отвечающий за приборы и снаряжение.</text>
+	</string>
+	<string id="pda_enc_char_vano_text">
+		<text>Весёлый и честный сталкер, угодивший в долги к бандитам. Надёжный товарищ.</text>
+	</string>
+	<string id="pda_enc_char_zulus_text">
+		<text>Ветеран с тяжёлым пулемётом. Молчалив, но в трудном походе незаменим.</text>
+	</string>
+	<string id="pda_enc_char_sokolov_text">
+		<text>Лейтенант, переживший крушение вертолёта во время операции «Фарватер».</text>
+	</string>
+	<string id="pda_enc_char_kovalsky_text">
+		<text>Полковник, командующий уцелевшими военными в Припяти.</text>
+	</string>
+	<string id="pda_enc_char_rogovets_text">
+		<text>Военный медик отряда, оставшегося в городе.</text>
+	</string>
+	<string id="pda_enc_char_strelok_text">
+		<text>Легендарный сталкер, побывавший в самом сердце Зоны и знающий о ней больше других.</text>
+	</string>
+	<string id="pda_enc_faction_stalker">
+		<text>Одиночки</text>
+	</string>
+	<string id="pda_enc_faction_stalker_text">
+		<text>Вольные сталкеры, не связанные присягой. Живут добычей артефактов и заказами, держатся своих лагерей.</text>
+	</string>
+	<string id="pda_enc_faction_dolg">
+		<text>«Долг»</text>
+	</string>
+	<string id="pda_enc_faction_dolg_text">
+		<text>Военизированная группировка, считающая Зону угрозой, которую нужно сдерживать. Ценят дисциплину.</text>
+	</string>
+	<string id="pda_enc_faction_freedom">
+		<text>«Свобода»</text>
+	</string>
+	<string id="pda_enc_faction_freedom_text">
+		<text>Группировка, выступающая за открытый доступ к Зоне. Вольные порядки и давняя вражда с «Долгом».</text>
+	</string>
+	<string id="pda_enc_faction_bandit">
+		<text>Бандиты</text>
+	</string>
+	<string id="pda_enc_faction_bandit_text">
+		<text>Те, кто предпочитает отбирать добытое другими. Опасны группой и из засады.</text>
+	</string>
+	<string id="pda_enc_faction_army">
+		<text>Военные</text>
+	</string>
+	<string id="pda_enc_faction_army_text">
+		<text>Армейские подразделения. После провала операции «Фарватер» уцелевшие закрепились в Припяти.</text>
+	</string>
+	<string id="pda_enc_faction_ecolog">
+		<text>Учёные</text>
+	</string>
+	<string id="pda_enc_faction_ecolog_text">
+		<text>Исследователи Зоны. Платят за образцы и данные, нуждаются в охране.</text>
+	</string>
+	<string id="pda_enc_faction_killer">
+		<text>Наёмники</text>
+	</string>
+	<string id="pda_enc_faction_killer_text">
+		<text>Профессионалы, работающие на неизвестных заказчиков. Хорошо вооружены и немногословны.</text>
+	</string>
+	<string id="pda_enc_faction_monolith">
+		<text>«Монолит»</text>
+	</string>
+	<string id="pda_enc_faction_monolith_text">
+		<text>Фанатики, охраняющие центр Зоны. Дерутся до конца и не идут на переговоры.</text>
+	</string>
+	<string id="pda_enc_faction_zombied">
+		<text>Зомбированные</text>
+	</string>
+	<string id="pda_enc_faction_zombied_text">
+		<text>Люди, лишившиеся рассудка под пси-воздействием. Бродят с оружием и стреляют во всё живое.</text>
+	</string>
+	<string id="pda_enc_tip_sm_tushk">
+		<text>Тактика: дробовик и движение. Не позволяй стае окружить себя.</text>
+	</string>
+	<string id="pda_enc_tip_sm_flesh">
+		<text>Тактика: держись в стороне от прямого разбега, патроны можно экономить.</text>
+	</string>
+	<string id="pda_enc_tip_sm_dog_s">
+		<text>Тактика: прижмись к стене или забирайся повыше и отстреливай по одной.</text>
+	</string>
+	<string id="pda_enc_tip_sm_boarw">
+		<text>Тактика: в последний момент уходи вбок и стреляй вдогонку.</text>
+	</string>
+	<string id="pda_enc_tip_sm_p_dog">
+		<text>Тактика: не жалей дроби, подпуская на короткую дистанцию.</text>
+	</string>
+	<string id="pda_enc_tip_sm_dog_p">
+		<text>Тактика: ищи настоящего зверя — призраки исчезают после его гибели.</text>
+	</string>
+	<string id="pda_enc_tip_sm_snork">
+		<text>Тактика: следи за прыжком и встречай очередью в момент приземления.</text>
+	</string>
+	<string id="pda_enc_tip_sm_blood">
+		<text>Тактика: слушай дыхание, смотри на искажения воздуха, держи спину прикрытой.</text>
+	</string>
+	<string id="pda_enc_tip_sm_poltr">
+		<text>Тактика: стреляй в источник движения и укрывайся от летящих предметов.</text>
+	</string>
+	<string id="pda_enc_tip_sm_contr">
+		<text>Тактика: прерывай зрительный контакт за укрытиями и сближайся рывками.</text>
+	</string>
+	<string id="pda_enc_tip_sm_burer">
+		<text>Тактика: стреляй, когда щит снят, и следи за своим оружием.</text>
+	</string>
+	<string id="pda_enc_tip_sm_chims">
+		<text>Тактика: мощное оружие, постоянное движение и препятствия между вами.</text>
+	</string>
+	<string id="pda_enc_tip_sm_giant">
+		<text>Тактика: заберись туда, куда он не дотянется, и стреляй с дистанции.</text>
+	</string>
+	<string id="pda_enc_tip_zs_mbald">
+		<text>Совет: обходи стороной и ориентируйся по брошенным болтам.</text>
+	</string>
+	<string id="pda_enc_tip_zs_galan">
+		<text>Совет: проходи между разрядами, дождавшись паузы.</text>
+	</string>
+	<string id="pda_enc_tip_zs_mince">
+		<text>Совет: при первом притяжении сразу отступай назад.</text>
+	</string>
+	<string id="pda_enc_tip_zs_bfuzz">
+		<text>Совет: поможет костюм с химической защитой и аптечка наготове.</text>
+	</string>
+	<string id="pda_enc_tip_zs_torrd">
+		<text>Совет: не задерживайся рядом и следи за вспышками.</text>
+	</string>
+	<string id="pda_enc_tip_zs_radio">
+		<text>Совет: следи за счётчиком и принимай антирад после выхода.</text>
+	</string>
 </string_table>

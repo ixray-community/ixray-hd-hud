@@ -1,0 +1,150 @@
+local CheckInterval = 2000
+local PlaceDistanceSqr = 60 * 60
+local MeetDistanceSqr = 7 * 7
+local SightDistanceSqr = 15 * 15
+local NextCheck = 0
+
+local Places = {
+	{info = "hd_hud_place_skadovsk", smart = "zat_stalker_base_smart"},
+	{info = "hd_hud_place_sawmill", smart = "zat_b104_zombied"},
+	{info = "hd_hud_place_forestry", smart = "zat_b5_smart_terrain"},
+	{info = "hd_hud_place_swamp", smart = "zat_b101"},
+	{info = "hd_hud_place_emerald", smart = "zat_b106_smart_terrain"},
+	{info = "hd_hud_place_shevchenko", smart = "zat_b7"},
+	{info = "hd_hud_place_dredger", smart = "zat_b14_smart_terrain"},
+	{info = "hd_hud_place_cranes", smart = "zat_b52"},
+	{info = "hd_hud_place_waste_station", smart = "zat_b40_smart_terrain"},
+	{info = "hd_hud_place_circle", smart = "zat_b38"},
+	{info = "hd_hud_place_burnt_farm", smart = "zat_b20_smart_terrain"},
+	{info = "hd_hud_place_barge", smart = "zat_b18"},
+	{info = "hd_hud_place_gas_station", smart = "zat_b33"},
+	{info = "hd_hud_place_bridge", smart = "zat_b12"},
+	{info = "hd_hud_place_plateau", smart = "zat_b28"},
+	{info = "hd_hud_place_substation", smart = "zat_b103_merc_smart"},
+	{info = "hd_hud_place_claw", smart = "zat_b55"},
+	{info = "hd_hud_place_cauldron", smart = "zat_b53"},
+	{info = "hd_hud_place_scar", smart = "zat_b54"},
+	{info = "hd_hud_place_iron_forest", smart = "zat_b100"},
+	{info = "hd_hud_place_circus", smart = "zat_b56"},
+	{info = "hd_hud_place_pine_oak", smart = "zat_b39"},
+	{info = "hd_hud_place_yanov", smart = "jup_a6"},
+	{info = "hd_hud_place_scientists", smart = "jup_b41"},
+	{info = "hd_hud_place_kopachi", smart = "jup_b19"},
+	{info = "hd_hud_place_cement", smart = "jup_b200"},
+	{info = "hd_hud_place_quarry", smart = "jup_b25"},
+	{info = "hd_hud_place_plant", smart = "jup_a9"},
+	{info = "hd_hud_place_containers", smart = "jup_a12"},
+	{info = "hd_hud_place_checkpoint", smart = "jup_a10_smart_terrain"},
+	{info = "hd_hud_place_volkhov", smart = "jup_b205_smart_terrain"},
+	{info = "hd_hud_place_cooling_tower", smart = "jup_b46"},
+	{info = "hd_hud_place_halt", smart = "jup_b202"},
+	{info = "hd_hud_place_parking", smart = "jup_b32"},
+	{info = "hd_hud_place_vent", smart = "jup_b212"},
+	{info = "hd_hud_place_tunnel", smart = "jup_b208"},
+	{info = "hd_hud_place_grove", smart = "jup_b206"},
+	{info = "hd_hud_place_ash_heap", smart = "jup_b1"},
+	{info = "hd_hud_place_fens", smart = "jup_b211"},
+	{info = "hd_hud_place_bitumen", smart = "jup_b209"},
+	{info = "hd_hud_place_laundry", smart = "pri_a16"},
+	{info = "hd_hud_place_kindergarten", smart = "pri_a25_smart_terrain"},
+	{info = "hd_hud_place_prometheus", smart = "pri_a28_base"},
+	{info = "hd_hud_place_hospital", smart = "pri_a17"},
+	{info = "hd_hud_place_books", smart = "pri_a18_smart_terrain"},
+	{info = "hd_hud_place_grocery", smart = "pri_a21_smart_terrain"},
+	{info = "hd_hud_place_school", smart = "pri_b301"},
+	{info = "hd_hud_place_old_service", smart = "pri_b303"},
+	{info = "hd_hud_place_department_store", smart = "pri_b304"},
+	{info = "hd_hud_place_jubilee", smart = "pri_b306"},
+	{info = "hd_hud_place_dormitory", smart = "pri_b35_mercs"},
+	{info = "hd_hud_place_river_port", smart = "pri_b36_smart_terrain"},
+	{info = "hd_hud_place_vine", smart = "pri_b302"},
+	{info = "hd_hud_place_volcano", smart = "pri_b307"},
+}
+
+local Characters = {
+	["zat_a2_stalker_barmen"] = "hd_hud_char_beard",
+	["zat_a2_stalker_mechanic"] = "hd_hud_char_kardan",
+	["zat_a2_stalker_nimble"] = "hd_hud_char_nimble",
+	["zat_b30_owl_stalker_trader"] = "hd_hud_char_owl",
+	["zat_b22_stalker_medic"] = "hd_hud_char_tremor",
+	["zat_b7_bandit_boss_sultan"] = "hd_hud_char_sultan",
+	["zat_b18_noah"] = "hd_hud_char_noah", ["zat_b20_noah_teleport"] = "hd_hud_char_noah",
+	["zat_b215_stalker_guide"] = "hd_hud_char_pilot",
+	["zat_b106_stalker_gonta"] = "hd_hud_char_gonta", ["jup_b6_stalker_gonta"] = "hd_hud_char_gonta",
+	["zat_b7_duty_illicit_dealer"] = "hd_hud_char_morgan",
+	["zat_b33_stalker_snag"] = "hd_hud_char_snag", ["jup_b202_stalker_snag"] = "hd_hud_char_snag",
+	["jup_a6_stalker_barmen"] = "hd_hud_char_hawaiian",
+	["jup_b217_stalker_tech"] = "hd_hud_char_nitro", ["jup_b219_stalker_tech"] = "hd_hud_char_nitro",
+	["jup_a6_freedom_leader"] = "hd_hud_char_loki",
+	["jup_a6_duty_leader"] = "hd_hud_char_shulga",
+	["jup_b19_freedom_yar"] = "hd_hud_char_yar",
+	["jup_b6_scientist_biochemist"] = "hd_hud_char_ozersky",
+	["jup_b6_scientist_nuclear_physicist"] = "hd_hud_char_hermann",
+	["jup_b6_scientist_tech"] = "hd_hud_char_novikov",
+	["jup_a10_stalker_vano"] = "hd_hud_char_vano", ["jup_b218_vano_in_suit"] = "hd_hud_char_vano", ["jup_b219_vano"] = "hd_hud_char_vano", ["pri_a15_vano"] = "hd_hud_char_vano",
+	["jup_b15_zulus"] = "hd_hud_char_zulus", ["jup_b219_zulus"] = "hd_hud_char_zulus", ["pri_a15_zulus"] = "hd_hud_char_zulus",
+	["pri_a15_sokolov"] = "hd_hud_char_sokolov", ["pri_a15_sokolov_sci"] = "hd_hud_char_sokolov", ["pri_a15_sokolov_sci_head"] = "hd_hud_char_sokolov",
+	["pri_a17_military_colonel_kovalski"] = "hd_hud_char_kovalsky",
+	["pri_a25_army_medic"] = "hd_hud_char_rogovets",
+	["pri_b305_strelok"] = "hd_hud_char_strelok",
+}
+
+local Factions = {
+	["stalker"] = "hd_hud_faction_stalker",
+	["dolg"] = "hd_hud_faction_dolg",
+	["freedom"] = "hd_hud_faction_freedom",
+	["bandit"] = "hd_hud_faction_bandit",
+	["army"] = "hd_hud_faction_army",
+	["ecolog"] = "hd_hud_faction_ecolog",
+	["killer"] = "hd_hud_faction_killer",
+	["monolith"] = "hd_hud_faction_monolith",
+	["zombied"] = "hd_hud_faction_zombied",
+}
+
+local function Discover(info)
+	if info and not has_alife_info(info) then
+		db.actor:give_info_portion(info)
+	end
+end
+
+local function CheckPlaces()
+	local board = sim_board.get_sim_board()
+	local position = db.actor:position()
+	local level_name = level.name()
+	for _, place in ipairs(Places) do
+		local smart = board.smarts_by_names[place.smart]
+		if smart and smart.smart_level == level_name and position:distance_to_sqr(smart.position) <= PlaceDistanceSqr then
+			Discover(place.info)
+		end
+	end
+end
+
+local function CheckPeople()
+	local position = db.actor:position()
+	for _, storage in pairs(db.storage) do
+		local npc = storage.object
+		if npc and npc:id() ~= db.actor:id() and IsStalker(npc) and npc:alive() then
+			local distance = position:distance_to_sqr(npc:position())
+			if distance <= MeetDistanceSqr then
+				Discover(Characters[npc:profile_name()])
+			end
+			if distance <= SightDistanceSqr then
+				Discover(Factions[npc:character_community()])
+			end
+		end
+	end
+end
+
+local function Update()
+	if not db.actor or time_global() < NextCheck then
+		return
+	end
+	NextCheck = time_global() + CheckInterval
+	CheckPlaces()
+	CheckPeople()
+end
+
+function on_game_start()
+	NextCheck = 0
+	RegisterScriptCallback("actor_on_update", Update)
+end

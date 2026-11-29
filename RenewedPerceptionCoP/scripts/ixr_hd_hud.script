@@ -10,6 +10,7 @@ this.crosshair_ready = false
 
 function on_game_start()
 	hd_hud_achievement_articles.on_game_start()
+	hd_hud_encyclopedia_discovery.on_game_start()
 	SetOptionTitle("st_rp_options_title")
 	SetOptionAddonName("st_rp_options_addon")
 	SetOptionScriptVersion("1.1")

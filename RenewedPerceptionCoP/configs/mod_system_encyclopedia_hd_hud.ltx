@@ -1,0 +1,1047 @@
+[encyclopedia_catalog]
+sections    = guide, achievements, places_zaton, places_jupiter, places_pripyat, characters, factions, weapons, ammo, outfits, helmets, artefacts, medicine, devices, mutants, anomalies
+color_label = 255,140,140,140
+color_value = 255,220,220,220
+color_good  = 255,110,210,110
+color_bad   = 255,225,95,85
+
+[encyclopedia_section.guide]
+caption = pda_enc_grp_guide
+source  = list
+unlock  = always
+sort    = config
+list    = guide_zone, guide_survival, guide_emission, guide_psi, guide_radiation, guide_anomalies, guide_artefacts, guide_detectors, guide_mutants, guide_upgrades, guide_travel
+
+[encyclopedia_section.achievements]
+caption = pda_ency_grp_achievements
+source  = list
+unlock  = always
+sort    = config
+list    = ach_pioneer, ach_mutant_hunter, ach_detective, ach_one_of_the_lads, ach_kingpin, ach_herald_of_justice, ach_seeker, ach_battle_systems_master, ach_high_tech_master, ach_skilled_stalker, ach_leader, ach_diplomat, ach_research_man, ach_friend_of_duty, ach_friend_of_freedom, ach_balance_advocate, ach_wealthy, ach_keeper_of_secrets, ach_marked_by_zone, ach_information_dealer, ach_friend_of_stalkers
+
+[encyclopedia_section.places_zaton]
+caption = pda_enc_grp_places_zaton
+source  = list
+unlock  = always
+sort    = config
+list    = place_skadovsk, place_sawmill, place_forestry, place_swamp, place_emerald, place_shevchenko, place_dredger, place_cranes, place_waste_station, place_circle, place_burnt_farm, place_barge, place_gas_station, place_bridge, place_plateau, place_substation, place_claw, place_cauldron, place_scar, place_iron_forest, place_circus, place_pine_oak
+
+[encyclopedia_section.places_jupiter]
+caption = pda_enc_grp_places_jupiter
+source  = list
+unlock  = always
+sort    = config
+list    = place_yanov, place_scientists, place_kopachi, place_cement, place_quarry, place_plant, place_containers, place_checkpoint, place_volkhov, place_cooling_tower, place_halt, place_parking, place_vent, place_tunnel, place_grove, place_ash_heap, place_fens, place_bitumen
+
+[encyclopedia_section.places_pripyat]
+caption = pda_enc_grp_places_pripyat
+source  = list
+unlock  = always
+sort    = config
+list    = place_laundry, place_kindergarten, place_prometheus, place_hospital, place_books, place_grocery, place_school, place_old_service, place_department_store, place_jubilee, place_dormitory, place_river_port, place_vine, place_volcano
+
+[encyclopedia_section.characters]
+caption = pda_enc_grp_characters
+source  = list
+unlock  = always
+sort    = config
+list    = char_degtyarev, char_beard, char_kardan, char_nimble, char_owl, char_tremor, char_sultan, char_noah, char_pilot, char_gonta, char_morgan, char_snag, char_hawaiian, char_nitro, char_loki, char_shulga, char_yar, char_ozersky, char_hermann, char_novikov, char_vano, char_zulus, char_sokolov, char_kovalsky, char_rogovets, char_strelok
+
+[encyclopedia_section.factions]
+caption = pda_enc_grp_factions
+source  = list
+unlock  = always
+sort    = config
+list    = faction_stalker, faction_dolg, faction_freedom, faction_bandit, faction_army, faction_ecolog, faction_killer, faction_monolith, faction_zombied
+
+[encyclopedia_section.weapons]
+caption = pda_ref_grp_weapons
+classes = WP_*
+exclude = wpn_binoc, wpn_knife
+scheme  = weapon
+
+[encyclopedia_section.ammo]
+caption = pda_enc_grp_ammo
+classes = AMMO, AMMO_S, S_VOG25, S_OG7B, S_M209
+scheme  = ammo
+
+[encyclopedia_section.outfits]
+caption = pda_ref_grp_outfits
+classes = E_STLK
+scheme  = outfit
+
+[encyclopedia_section.helmets]
+caption = pda_enc_grp_helmets
+classes = E_HLMET
+scheme  = outfit
+
+[encyclopedia_section.artefacts]
+caption = pda_ref_grp_artefacts
+classes = ARTEFACT, SCRPTART
+scheme  = artefact
+
+[encyclopedia_section.medicine]
+caption = pda_enc_grp_medicine
+classes = II_MEDKI, II_BANDG, II_ANTIR, II_FOOD, II_BOTTL, S_FOOD
+scheme  = eatable
+
+[encyclopedia_section.devices]
+caption = pda_enc_grp_devices
+classes = DET_SIMP, DET_ADVA, DET_ELIT, DET_SCIE
+scheme  = detector
+
+[encyclopedia_section.mutants]
+caption = pda_ref_grp_mutants
+source  = classes
+classes = SM_TUSHK, SM_FLESH, SM_DOG_S, SM_BOARW, SM_P_DOG, SM_DOG_P, SM_SNORK, SM_BLOOD, SM_POLTR, SM_CONTR, SM_BURER, SM_CHIMS, SM_GIANT
+scheme  = mutant
+
+[encyclopedia_section.anomalies]
+caption = pda_enc_grp_anomalies
+source  = classes
+classes = ZS_MBALD, ZS_GALAN, ZS_MINCE, ZS_BFUZZ, ZS_TORRD, ZS_RADIO
+scheme  = anomaly
+
+[encyclopedia_scheme.common]
+order  = weight
+weight = inv_weight, pda_ref_stat_weight, format=f2, unit=pda_ref_unit_kg
+
+[encyclopedia_scheme.weapon]
+title    = pda_enc_caption_stats
+include  = common
+order    = caliber, damage, rpm, magazine
+caliber  = ammo_class>inv_name_short, pda_ref_stat_caliber, name
+damage   = hit_power, pda_ref_stat_damage, mul=100, format=int
+rpm      = rpm, pda_ref_stat_rpm, format=int
+magazine = ammo_mag_size, pda_ref_stat_magazine, format=int
+
+[encyclopedia_scheme.ammo]
+title   = pda_enc_caption_stats
+include = common
+order   = box, hit, ap, pellets, dist
+box     = box_size, pda_enc_stat_box, format=int
+hit     = k_hit, pda_enc_stat_k_hit, mul=100, format=int, unit=%
+ap      = k_ap, pda_enc_stat_k_ap, mul=100, format=int, unit=%
+pellets = buck_shot, pda_enc_stat_pellets, format=int
+dist    = k_dist, pda_enc_stat_k_dist, mul=100, format=int, unit=%
+
+[encyclopedia_scheme.outfit]
+title     = pda_enc_caption_protection
+include   = common
+order     = burn, shock, chemical, radiation, telepatic, wound, fire_wound, strike, explosion, weight_add, belt
+burn       = burn_protection, ui_inv_outfit_burn_protection, mul=100, format=int, unit=%, good
+shock      = shock_protection, ui_inv_outfit_shock_protection, mul=100, format=int, unit=%, good
+chemical   = chemical_burn_protection, ui_inv_outfit_chemical_burn_protection, mul=100, format=int, unit=%, good
+radiation  = radiation_protection, ui_inv_outfit_radiation_protection, mul=100, format=int, unit=%, good
+telepatic  = telepatic_protection, ui_inv_outfit_telepatic_protection, mul=100, format=int, unit=%, good
+wound      = wound_protection, ui_inv_outfit_wound_protection, mul=100, format=int, unit=%, good
+fire_wound = fire_wound_protection, ui_inv_outfit_fire_wound_protection, mul=100, format=int, unit=%, good
+strike     = strike_protection, ui_inv_outfit_strike_protection, mul=100, format=int, unit=%, good
+explosion  = explosion_protection, ui_inv_outfit_explosion_protection, mul=100, format=int, unit=%, good
+weight_add = additional_inventory_weight, ui_inv_outfit_additional_weight, signed, unit=pda_ref_unit_kg
+belt       = artefact_count, pda_ref_stat_belt, format=int
+
+[encyclopedia_scheme.artefact]
+title      = pda_enc_caption_effects
+include    = common
+order      = burn, shock, chemical, radiation, telepatic, wound, fire_wound, strike, explosion, health, satiety, power, bleeding, radiation_out, weight_add
+burn          = hit_absorbation_sect>burn_immunity, ui_inv_outfit_burn_protection, div=actor_condition>fire_zone_max_power, mul=100, signed, unit=%
+shock         = hit_absorbation_sect>shock_immunity, ui_inv_outfit_shock_protection, div=actor_condition>electra_zone_max_power, mul=100, signed, unit=%
+chemical      = hit_absorbation_sect>chemical_burn_immunity, ui_inv_outfit_chemical_burn_protection, div=actor_condition>acid_zone_max_power, mul=100, signed, unit=%
+radiation     = hit_absorbation_sect>radiation_immunity, ui_inv_outfit_radiation_protection, div=actor_condition>radio_zone_max_power, mul=100, signed, unit=%
+telepatic     = hit_absorbation_sect>telepatic_immunity, ui_inv_outfit_telepatic_protection, div=actor_condition>psi_zone_max_power, mul=100, signed, unit=%
+wound         = hit_absorbation_sect>wound_immunity, ui_inv_outfit_wound_protection, mul=100, signed, unit=%
+fire_wound    = hit_absorbation_sect>fire_wound_immunity, ui_inv_outfit_fire_wound_protection, mul=100, signed, unit=%
+strike        = hit_absorbation_sect>strike_immunity, ui_inv_outfit_strike_protection, mul=100, signed, unit=%
+explosion     = hit_absorbation_sect>explosion_immunity, ui_inv_outfit_explosion_protection, mul=100, signed, unit=%
+health        = health_restore_speed, ui_inv_health, mul=100, signed, unit=%
+satiety       = satiety_restore_speed, ui_inv_satiety, mul=100, signed, unit=%
+power         = power_restore_speed, ui_inv_power, signed
+bleeding      = bleeding_restore_speed, ui_inv_bleeding, mul=100, signed, unit=%
+radiation_out = radiation_restore_speed, ui_inv_radiation, signed, inverse
+weight_add    = additional_inventory_weight, ui_inv_outfit_additional_weight, signed, unit=pda_ref_unit_kg
+
+[encyclopedia_scheme.eatable]
+title     = pda_enc_caption_effects
+include   = common
+order     = health, wounds, satiety, power, radiation, uses
+health    = eat_health, ui_inv_health, mul=100, signed, format=int, unit=%
+wounds    = wounds_heal_perc, ui_inv_bleeding, mul=100, signed, format=int, unit=%
+satiety   = eat_satiety, ui_inv_satiety, mul=100, signed, format=int, unit=%
+power     = eat_power, ui_inv_power, mul=100, signed, format=int, unit=%
+radiation = eat_radiation, ui_inv_radiation, mul=100, signed, inverse, format=int, unit=%
+uses      = max_uses, pda_enc_stat_uses, format=int
+
+[encyclopedia_scheme.detector]
+title   = pda_enc_caption_stats
+include = common
+order   = radius
+radius  = af_radius, pda_enc_stat_detect_radius, format=int, unit=pda_enc_unit_m
+
+[encyclopedia_scheme.mutant]
+title      = pda_enc_caption_vulnerability
+order      = burn, shock, chemical, radiation, telepatic, wound, fire_wound, strike, explosion
+burn       = immunities_sect>burn_immunity, ui_inv_outfit_burn_protection, mul=100, format=int, unit=%
+shock      = immunities_sect>shock_immunity, ui_inv_outfit_shock_protection, mul=100, format=int, unit=%
+chemical   = immunities_sect>chemical_burn_immunity, ui_inv_outfit_chemical_burn_protection, mul=100, format=int, unit=%
+radiation  = immunities_sect>radiation_immunity, ui_inv_outfit_radiation_protection, mul=100, format=int, unit=%
+telepatic  = immunities_sect>telepatic_immunity, ui_inv_outfit_telepatic_protection, mul=100, format=int, unit=%
+wound      = immunities_sect>wound_immunity, ui_inv_outfit_wound_protection, mul=100, format=int, unit=%
+fire_wound = immunities_sect>fire_wound_immunity, ui_inv_outfit_fire_wound_protection, mul=100, format=int, unit=%
+strike     = immunities_sect>strike_immunity, ui_inv_outfit_strike_protection, mul=100, format=int, unit=%
+explosion  = immunities_sect>explosion_immunity, ui_inv_outfit_explosion_protection, mul=100, format=int, unit=%
+
+[encyclopedia_scheme.anomaly]
+title  = pda_enc_caption_stats
+order  = power, radius
+power  = max_start_power, pda_enc_stat_anomaly_power, mul=100, format=int
+radius = effective_radius, pda_enc_stat_anomaly_radius, mul=100, format=int, unit=%
+
+[encyclopedia.guide_zone]
+name = pda_enc_guide_zone
+text = pda_enc_guide_zone_text
+
+[encyclopedia.guide_survival]
+name = pda_enc_guide_survival
+text = pda_enc_guide_survival_text
+
+[encyclopedia.guide_emission]
+name = pda_enc_guide_emission
+text = pda_enc_guide_emission_text
+
+[encyclopedia.guide_psi]
+name = pda_enc_guide_psi
+text = pda_enc_guide_psi_text
+
+[encyclopedia.guide_radiation]
+name = pda_enc_guide_radiation
+text = pda_enc_guide_radiation_text
+
+[encyclopedia.guide_anomalies]
+name = pda_enc_guide_anomalies
+text = pda_enc_guide_anomalies_text
+
+[encyclopedia.guide_artefacts]
+name = pda_enc_guide_artefacts
+text = pda_enc_guide_artefacts_text
+
+[encyclopedia.guide_detectors]
+name = pda_enc_guide_detectors
+text = pda_enc_guide_detectors_text
+
+[encyclopedia.guide_mutants]
+name = pda_enc_guide_mutants
+text = pda_enc_guide_mutants_text
+
+[encyclopedia.guide_upgrades]
+name = pda_enc_guide_upgrades
+text = pda_enc_guide_upgrades_text
+
+[encyclopedia.guide_travel]
+name = pda_enc_guide_travel
+text = pda_enc_guide_travel_text
+
+[encyclopedia.ach_pioneer]
+name     = st_sp_achievement_1_name
+text     = st_sp_achievement_1_descr
+icon     = ui_inGame2_Pervootkrivatel
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_pioneer
+
+[encyclopedia.ach_mutant_hunter]
+name     = st_sp_achievement_2_name
+text     = st_sp_achievement_2_descr
+icon     = ui_inGame2_Ohotnik_na_mutantov
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_mutant_hunter
+
+[encyclopedia.ach_detective]
+name     = st_sp_achievement_3_name
+text     = st_sp_achievement_3_descr
+icon     = ui_inGame2_Syshik
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_detective
+
+[encyclopedia.ach_one_of_the_lads]
+name     = st_sp_achievement_4_name
+text     = st_sp_achievement_4_descr
+icon     = ui_inGame2_Svoy_paren
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_one_of_the_lads
+
+[encyclopedia.ach_kingpin]
+name     = st_sp_achievement_5_name
+text     = st_sp_achievement_5_descr
+icon     = ui_inGame2_Avtoritet
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_kingpin
+
+[encyclopedia.ach_herald_of_justice]
+name     = st_sp_achievement_6_name
+text     = st_sp_achievement_6_descr
+icon     = ui_inGame2_Gonets_pravosudiya
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_herald_of_justice
+
+[encyclopedia.ach_seeker]
+name     = st_sp_achievement_7_name
+text     = st_sp_achievement_7_descr
+icon     = ui_inGame2_Iskatel
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_seeker
+
+[encyclopedia.ach_battle_systems_master]
+name     = st_sp_achievement_8_name
+text     = st_sp_achievement_8_descr
+icon     = ui_inGame2_Master_boevih_sistem
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_battle_systems_master
+
+[encyclopedia.ach_high_tech_master]
+name     = st_sp_achievement_9_name
+text     = st_sp_achievement_9_descr
+icon     = ui_inGame2_Master_visokih_tehnologiy
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_high_tech_master
+
+[encyclopedia.ach_skilled_stalker]
+name     = st_sp_achievement_10_name
+text     = st_sp_achievement_10_descr
+icon     = ui_inGame2_Opitniy_stalker
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_skilled_stalker
+
+[encyclopedia.ach_leader]
+name     = st_sp_achievement_11_name
+text     = st_sp_achievement_11_descr
+icon     = ui_inGame2_Lider
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_leader
+
+[encyclopedia.ach_diplomat]
+name     = st_sp_achievement_12_name
+text     = st_sp_achievement_12_descr
+icon     = ui_inGame2_Diplomat
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_diplomat
+
+[encyclopedia.ach_research_man]
+name     = st_sp_achievement_13_name
+text     = st_sp_achievement_13_descr
+icon     = ui_inGame2_Nauchniy_sotrudnik
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_research_man
+
+[encyclopedia.ach_friend_of_duty]
+name     = st_sp_achievement_14_name
+text     = st_sp_achievement_14_descr
+icon     = ui_inGame2_Drug_dolga
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_friend_of_duty
+
+[encyclopedia.ach_friend_of_freedom]
+name     = st_sp_achievement_15_name
+text     = st_sp_achievement_15_descr
+icon     = ui_inGame2_Drug_svobodi
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_friend_of_freedom
+
+[encyclopedia.ach_balance_advocate]
+name     = st_sp_achievement_16_name
+text     = st_sp_achievement_16_descr
+icon     = ui_inGame2_Storonnik_ravnovesiya
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_balance_advocate
+
+[encyclopedia.ach_wealthy]
+name     = st_sp_achievement_17_name
+text     = st_sp_achievement_17_descr
+icon     = ui_inGame2_Sostoyatelniy_Klient
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_wealthy
+
+[encyclopedia.ach_keeper_of_secrets]
+name     = st_sp_achievement_18_name
+text     = st_sp_achievement_18_descr
+icon     = ui_inGame2_Hranitel_tayn
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_keeper_of_secrets
+
+[encyclopedia.ach_marked_by_zone]
+name     = st_sp_achievement_19_name
+text     = st_sp_achievement_19_descr
+icon     = ui_inGame2_Otmecheniy_zonoy
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_marked_by_zone
+
+[encyclopedia.ach_information_dealer]
+name     = st_sp_achievement_20_name
+text     = st_sp_achievement_20_descr
+icon     = ui_inGame2_Torgovets_informatsiey
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_information_dealer
+
+[encyclopedia.ach_friend_of_stalkers]
+name     = st_sp_achievement_21_name
+text     = st_sp_achievement_21_descr
+icon     = ui_inGame2_Drug_stalkerov
+subtitle = pda_enc_ach_earned
+info     = hd_hud_ach_friend_of_stalkers
+
+[encyclopedia.place_skadovsk]
+name     = st_zat_a2_name
+text     = pda_enc_place_skadovsk_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_skadovsk
+
+[encyclopedia.place_sawmill]
+name     = st_zat_b104_name
+text     = pda_enc_place_sawmill_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_sawmill
+
+[encyclopedia.place_forestry]
+name     = st_zat_b5_name
+text     = pda_enc_place_forestry_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_forestry
+
+[encyclopedia.place_swamp]
+name     = st_zat_b101_name
+text     = pda_enc_place_swamp_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_swamp
+
+[encyclopedia.place_emerald]
+name     = st_zat_b106_name
+text     = pda_enc_place_emerald_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_emerald
+
+[encyclopedia.place_shevchenko]
+name     = st_zat_b7_name
+text     = pda_enc_place_shevchenko_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_shevchenko
+
+[encyclopedia.place_dredger]
+name     = st_zat_b14_name
+text     = pda_enc_place_dredger_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_dredger
+
+[encyclopedia.place_cranes]
+name     = st_zat_b52_name
+text     = pda_enc_place_cranes_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_cranes
+
+[encyclopedia.place_waste_station]
+name     = st_zat_b40_name
+text     = pda_enc_place_waste_station_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_waste_station
+
+[encyclopedia.place_circle]
+name     = st_zat_b38_name
+text     = pda_enc_place_circle_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_circle
+
+[encyclopedia.place_burnt_farm]
+name     = st_zat_b20_name
+text     = pda_enc_place_burnt_farm_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_burnt_farm
+
+[encyclopedia.place_barge]
+name     = st_zat_b18_name
+text     = pda_enc_place_barge_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_barge
+
+[encyclopedia.place_gas_station]
+name     = st_zat_b33_name
+text     = pda_enc_place_gas_station_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_gas_station
+
+[encyclopedia.place_bridge]
+name     = st_zat_b12_name
+text     = pda_enc_place_bridge_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_bridge
+
+[encyclopedia.place_plateau]
+name     = st_zat_b28_name
+text     = pda_enc_place_plateau_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_plateau
+
+[encyclopedia.place_substation]
+name     = st_zat_b103_name
+text     = pda_enc_place_substation_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_substation
+
+[encyclopedia.place_claw]
+name     = st_zat_b55_name
+text     = pda_enc_place_claw_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_claw
+
+[encyclopedia.place_cauldron]
+name     = st_zat_b53_name
+text     = pda_enc_place_cauldron_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_cauldron
+
+[encyclopedia.place_scar]
+name     = st_zat_b54_name
+text     = pda_enc_place_scar_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_scar
+
+[encyclopedia.place_iron_forest]
+name     = st_zat_b100_name
+text     = pda_enc_place_iron_forest_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_iron_forest
+
+[encyclopedia.place_circus]
+name     = st_zat_b56_name
+text     = pda_enc_place_circus_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_circus
+
+[encyclopedia.place_pine_oak]
+name     = st_zat_b39_name
+text     = pda_enc_place_pine_oak_text
+subtitle = pda_enc_region_zaton
+info     = hd_hud_place_pine_oak
+
+[encyclopedia.place_yanov]
+name     = st_jup_a6_name
+text     = pda_enc_place_yanov_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_yanov
+
+[encyclopedia.place_scientists]
+name     = st_jup_b6_name
+text     = pda_enc_place_scientists_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_scientists
+
+[encyclopedia.place_kopachi]
+name     = st_jup_b19_name
+text     = pda_enc_place_kopachi_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_kopachi
+
+[encyclopedia.place_cement]
+name     = st_jup_b200_name
+text     = pda_enc_place_cement_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_cement
+
+[encyclopedia.place_quarry]
+name     = st_jup_b25_name
+text     = pda_enc_place_quarry_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_quarry
+
+[encyclopedia.place_plant]
+name     = st_jup_a9_name
+text     = pda_enc_place_plant_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_plant
+
+[encyclopedia.place_containers]
+name     = st_jup_a12_name
+text     = pda_enc_place_containers_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_containers
+
+[encyclopedia.place_checkpoint]
+name     = st_jup_a10_name
+text     = pda_enc_place_checkpoint_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_checkpoint
+
+[encyclopedia.place_volkhov]
+name     = st_jup_b205_name
+text     = pda_enc_place_volkhov_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_volkhov
+
+[encyclopedia.place_cooling_tower]
+name     = st_jup_b46_name
+text     = pda_enc_place_cooling_tower_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_cooling_tower
+
+[encyclopedia.place_halt]
+name     = st_jup_b202_name
+text     = pda_enc_place_halt_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_halt
+
+[encyclopedia.place_parking]
+name     = st_jup_b32_name
+text     = pda_enc_place_parking_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_parking
+
+[encyclopedia.place_vent]
+name     = st_jup_b212_name
+text     = pda_enc_place_vent_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_vent
+
+[encyclopedia.place_tunnel]
+name     = st_jup_b208_name
+text     = pda_enc_place_tunnel_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_tunnel
+
+[encyclopedia.place_grove]
+name     = st_jup_b206_name
+text     = pda_enc_place_grove_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_grove
+
+[encyclopedia.place_ash_heap]
+name     = st_jup_b1_name
+text     = pda_enc_place_ash_heap_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_ash_heap
+
+[encyclopedia.place_fens]
+name     = st_jup_b211_name
+text     = pda_enc_place_fens_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_fens
+
+[encyclopedia.place_bitumen]
+name     = st_jup_b209_name
+text     = pda_enc_place_bitumen_text
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_place_bitumen
+
+[encyclopedia.place_laundry]
+name     = st_pri_a16_name
+text     = pda_enc_place_laundry_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_laundry
+
+[encyclopedia.place_kindergarten]
+name     = st_pri_a25_name
+text     = pda_enc_place_kindergarten_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_kindergarten
+
+[encyclopedia.place_prometheus]
+name     = st_pri_a28_name
+text     = pda_enc_place_prometheus_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_prometheus
+
+[encyclopedia.place_hospital]
+name     = st_pri_a17_name
+text     = pda_enc_place_hospital_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_hospital
+
+[encyclopedia.place_books]
+name     = st_pri_a18_name
+text     = pda_enc_place_books_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_books
+
+[encyclopedia.place_grocery]
+name     = st_pri_a21_name
+text     = pda_enc_place_grocery_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_grocery
+
+[encyclopedia.place_school]
+name     = st_pri_b301_name
+text     = pda_enc_place_school_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_school
+
+[encyclopedia.place_old_service]
+name     = st_pri_b303_name
+text     = pda_enc_place_old_service_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_old_service
+
+[encyclopedia.place_department_store]
+name     = st_pri_b304_name
+text     = pda_enc_place_department_store_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_department_store
+
+[encyclopedia.place_jubilee]
+name     = st_pri_b306_name
+text     = pda_enc_place_jubilee_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_jubilee
+
+[encyclopedia.place_dormitory]
+name     = st_pri_b35_name
+text     = pda_enc_place_dormitory_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_dormitory
+
+[encyclopedia.place_river_port]
+name     = st_pri_b36_name
+text     = pda_enc_place_river_port_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_river_port
+
+[encyclopedia.place_vine]
+name     = st_pri_b302_name
+text     = pda_enc_place_vine_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_vine
+
+[encyclopedia.place_volcano]
+name     = st_pri_b307_name
+text     = pda_enc_place_volcano_text
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_place_volcano
+
+[encyclopedia.char_degtyarev]
+name     = st_actor_name
+text     = pda_enc_char_degtyarev_text
+icon     = ui_inGame2_Hero
+subtitle = pda_enc_region_zaton
+
+[encyclopedia.char_beard]
+name     = zat_a2_stalker_barmen_name
+text     = pda_enc_char_beard_text
+icon     = ui_inGame2_Boroda
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_beard
+
+[encyclopedia.char_kardan]
+name     = zat_a2_stalker_mechanic_name
+text     = pda_enc_char_kardan_text
+icon     = ui_inGame2_Kardan
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_kardan
+
+[encyclopedia.char_nimble]
+name     = st_zat_a2_stalker_nimble_name
+text     = pda_enc_char_nimble_text
+icon     = ui_inGame2_neutral_1
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_nimble
+
+[encyclopedia.char_owl]
+name     = st_zat_b30_owl_stalker_trader_name
+text     = pda_enc_char_owl_text
+icon     = ui_inGame2_Sich
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_owl
+
+[encyclopedia.char_tremor]
+name     = zat_b22_stalker_medic_name
+text     = pda_enc_char_tremor_text
+icon     = ui_inGame2_Tremor
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_tremor
+
+[encyclopedia.char_sultan]
+name     = st_zat_b7_bandit_boss_sultan_name
+text     = pda_enc_char_sultan_text
+icon     = ui_inGame2_Sultan
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_sultan
+
+[encyclopedia.char_noah]
+name     = zat_b18_noah_name
+text     = pda_enc_char_noah_text
+icon     = ui_inGame2_Noy
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_noah
+
+[encyclopedia.char_pilot]
+name     = zat_b215_stalker_guide_name
+text     = pda_enc_char_pilot_text
+icon     = ui_inGame2_Lotsman
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_pilot
+
+[encyclopedia.char_gonta]
+name     = st_zat_b106_stalker_gonta_name
+text     = pda_enc_char_gonta_text
+icon     = ui_inGame2_Gonta
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_gonta
+
+[encyclopedia.char_morgan]
+name     = st_zat_b7_duty_illicit_dealer_name
+text     = pda_enc_char_morgan_text
+icon     = ui_inGame2_Dolg_4
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_morgan
+
+[encyclopedia.char_snag]
+name     = zat_b33_stalker_snag
+text     = pda_enc_char_snag_text
+icon     = ui_inGame2_neutral_1
+subtitle = pda_enc_region_zaton
+info     = hd_hud_char_snag
+
+[encyclopedia.char_hawaiian]
+name     = jup_a6_stalker_barmen
+text     = pda_enc_char_hawaiian_text
+icon     = ui_inGame2_Gavaets
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_hawaiian
+
+[encyclopedia.char_nitro]
+name     = jup_b217_stalker_tech
+text     = pda_enc_char_nitro_text
+icon     = ui_inGame2_Azot
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_nitro
+
+[encyclopedia.char_loki]
+name     = jup_a6_freedom_leader
+text     = pda_enc_char_loki_text
+icon     = ui_inGame2_Loki
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_loki
+
+[encyclopedia.char_shulga]
+name     = jup_a6_duty_leader
+text     = pda_enc_char_shulga_text
+icon     = ui_inGame2_Shulga
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_shulga
+
+[encyclopedia.char_yar]
+name     = jup_b19_freedom_yar_name
+text     = pda_enc_char_yar_text
+icon     = ui_inGame2_Dyadka_Yar
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_yar
+
+[encyclopedia.char_ozersky]
+name     = jup_b6_scientist_biochemist
+text     = pda_enc_char_ozersky_text
+icon     = ui_inGame2_Ozerskiy
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_ozersky
+
+[encyclopedia.char_hermann]
+name     = jup_b6_scientist_nuclear_physicist
+text     = pda_enc_char_hermann_text
+icon     = ui_inGame2_German
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_hermann
+
+[encyclopedia.char_novikov]
+name     = jup_b6_scientist_novikov
+text     = pda_enc_char_novikov_text
+icon     = ui_inGame2_Novikov
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_novikov
+
+[encyclopedia.char_vano]
+name     = jup_a10_stalker_vano
+text     = pda_enc_char_vano_text
+icon     = ui_inGame2_Vano
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_vano
+
+[encyclopedia.char_zulus]
+name     = jup_b15_zulus
+text     = pda_enc_char_zulus_text
+icon     = ui_inGame2_Zulus
+subtitle = pda_enc_region_jupiter
+info     = hd_hud_char_zulus
+
+[encyclopedia.char_sokolov]
+name     = pri_a15_sokolov_name
+text     = pda_enc_char_sokolov_text
+icon     = ui_inGame2_Sokolov
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_char_sokolov
+
+[encyclopedia.char_kovalsky]
+name     = pri_a17_military_colonel_kovalski_name
+text     = pda_enc_char_kovalsky_text
+icon     = ui_inGame2_Kovalskiy
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_char_kovalsky
+
+[encyclopedia.char_rogovets]
+name     = pri_a25_army_medic_name
+text     = pda_enc_char_rogovets_text
+icon     = ui_inGame2_Rogovets
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_char_rogovets
+
+[encyclopedia.char_strelok]
+name     = pri_b305_strelok_name
+text     = pda_enc_char_strelok_text
+icon     = ui_inGame2_Strelok
+subtitle = pda_enc_region_pripyat
+info     = hd_hud_char_strelok
+
+[encyclopedia.faction_stalker]
+name = pda_enc_faction_stalker
+text = pda_enc_faction_stalker_text
+info = hd_hud_faction_stalker
+
+[encyclopedia.faction_dolg]
+name = pda_enc_faction_dolg
+text = pda_enc_faction_dolg_text
+info = hd_hud_faction_dolg
+
+[encyclopedia.faction_freedom]
+name = pda_enc_faction_freedom
+text = pda_enc_faction_freedom_text
+info = hd_hud_faction_freedom
+
+[encyclopedia.faction_bandit]
+name = pda_enc_faction_bandit
+text = pda_enc_faction_bandit_text
+info = hd_hud_faction_bandit
+
+[encyclopedia.faction_army]
+name = pda_enc_faction_army
+text = pda_enc_faction_army_text
+info = hd_hud_faction_army
+
+[encyclopedia.faction_ecolog]
+name = pda_enc_faction_ecolog
+text = pda_enc_faction_ecolog_text
+info = hd_hud_faction_ecolog
+
+[encyclopedia.faction_killer]
+name = pda_enc_faction_killer
+text = pda_enc_faction_killer_text
+info = hd_hud_faction_killer
+
+[encyclopedia.faction_monolith]
+name = pda_enc_faction_monolith
+text = pda_enc_faction_monolith_text
+info = hd_hud_faction_monolith
+
+[encyclopedia.faction_zombied]
+name = pda_enc_faction_zombied
+text = pda_enc_faction_zombied_text
+info = hd_hud_faction_zombied
+
+[encyclopedia.class.SM_TUSHK]
+name = pda_ref_mon_tushkano
+text = pda_ref_mon_tushkano_text
+icon = ui_inGame2_Tushkan
+text_extra = pda_enc_tip_sm_tushk
+
+[encyclopedia.class.SM_FLESH]
+name = pda_ref_mon_flesh
+text = pda_ref_mon_flesh_text
+icon = ui_inGame2_Flesh_1
+text_extra = pda_enc_tip_sm_flesh
+
+[encyclopedia.class.SM_DOG_S]
+name = pda_ref_mon_dog
+text = pda_ref_mon_dog_text
+icon = ui_inGame2_Blind_Dog
+text_extra = pda_enc_tip_sm_dog_s
+
+[encyclopedia.class.SM_BOARW]
+name = pda_ref_mon_boar
+text = pda_ref_mon_boar_text
+icon = ui_inGame2_Kaban
+text_extra = pda_enc_tip_sm_boarw
+
+[encyclopedia.class.SM_P_DOG]
+name = pda_ref_mon_pseudodog
+text = pda_ref_mon_pseudodog_text
+icon = ui_inGame2_PseudoDog
+text_extra = pda_enc_tip_sm_p_dog
+
+[encyclopedia.class.SM_DOG_P]
+name = pda_ref_mon_psy_dog
+text = pda_ref_mon_psy_dog_text
+icon = ui_inGame2_PseudoDog_1
+text_extra = pda_enc_tip_sm_dog_p
+
+[encyclopedia.class.SM_SNORK]
+name = pda_ref_mon_snork
+text = pda_ref_mon_snork_text
+icon = ui_inGame2_Snork
+text_extra = pda_enc_tip_sm_snork
+
+[encyclopedia.class.SM_BLOOD]
+name = pda_ref_mon_bloodsucker
+text = pda_ref_mon_bloodsucker_text
+icon = ui_inGame2_Krovosos_2
+text_extra = pda_enc_tip_sm_blood
+
+[encyclopedia.class.SM_POLTR]
+name = pda_ref_mon_poltergeist
+text = pda_ref_mon_poltergeist_text
+icon = ui_inGame2_Poltergeyst
+text_extra = pda_enc_tip_sm_poltr
+
+[encyclopedia.class.SM_CONTR]
+name = pda_ref_mon_controller
+text = pda_ref_mon_controller_text
+icon = ui_inGame2_Controller
+text_extra = pda_enc_tip_sm_contr
+
+[encyclopedia.class.SM_BURER]
+name = pda_ref_mon_burer
+text = pda_ref_mon_burer_text
+icon = ui_inGame2_Burer
+text_extra = pda_enc_tip_sm_burer
+
+[encyclopedia.class.SM_CHIMS]
+name = pda_ref_mon_chimera
+text = pda_ref_mon_chimera_text
+icon = ui_inGame2_Himera
+text_extra = pda_enc_tip_sm_chims
+
+[encyclopedia.class.SM_GIANT]
+name = pda_ref_mon_gigant
+text = pda_ref_mon_gigant_text
+icon = ui_inGame2_Pseudo_Gigant
+text_extra = pda_enc_tip_sm_giant
+
+[encyclopedia.class.ZS_MBALD]
+name = pda_enc_anom_mbald
+text = pda_enc_anom_mbald_text
+text_extra = pda_enc_tip_zs_mbald
+
+[encyclopedia.class.ZS_GALAN]
+name = pda_enc_anom_galan
+text = pda_enc_anom_galan_text
+text_extra = pda_enc_tip_zs_galan
+
+[encyclopedia.class.ZS_MINCE]
+name = pda_enc_anom_mince
+text = pda_enc_anom_mince_text
+text_extra = pda_enc_tip_zs_mince
+
+[encyclopedia.class.ZS_BFUZZ]
+name = pda_enc_anom_bfuzz
+text = pda_enc_anom_bfuzz_text
+text_extra = pda_enc_tip_zs_bfuzz
+
+[encyclopedia.class.ZS_TORRD]
+name = pda_enc_anom_torrd
+text = pda_enc_anom_torrd_text
+text_extra = pda_enc_tip_zs_torrd
+
+[encyclopedia.class.ZS_RADIO]
+name = pda_enc_anom_radio
+text = pda_enc_anom_radio_text
+text_extra = pda_enc_tip_zs_radio

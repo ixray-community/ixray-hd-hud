@@ -3,4 +3,676 @@
 	<string id="pda_ency_grp_achievements">
 		<text>Achievements</text>
 	</string>
+	<string id="pda_enc_index_caption">
+		<text>Sections</text>
+	</string>
+	<string id="pda_enc_article_caption">
+		<text>Article</text>
+	</string>
+	<string id="pda_ref_list_caption">
+		<text>Sections</text>
+	</string>
+	<string id="pda_ref_empty">
+		<text>The reference is empty for now. Everything you find and meet in the Zone will appear here.</text>
+	</string>
+	<string id="pda_ref_select">
+		<text>Select an article.</text>
+	</string>
+	<string id="pda_ref_grp_artefacts">
+		<text>Artefacts</text>
+	</string>
+	<string id="pda_ref_grp_weapons">
+		<text>Weapons</text>
+	</string>
+	<string id="pda_ref_grp_outfits">
+		<text>Equipment</text>
+	</string>
+	<string id="pda_ref_grp_mutants">
+		<text>Mutants</text>
+	</string>
+	<string id="pda_ref_price">
+		<text>Price</text>
+	</string>
+	<string id="pda_ref_unit_money">
+		<text>RU</text>
+	</string>
+	<string id="pda_ref_unit_kg">
+		<text>kg</text>
+	</string>
+	<string id="pda_ref_stat_caliber">
+		<text>Caliber</text>
+	</string>
+	<string id="pda_ref_stat_damage">
+		<text>Damage</text>
+	</string>
+	<string id="pda_ref_stat_rpm">
+		<text>Rate of fire</text>
+	</string>
+	<string id="pda_ref_stat_magazine">
+		<text>Magazine</text>
+	</string>
+	<string id="pda_ref_stat_weight">
+		<text>Weight</text>
+	</string>
+	<string id="pda_ref_stat_belt">
+		<text>Artefact slots</text>
+	</string>
+	<string id="pda_ref_mon_tushkano">
+		<text>Tushkano</text>
+	</string>
+	<string id="pda_ref_mon_tushkano_text">
+		<text>A small mutant rodent. Nearly harmless alone, but a pack swarms its prey and wears it down fast.</text>
+	</string>
+	<string id="pda_ref_mon_flesh">
+		<text>Flesh</text>
+	</string>
+	<string id="pda_ref_mon_flesh_text">
+		<text>A mutated pig. Slow and clumsy, but it can knock you down and trample you.</text>
+	</string>
+	<string id="pda_ref_mon_dog">
+		<text>Blind dog</text>
+	</string>
+	<string id="pda_ref_mon_dog_text">
+		<text>Lost its sight but tracks prey by smell and sound. Hunts in packs and surrounds its target.</text>
+	</string>
+	<string id="pda_ref_mon_boar">
+		<text>Boar</text>
+	</string>
+	<string id="pda_ref_mon_boar_text">
+		<text>A large, tough mutant. Charges at its prey and takes a lot of hits.</text>
+	</string>
+	<string id="pda_ref_mon_pseudodog">
+		<text>Pseudodog</text>
+	</string>
+	<string id="pda_ref_mon_pseudodog_text">
+		<text>A strong and fast predator that often leads a pack of blind dogs.</text>
+	</string>
+	<string id="pda_ref_mon_psy_dog">
+		<text>Psy-dog</text>
+	</string>
+	<string id="pda_ref_mon_psy_dog_text">
+		<text>Creates phantom copies of itself. Kill the real one and the copies vanish.</text>
+	</string>
+	<string id="pda_ref_mon_snork">
+		<text>Snork</text>
+	</string>
+	<string id="pda_ref_mon_snork_text">
+		<text>A former human in a torn gas mask. Moves on all fours and leaps from far away.</text>
+	</string>
+	<string id="pda_ref_mon_bloodsucker">
+		<text>Bloodsucker</text>
+	</string>
+	<string id="pda_ref_mon_bloodsucker_text">
+		<text>Can turn almost invisible. Gives itself away by heavy breathing and footsteps.</text>
+	</string>
+	<string id="pda_ref_mon_poltergeist">
+		<text>Poltergeist</text>
+	</string>
+	<string id="pda_ref_mon_poltergeist_text">
+		<text>An invisible anomalous entity. Throws objects; the fire variety attacks with flames.</text>
+	</string>
+	<string id="pda_ref_mon_controller">
+		<text>Controller</text>
+	</string>
+	<string id="pda_ref_mon_controller_text">
+		<text>A mutant with a powerful psy attack. Breaks the will and strikes the mind from a distance.</text>
+	</string>
+	<string id="pda_ref_mon_burer">
+		<text>Burer</text>
+	</string>
+	<string id="pda_ref_mon_burer_text">
+		<text>A telekinetic: tears weapons from hands, throws grenades back and hides behind a force shield.</text>
+	</string>
+	<string id="pda_ref_mon_chimera">
+		<text>Chimera</text>
+	</string>
+	<string id="pda_ref_mon_chimera_text">
+		<text>One of the deadliest predators in the Zone. Leaps over huge distances and inflicts heavy wounds.</text>
+	</string>
+	<string id="pda_ref_mon_gigant">
+		<text>Pseudogiant</text>
+	</string>
+	<string id="pda_ref_mon_gigant_text">
+		<text>A huge mutant. Its ground slam knocks down everyone nearby.</text>
+	</string>
+	<string id="pda_enc_grp_ammo">
+		<text>Ammunition</text>
+	</string>
+	<string id="pda_enc_grp_helmets">
+		<text>Helmets</text>
+	</string>
+	<string id="pda_enc_grp_medicine">
+		<text>Medicine and food</text>
+	</string>
+	<string id="pda_enc_grp_devices">
+		<text>Detectors</text>
+	</string>
+	<string id="pda_enc_grp_anomalies">
+		<text>Anomalies</text>
+	</string>
+	<string id="pda_enc_caption_stats">
+		<text>Characteristics</text>
+	</string>
+	<string id="pda_enc_caption_protection">
+		<text>Protection</text>
+	</string>
+	<string id="pda_enc_caption_effects">
+		<text>Effects</text>
+	</string>
+	<string id="pda_enc_caption_vulnerability">
+		<text>Damage taken</text>
+	</string>
+	<string id="pda_enc_stat_box">
+		<text>Rounds per box</text>
+	</string>
+	<string id="pda_enc_stat_k_hit">
+		<text>Damage multiplier</text>
+	</string>
+	<string id="pda_enc_stat_k_ap">
+		<text>Armor piercing</text>
+	</string>
+	<string id="pda_enc_stat_pellets">
+		<text>Pellets per shot</text>
+	</string>
+	<string id="pda_enc_stat_k_dist">
+		<text>Range</text>
+	</string>
+	<string id="pda_enc_stat_uses">
+		<text>Uses</text>
+	</string>
+	<string id="pda_enc_stat_detect_radius">
+		<text>Detection radius</text>
+	</string>
+	<string id="pda_enc_unit_m">
+		<text>m</text>
+	</string>
+	<string id="pda_enc_stat_anomaly_power">
+		<text>Hit power</text>
+	</string>
+	<string id="pda_enc_stat_anomaly_radius">
+		<text>Effective radius</text>
+	</string>
+	<string id="pda_enc_anom_mbald">
+		<text>Springboard</text>
+	</string>
+	<string id="pda_enc_anom_mbald_text">
+		<text>A gravitational anomaly. It throws anything that enters it into the air and slams it into the ground. Betrayed by rippling air and scattered leaves.</text>
+	</string>
+	<string id="pda_enc_anom_galan">
+		<text>Electro</text>
+	</string>
+	<string id="pda_enc_anom_galan_text">
+		<text>An electrical anomaly. It strikes anything nearby with discharges. Visible by blue flashes and crackling.</text>
+	</string>
+	<string id="pda_enc_anom_mince">
+		<text>Vortex</text>
+	</string>
+	<string id="pda_enc_anom_mince_text">
+		<text>A gravitational anomaly. It pulls the victim to its center and tears it apart. The deadliest of the gravitational ones.</text>
+	</string>
+	<string id="pda_enc_anom_bfuzz">
+		<text>Burnt fuzz</text>
+	</string>
+	<string id="pda_enc_anom_bfuzz_text">
+		<text>Strands hanging from trees and walls that burn on contact. Dangerous for those who rush through.</text>
+	</string>
+	<string id="pda_enc_anom_torrd">
+		<text>Burner</text>
+	</string>
+	<string id="pda_enc_anom_torrd_text">
+		<text>A thermal anomaly. It releases a pillar of fire when something enters it.</text>
+	</string>
+	<string id="pda_enc_anom_radio">
+		<text>Radiation spot</text>
+	</string>
+	<string id="pda_enc_anom_radio_text">
+		<text>An area with a high radiation level. Without protection and antirad you will not last long here.</text>
+	</string>
+	<string id="pda_enc_grp_guide">
+		<text>Zone guide</text>
+	</string>
+	<string id="pda_enc_grp_places_zaton">
+		<text>Places: Zaton</text>
+	</string>
+	<string id="pda_enc_grp_places_jupiter">
+		<text>Places: Jupiter</text>
+	</string>
+	<string id="pda_enc_grp_places_pripyat">
+		<text>Places: Pripyat</text>
+	</string>
+	<string id="pda_enc_grp_characters">
+		<text>Characters</text>
+	</string>
+	<string id="pda_enc_grp_factions">
+		<text>Factions</text>
+	</string>
+	<string id="pda_enc_ach_earned">
+		<text>Achievement unlocked</text>
+	</string>
+	<string id="pda_enc_region_zaton">
+		<text>Zaton</text>
+	</string>
+	<string id="pda_enc_region_jupiter">
+		<text>Jupiter area</text>
+	</string>
+	<string id="pda_enc_region_pripyat">
+		<text>Pripyat</text>
+	</string>
+	<string id="pda_enc_guide_zone">
+		<text>The Zone</text>
+	</string>
+	<string id="pda_enc_guide_zone_text">
+		<text>The anomalous area around the Chernobyl NPP that appeared after the second explosion of 2006. Anomalies, mutants and emissions make it deadly, and artefacts make it tempting.</text>
+	</string>
+	<string id="pda_enc_guide_survival">
+		<text>Survival basics</text>
+	</string>
+	<string id="pda_enc_guide_survival_text">
+		<text>Watch bleeding and radiation: bandages and medkits stop the first, anti-rad drugs remove the second. Do not forget food and sleep. A heavy backpack tires you quickly, so leave the surplus in your personal box.\nBefore a raid check ammunition, weapon condition and suit protection.</text>
+	</string>
+	<string id="pda_enc_guide_emission">
+		<text>Emission</text>
+	</string>
+	<string id="pda_enc_guide_emission_text">
+		<text>A burst of anomalous energy from the centre of the Zone. The sky turns red and a heavy roar rises. The only salvation is a reliable shelter: the ship, a bunker, an underground passage or a solid building. Whoever stays outside dies. After an emission anomalies give birth to new artefacts.</text>
+	</string>
+	<string id="pda_enc_guide_psi">
+		<text>Psi influence</text>
+	</string>
+	<string id="pda_enc_guide_psi_text">
+		<text>Radiation that strikes the mind: vision blurs, voices and visions appear. It is produced by some mutants and by installations of the Zone. Suits with psi protection and drugs help, but the best way is to leave the affected area quickly.</text>
+	</string>
+	<string id="pda_enc_guide_radiation">
+		<text>Radiation</text>
+	</string>
+	<string id="pda_enc_guide_radiation_text">
+		<text>Invisible contaminated spots and many artefacts build up a dose in the body. The counter warns you of danger. Anti-rad drugs, vodka and some artefacts remove radiation.</text>
+	</string>
+	<string id="pda_enc_guide_anomalies">
+		<text>Anomalies</text>
+	</string>
+	<string id="pda_enc_guide_anomalies_text">
+		<text>Patches of space where the laws of physics are broken. Distorted air, electric discharges or caustic mist give them away. A thrown bolt helps to check the way. Artefacts are born inside large anomalies.</text>
+	</string>
+	<string id="pda_enc_guide_artefacts">
+		<text>Artefacts</text>
+	</string>
+	<string id="pda_enc_guide_artefacts_text">
+		<text>Creations of anomalies with unusual properties. They are carried in containers on the belt: the better the suit, the more slots. Almost every artefact gives something and takes something, so choose the set for the task.</text>
+	</string>
+	<string id="pda_enc_guide_detectors">
+		<text>Detectors</text>
+	</string>
+	<string id="pda_enc_guide_detectors_text">
+		<text>Without a detector an artefact cannot be seen. The Echo only reports a nearby find, the Bear shows the direction, the Veles displays the position on a screen, and the Svarog picks up the rarest samples and anomalies.</text>
+	</string>
+	<string id="pda_enc_guide_mutants">
+		<text>Mutants</text>
+	</string>
+	<string id="pda_enc_guide_mutants_text">
+		<text>Creatures changed by the Zone. Pack predators win by numbers, large beasts by strength, and the most dangerous ones attack the mind or hide. Pick the distance, weapon and ammunition for each opponent.</text>
+	</string>
+	<string id="pda_enc_guide_upgrades">
+		<text>Repair and upgrades</text>
+	</string>
+	<string id="pda_enc_guide_upgrades_text">
+		<text>Technicians repair weapons and suits and install upgrades. Complex modifications open after the master receives tool kits for basic, fine and calibration work.</text>
+	</string>
+	<string id="pda_enc_guide_travel">
+		<text>Travelling</text>
+	</string>
+	<string id="pda_enc_guide_travel_text">
+		<text>Guides lead between the areas: they know safe trails and charge for the service. A guide can also take you quickly to known places within an area.</text>
+	</string>
+	<string id="pda_enc_place_skadovsk_text">
+		<text>A grounded cargo ship that became the main refuge of Zaton stalkers: a bar, trade, a workshop and a reliable shelter from emissions.</text>
+	</string>
+	<string id="pda_enc_place_sawmill_text">
+		<text>An abandoned sawmill. Zombified stalkers often wander among the stacks and workshops.</text>
+	</string>
+	<string id="pda_enc_place_forestry_text">
+		<text>The old forestry is a handy meeting spot, so the interests of stalkers and bandits often clash here.</text>
+	</string>
+	<string id="pda_enc_place_swamp_text">
+		<text>A lowland with sticky water and mist. Keep to firm ground and stay alert.</text>
+	</string>
+	<string id="pda_enc_place_emerald_text">
+		<text>A deserted spot ruled by large predators. Hunters come here after dangerous prey.</text>
+	</string>
+	<string id="pda_enc_place_shevchenko_text">
+		<text>A ship stuck in a dried-up riverbed. The area is good for ambushes, and bandits make use of it.</text>
+	</string>
+	<string id="pda_enc_place_dredger_text">
+		<text>An abandoned dredger occupied by a small group of stalkers.</text>
+	</string>
+	<string id="pda_enc_place_cranes_text">
+		<text>Rusty port cranes at the former piers. An open spot with a wide view.</text>
+	</string>
+	<string id="pda_enc_place_waste_station_text">
+		<text>A waste processing station with a maze of buildings. A good position for a well-armed squad.</text>
+	</string>
+	<string id="pda_enc_place_circle_text">
+		<text>A former research complex. Bloodsuckers made their lair in its dark rooms.</text>
+	</string>
+	<string id="pda_enc_place_burnt_farm_text">
+		<text>A burnt farmstead: charred walls and a silence that should not be trusted.</text>
+	</string>
+	<string id="pda_enc_place_barge_text">
+		<text>An old barge far from the camps, home of a hermit and his dogs.</text>
+	</string>
+	<string id="pda_enc_place_gas_station_text">
+		<text>An abandoned roadside gas station. Both mutants and shady characters can be met among the ruins.</text>
+	</string>
+	<string id="pda_enc_place_bridge_text">
+		<text>A ruined bridge, a notable landmark where mutants often gather.</text>
+	</string>
+	<string id="pda_enc_place_plateau_text">
+		<text>High ground in the south of Zaton, an open terrain where snorks hunt.</text>
+	</string>
+	<string id="pda_enc_place_substation_text">
+		<text>Workshops by the substation. Their solid walls attract armed squads.</text>
+	</string>
+	<string id="pda_enc_place_claw_text">
+		<text>A large anomalous formation. Artefacts can be found among its dangerous spots.</text>
+	</string>
+	<string id="pda_enc_place_cauldron_text">
+		<text>An anomalous field in a hollow that attracts artefact hunters.</text>
+	</string>
+	<string id="pda_enc_place_scar_text">
+		<text>An anomaly cutting across the land. Enter it only with a detector.</text>
+	</string>
+	<string id="pda_enc_place_iron_forest_text">
+		<text>A forest of metal structures filled with electric discharges.</text>
+	</string>
+	<string id="pda_enc_place_circus_text">
+		<text>An anomaly where objects whirl as if in a ring. Be ready for a poltergeist.</text>
+	</string>
+	<string id="pda_enc_place_pine_oak_text">
+		<text>A notable anomalous grove often prowled by dogs.</text>
+	</string>
+	<string id="pda_enc_place_yanov_text">
+		<text>A railway station and the main camp of the area. Stalkers, Duty and Freedom share one roof; there is a bar, a technician and a medic.</text>
+	</string>
+	<string id="pda_enc_place_scientists_text">
+		<text>The mobile laboratory of the scientists. They buy samples, offer jobs and help with equipment.</text>
+	</string>
+	<string id="pda_enc_place_kopachi_text">
+		<text>An abandoned village where firefights often break out and zombified stalkers wander.</text>
+	</string>
+	<string id="pda_enc_place_cement_text">
+		<text>Old production blocks of the cement plant, teeming with tushkanos.</text>
+	</string>
+	<string id="pda_enc_place_quarry_text">
+		<text>A quarry with steep slopes, a place of searches and chance meetings.</text>
+	</string>
+	<string id="pda_enc_place_plant_text">
+		<text>The huge complex of the Jupiter plant that gave its name to the whole area.</text>
+	</string>
+	<string id="pda_enc_place_containers_text">
+		<text>A container depot, handy for those who want no witnesses.</text>
+	</string>
+	<string id="pda_enc_place_checkpoint_text">
+		<text>A checkpoint held by bandits.</text>
+	</string>
+	<string id="pda_enc_place_volkhov_text">
+		<text>The positions of an air defence complex. The machinery is long dead, the mutants are not.</text>
+	</string>
+	<string id="pda_enc_place_cooling_tower_text">
+		<text>A cooling tower seen from afar and the ruins around it.</text>
+	</string>
+	<string id="pda_enc_place_halt_text">
+		<text>A small halt by the tracks where all sorts of people look for rest.</text>
+	</string>
+	<string id="pda_enc_place_parking_text">
+		<text>A lot with abandoned vehicles.</text>
+	</string>
+	<string id="pda_enc_place_vent_text">
+		<text>The ventilation complex is the lair of a large predator. Entering without a good weapon is risky.</text>
+	</string>
+	<string id="pda_enc_place_tunnel_text">
+		<text>A dark tunnel inhabited by burers.</text>
+	</string>
+	<string id="pda_enc_place_grove_text">
+		<text>A grove changed by anomalous activity, where an unusual plant grows.</text>
+	</string>
+	<string id="pda_enc_place_ash_heap_text">
+		<text>A large thermal anomaly that interests the scientists.</text>
+	</string>
+	<string id="pda_enc_place_fens_text">
+		<text>An anomalous marsh with caustic fumes.</text>
+	</string>
+	<string id="pda_enc_place_bitumen_text">
+		<text>A stretch of sticky bitumen and anomalies frequented by snorks.</text>
+	</string>
+	<string id="pda_enc_place_laundry_text">
+		<text>A laundry turned into a military stronghold, the main safe place in the city.</text>
+	</string>
+	<string id="pda_enc_place_kindergarten_text">
+		<text>A kindergarten with an oppressive silence. Poltergeists have been seen here.</text>
+	</string>
+	<string id="pda_enc_place_prometheus_text">
+		<text>The cinema and the square around it in the city centre. The open space is exposed to fire from all sides.</text>
+	</string>
+	<string id="pda_enc_place_hospital_text">
+		<text>The city hospital where Monolith fanatics dug in.</text>
+	</string>
+	<string id="pda_enc_place_books_text">
+		<text>The bookshop building contested with the Monolith.</text>
+	</string>
+	<string id="pda_enc_place_grocery_text">
+		<text>An empty grocery store on one of the central streets.</text>
+	</string>
+	<string id="pda_enc_place_school_text">
+		<text>An old school. Snorks like to hide in its cramped classrooms and corridors.</text>
+	</string>
+	<string id="pda_enc_place_old_service_text">
+		<text>The old service centre where a burer settled.</text>
+	</string>
+	<string id="pda_enc_place_department_store_text">
+		<text>A department store that became home to packs of small and medium predators.</text>
+	</string>
+	<string id="pda_enc_place_jubilee_text">
+		<text>The multi-storey Jubilee centre. Every floor has to be fought for.</text>
+	</string>
+	<string id="pda_enc_place_dormitory_text">
+		<text>A dormitory around which the military and mercenaries clash.</text>
+	</string>
+	<string id="pda_enc_place_river_port_text">
+		<text>A river port with handy positions for Monolith snipers.</text>
+	</string>
+	<string id="pda_enc_place_vine_text">
+		<text>An anomaly with bizarre tangles that hides artefacts.</text>
+	</string>
+	<string id="pda_enc_place_volcano_text">
+		<text>A thermal anomaly right among the city blocks.</text>
+	</string>
+	<string id="pda_enc_char_degtyarev_text">
+		<text>A major of the Security Service sent into the Zone to investigate the helicopter crashes of Operation Fairway. He works undercover as a stalker.</text>
+	</string>
+	<string id="pda_enc_char_beard_text">
+		<text>The owner of the bar on the Skadovsk and a trader. He keeps order aboard and knows what happens in Zaton.</text>
+	</string>
+	<string id="pda_enc_char_kardan_text">
+		<text>The technician of the Skadovsk. He has golden hands but likes a drink. With good tools he takes on complex upgrades.</text>
+	</string>
+	<string id="pda_enc_char_nimble_text">
+		<text>A stalker who can get rare gear if you are ready to pay and wait.</text>
+	</string>
+	<string id="pda_enc_char_owl_text">
+		<text>He trades in something valued in the Zone no less than ammunition: information.</text>
+	</string>
+	<string id="pda_enc_char_tremor_text">
+		<text>The medic of Zaton. He helps the wounded and gives medical advice.</text>
+	</string>
+	<string id="pda_enc_char_sultan_text">
+		<text>The bandit boss of Zaton who dreams of taking over the Skadovsk.</text>
+	</string>
+	<string id="pda_enc_char_noah_text">
+		<text>An eccentric hermit from the old barge. He lives with dogs and prepares for a great disaster.</text>
+	</string>
+	<string id="pda_enc_char_pilot_text">
+		<text>A guide who knows the routes between the areas.</text>
+	</string>
+	<string id="pda_enc_char_gonta_text">
+		<text>A seasoned mutant hunter and the leader of a small team.</text>
+	</string>
+	<string id="pda_enc_char_morgan_text">
+		<text>A Duty member who sells the faction's property on the side.</text>
+	</string>
+	<string id="pda_enc_char_snag_text">
+		<text>A slippery character whose tips often smell of a setup.</text>
+	</string>
+	<string id="pda_enc_char_hawaiian_text">
+		<text>The barman and trader of Yanov who welcomes guests of the station.</text>
+	</string>
+	<string id="pda_enc_char_nitro_text">
+		<text>The inventive and enthusiastic technician of Yanov who can build anything from spare parts.</text>
+	</string>
+	<string id="pda_enc_char_loki_text">
+		<text>The commander of the Freedom squad at Yanov.</text>
+	</string>
+	<string id="pda_enc_char_shulga_text">
+		<text>A lieutenant colonel leading the Duty squad at Yanov.</text>
+	</string>
+	<string id="pda_enc_char_yar_text">
+		<text>An elderly Freedom fighter, careful and thorough.</text>
+	</string>
+	<string id="pda_enc_char_ozersky_text">
+		<text>The biochemist of the science expedition who studies samples from anomalies and creatures of the Zone.</text>
+	</string>
+	<string id="pda_enc_char_hermann_text">
+		<text>The physicist of the expedition, busy measuring anomalous activity.</text>
+	</string>
+	<string id="pda_enc_char_novikov_text">
+		<text>The technician of the science bunker, in charge of instruments and equipment.</text>
+	</string>
+	<string id="pda_enc_char_vano_text">
+		<text>A cheerful and honest stalker who fell into debt to bandits. A reliable comrade.</text>
+	</string>
+	<string id="pda_enc_char_zulus_text">
+		<text>A veteran with a heavy machine gun. A man of few words, indispensable on a hard march.</text>
+	</string>
+	<string id="pda_enc_char_sokolov_text">
+		<text>A lieutenant who survived a helicopter crash during Operation Fairway.</text>
+	</string>
+	<string id="pda_enc_char_kovalsky_text">
+		<text>The colonel commanding the surviving military in Pripyat.</text>
+	</string>
+	<string id="pda_enc_char_rogovets_text">
+		<text>The army medic of the unit stranded in the city.</text>
+	</string>
+	<string id="pda_enc_char_strelok_text">
+		<text>A legendary stalker who reached the very heart of the Zone and knows more about it than anyone.</text>
+	</string>
+	<string id="pda_enc_faction_stalker">
+		<text>Loners</text>
+	</string>
+	<string id="pda_enc_faction_stalker_text">
+		<text>Free stalkers bound by no oath. They live off artefacts and jobs and stick to their camps.</text>
+	</string>
+	<string id="pda_enc_faction_dolg">
+		<text>Duty</text>
+	</string>
+	<string id="pda_enc_faction_dolg_text">
+		<text>A paramilitary faction that sees the Zone as a threat to be contained. They value discipline.</text>
+	</string>
+	<string id="pda_enc_faction_freedom">
+		<text>Freedom</text>
+	</string>
+	<string id="pda_enc_faction_freedom_text">
+		<text>A faction that stands for open access to the Zone. Easy-going rules and an old feud with Duty.</text>
+	</string>
+	<string id="pda_enc_faction_bandit">
+		<text>Bandits</text>
+	</string>
+	<string id="pda_enc_faction_bandit_text">
+		<text>Those who prefer to take what others have found. Dangerous in groups and from ambush.</text>
+	</string>
+	<string id="pda_enc_faction_army">
+		<text>Military</text>
+	</string>
+	<string id="pda_enc_faction_army_text">
+		<text>Army units. After the failure of Operation Fairway the survivors entrenched in Pripyat.</text>
+	</string>
+	<string id="pda_enc_faction_ecolog">
+		<text>Scientists</text>
+	</string>
+	<string id="pda_enc_faction_ecolog_text">
+		<text>Researchers of the Zone. They pay for samples and data and need protection.</text>
+	</string>
+	<string id="pda_enc_faction_killer">
+		<text>Mercenaries</text>
+	</string>
+	<string id="pda_enc_faction_killer_text">
+		<text>Professionals working for unknown clients. Well armed and sparing with words.</text>
+	</string>
+	<string id="pda_enc_faction_monolith">
+		<text>Monolith</text>
+	</string>
+	<string id="pda_enc_faction_monolith_text">
+		<text>Fanatics guarding the centre of the Zone. They fight to the end and do not negotiate.</text>
+	</string>
+	<string id="pda_enc_faction_zombied">
+		<text>Zombified</text>
+	</string>
+	<string id="pda_enc_faction_zombied_text">
+		<text>People who lost their minds to psi influence. They wander armed and shoot at everything alive.</text>
+	</string>
+	<string id="pda_enc_tip_sm_tushk">
+		<text>Tactics: a shotgun and movement. Do not let the pack surround you.</text>
+	</string>
+	<string id="pda_enc_tip_sm_flesh">
+		<text>Tactics: stay off the line of its charge; you can save ammunition.</text>
+	</string>
+	<string id="pda_enc_tip_sm_dog_s">
+		<text>Tactics: put your back to a wall or climb up and pick them off one by one.</text>
+	</string>
+	<string id="pda_enc_tip_sm_boarw">
+		<text>Tactics: step aside at the last moment and fire after it.</text>
+	</string>
+	<string id="pda_enc_tip_sm_p_dog">
+		<text>Tactics: let it close in and do not spare the buckshot.</text>
+	</string>
+	<string id="pda_enc_tip_sm_dog_p">
+		<text>Tactics: look for the real beast; the phantoms vanish when it dies.</text>
+	</string>
+	<string id="pda_enc_tip_sm_snork">
+		<text>Tactics: watch the leap and meet it with a burst as it lands.</text>
+	</string>
+	<string id="pda_enc_tip_sm_blood">
+		<text>Tactics: listen for breathing, watch for distorted air, cover your back.</text>
+	</string>
+	<string id="pda_enc_tip_sm_poltr">
+		<text>Tactics: shoot at the source of movement and take cover from flying objects.</text>
+	</string>
+	<string id="pda_enc_tip_sm_contr">
+		<text>Tactics: break line of sight behind cover and close in by dashes.</text>
+	</string>
+	<string id="pda_enc_tip_sm_burer">
+		<text>Tactics: fire when the shield is down and keep an eye on your weapon.</text>
+	</string>
+	<string id="pda_enc_tip_sm_chims">
+		<text>Tactics: a powerful weapon, constant movement and obstacles between you.</text>
+	</string>
+	<string id="pda_enc_tip_sm_giant">
+		<text>Tactics: get where it cannot reach and shoot from a distance.</text>
+	</string>
+	<string id="pda_enc_tip_zs_mbald">
+		<text>Advice: go around and check the way with bolts.</text>
+	</string>
+	<string id="pda_enc_tip_zs_galan">
+		<text>Advice: wait for a pause and pass between discharges.</text>
+	</string>
+	<string id="pda_enc_tip_zs_mince">
+		<text>Advice: back away at the first pull.</text>
+	</string>
+	<string id="pda_enc_tip_zs_bfuzz">
+		<text>Advice: a suit with chemical protection and a medkit at hand will help.</text>
+	</string>
+	<string id="pda_enc_tip_zs_torrd">
+		<text>Advice: do not linger nearby and watch for flares.</text>
+	</string>
+	<string id="pda_enc_tip_zs_radio">
+		<text>Advice: watch the counter and take anti-rad after leaving.</text>
+	</string>
 </string_table>
