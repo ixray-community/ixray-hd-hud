@@ -8,37 +8,17 @@ on:
             - "**"
         paths:
             - ".github/workflows/**"
-            - "anims/**"
-            - "configs/**"
-            - "levels/**"
-            - "meshes/**"
-            - "fonts/**"
-            - "scripts/**"
-            - "shaders/**"
-            - "sounds/**"
-            - "spawns/**"
-            - "textures/**"
+            - "RenewedPerception*/**"
             - "README.md"
             - "LICENSE.txt"
-            - "addon.init"
     pull_request:
         branches:
             - "**"
         paths:
             - ".github/workflows/**"
-            - "anims/**"
-            - "configs/**"
-            - "levels/**"
-            - "meshes/**"
-            - "fonts/**"
-            - "scripts/**"
-            - "shaders/**"
-            - "sounds/**"
-            - "spawns/**"
-            - "textures/**"
+            - "RenewedPerception*/**"
             - "README.md"
             - "LICENSE.txt"
-            - "addon.init"
 
 defaults:
     run:
@@ -69,38 +49,9 @@ jobs:
                   $path = Join-Path $addons $repository
                   New-Item -ItemType Directory -Path $path -Force | Out-Null
 
-                  # Move folders
-                  $folders = @(
-                      "anims",
-                      "configs",
-                      "levels",
-                      "meshes",
-                      "fonts",
-                      "scripts",
-                      "shaders",
-                      "sounds",
-                      "spawns",
-                      "textures"
-                  )
-                  foreach ($folder in $folders)
-                  {
-                      if (Test-Path $folder -ErrorAction SilentlyContinue)
-                      {
-                          Move-Item -Path $folder -Destination $path -Force
-                      }
-                  }
-
-                  # Move files
-                  $files = @(
-                      "addon.init"
-                  )
-                  foreach ($file in $files)
-                  {
-                      if (Test-Path $file -ErrorAction SilentlyContinue)
-                      {
-                          Move-Item -Path $file -Destination $path -Force
-                      }
-                  }
+                  # Move addon modules
+                  Get-ChildItem -Directory -Filter "RenewedPerception*" |
+                      Move-Item -Destination $path -Force
 
                   # Move all
                   New-Item -ItemType Directory -Path temp -Force | Out-Null

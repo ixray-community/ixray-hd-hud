@@ -1,22 +1,22 @@
 <w>
-  <main x="0" y="0" width="1024" height="768">
-    <_auto_static x="512" y="384" width="115" height="115" alignment="c" stretch="1" heading="1" xform_anim="xfrom_rotate_3sec" xform_anim_cyclic="1">
-      <texture>ui_icons_newPDA_Crclbig_h</texture>
-    </_auto_static>
-  </main>
+	<main x="0" y="0" width="1024" height="768">
+	<_auto_static x="512" y="384" width="115" height="115" alignment="c" stretch="1" heading="1" xform_anim="xfrom_rotate_3sec" xform_anim_cyclic="1">
+		<texture>ui_icons_newPDA_Crclbig_h</texture>
+	</_auto_static>
+	</main>
 	<speech_menu x="260" y="550" width="300" height="265" always_show_scroll="0">
-		<text font="letterica16" r="238" g="224" b="198"/>		
+		<text font="letterica16" r="238" g="224" b="198"/>
 	</speech_menu>
-	
+
 	<progress_bar_health x="33" y="5" width="110" height="10" horz="1" min="0" max="100" pos="0">
 		<progress>
 			<texture>ui_hud_shk_health</texture>
 		</progress>
 	</progress_bar_health>
 
-	
+
 	<static_armor x="860" y="622" width="155" height="34" stretch="1">
-		<texture>ui_hud_shkala_armor</texture>		
+		<texture>ui_hud_shkala_armor</texture>
 		<auto_static x="4" y="6" width="15" height="18" stretch="1">
 			<texture>ui_hud_icon_armour</texture>
 		</auto_static>
@@ -27,7 +27,7 @@
 			<texture>ui_hud_shk_armour</texture>
 		</progress>
 	</progress_bar_armor>
-	
+
 	<quick_info x="1" y="650" width="1022" height="50" complex_mode="1" light_anim="ui_btn_hint"  la_cyclic="0" la_texture="0" la_text="1" la_alpha="1">
 		<text align="c" font="graffiti22" r="225" g="225" b="250" a="255" />
 	</quick_info>
@@ -55,17 +55,17 @@
 		<texture>ui_hud_icon_psycho</texture>
 	</psy_health_static>
 
-    <indicator_starvation x="935" y="704" width="26" height="35" stretch="1"/>
-    <indicator_thrist x="959" y="704" width="26" height="35" stretch="1"/>
-    <indicator_psy x="911" y="704" width="26" height="35" stretch="1"/>
-    <indicator_overweight x="980" y="704" width="26" height="35" stretch="1"/>
-    <indicator_radiation x="887" y="704" width="26" height="35" stretch="1"/>
-    <indicator_bleeding x="863" y="704" width="26" height="35" stretch="1"/>
+	<indicator_starvation x="935" y="704" width="26" height="35" stretch="1"/>
+	<indicator_thrist x="959" y="704" width="26" height="35" stretch="1"/>
+	<indicator_psy x="911" y="704" width="26" height="35" stretch="1"/>
+	<indicator_overweight x="980" y="704" width="26" height="35" stretch="1"/>
+	<indicator_radiation x="887" y="704" width="26" height="35" stretch="1"/>
+	<indicator_bleeding x="863" y="704" width="26" height="35" stretch="1"/>
 
 	<invincible_static x="0" y="0" width="53" height="64" stretch="1">
 		<texture>ui_hud_icon_goodmode</texture>
 	</invincible_static>
-	
+
 	<can_sleep_static x="0" y="0" width="53" height="64" stretch="1">
 		<texture>ui_hud_icon_sleep</texture>
 	</can_sleep_static>
@@ -84,7 +84,7 @@
 
 	<pick_up_item x="437" y="400" width="150" height="100"/>
 
-	<new_contact_snd>detectors\contact_1</new_contact_snd>	
+	<new_contact_snd>detectors\contact_1</new_contact_snd>
 
 	<quick_slot0 x="436" y="705" width="20" height="27" stretch="1">
 		<auto_static x="-5" y="-9" width="32" height="50" stretch="1">
@@ -165,12 +165,12 @@
 			</progress>
 		</progress_bar_health>
 
-    <progress_bar_stamina x="17" y="56" width="120" height="9" horz="1" min="0" max="1" pos="0"
+	<progress_bar_stamina x="17" y="56" width="120" height="9" horz="1" min="0" max="1" pos="0"
 	expression="fltPlayerPower">
-      <progress stretch="1">
-        <texture>ui_inGame2_armor_new_progress</texture>
-      </progress>
-    </progress_bar_stamina>
+		<progress stretch="1">
+		<texture>ui_inGame2_armor_new_progress</texture>
+		</progress>
+	</progress_bar_stamina>
 
 		<static_ammo_adaptive x="17" y="-28" width="60" height="34" separator="/">
 			<clip_text x="0" y="0" width="40" height="37">
@@ -195,7 +195,7 @@
 			<mode_mapping text="3" icon="ui_inGame2_icon_fmode_3burst"/>
 			<text font="arial_14" align="c" color="ui_2" />
 		</static_fire_mode>
-	
+
 	</hud_states>
 
 </w>

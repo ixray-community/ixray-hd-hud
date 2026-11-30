@@ -1,17 +1,17 @@
 <w>
-    <file name="ui\ui_actor_hint_wnd" scale="2">
+	<file name="ui\ui_actor_hint_wnd" scale="2">
 
-	    	<texture id="ui_inGame2_PDA_icon_Stalker_VIP" x="426" y="544" width="22" height="22" />
-	    	<texture id="ui_inGame2_PDA_icon_Question" x="426" y="575" width="22" height="22" />
-		
-	    	<texture id="ui_inGame2_PDA_icon_Stalker_VIP_small" x="458" y="544" width="16" height="16" />
-	    	<texture id="ui_inGame2_PDA_icon_Question_small" x="458" y="575" width="16" height="16" />
+			<texture id="ui_inGame2_PDA_icon_Stalker_VIP" x="426" y="544" width="22" height="22" />
+			<texture id="ui_inGame2_PDA_icon_Question" x="426" y="575" width="22" height="22" />
 
-	    	<texture id="ui_inGame2_PDA_icon_Primary_mission" x="3" y="562" width="25" height="25" />
-	    	<texture id="ui_inGame2_PDA_icon_Secondary_mission" x="3" y="532" width="25" height="25" />
+			<texture id="ui_inGame2_PDA_icon_Stalker_VIP_small" x="458" y="544" width="16" height="16" />
+			<texture id="ui_inGame2_PDA_icon_Question_small" x="458" y="575" width="16" height="16" />
 
-	    	<texture id="ui_inGame2_PDA_icon_location_legend" x="3" y="587" width="42" height="42" />
-			
+			<texture id="ui_inGame2_PDA_icon_Primary_mission" x="3" y="562" width="25" height="25" />
+			<texture id="ui_inGame2_PDA_icon_Secondary_mission" x="3" y="532" width="25" height="25" />
+
+			<texture id="ui_inGame2_PDA_icon_location_legend" x="3" y="587" width="42" height="42" />
+
 			<texture id="npc_marker_squad_leader" x="389" y="449" width="20" height="20" />
 			<texture id="npc_marker_common" x="361" y="449" width="20" height="20" />
 			<texture id="npc_marker_deadbody" x="338" y="449" width="20" height="20" />
@@ -24,7 +24,7 @@
 			<texture id="ui_pda2_death_actor_2" x="338" y="449" width="20" height="20" />
 	</file>
 
-    <file name="ui\ui_actor_sleep_screen">
+	<file name="ui\ui_actor_sleep_screen">
 
 		<texture id="ui_inGame2_Detector_icon_electro_big" x="0" y="532" width="34" height="34" />
 		<texture id="ui_inGame2_Detector_icon_fire_big" x="35" y="532" width="34" height="34" />
@@ -33,8 +33,8 @@
 
 		<texture id="ui_inGame2_Detector_icon_artefact" x="2" y="569" width="8" height="8" />
 
-	    <texture id="ui_inGame2_PDA_icon_location" x="0" y="585" width="205" height="205" />
-   </file>
+		<texture id="ui_inGame2_PDA_icon_location" x="0" y="585" width="205" height="205" />
+	</file>
 
 	<file name="ui\ui_pda_isons_set" scale="2">
 		<texture id="ui_inGame2_PDA_icon_location_2" x="0" y="0" width="128" height="128" />

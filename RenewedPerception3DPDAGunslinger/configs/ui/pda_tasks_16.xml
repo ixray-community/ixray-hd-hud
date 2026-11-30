@@ -153,15 +153,6 @@
 			<texture_h>ui_RP2_pda_control_map_button_3_h</texture_h>
 			<texture_d>ui_RP2_pda_control_map_button_3_d</texture_d>
 		</btn_nav_3>
-		<!--
-		<btn_nav_4 x="0" y="108" width="19" height="25" hint="ui_task_btn_focus_center" stretch="1">
-			<window_name>btn_nav_task_focus</window_name>
-			<texture_e>ui_RP2_BtnFocus</texture_e>
-			<texture_t>ui_RP2_BtnFocus</texture_t>
-			<texture_h>ui_RP2_BtnFocus</texture_h>
-			<texture_d>ui_RP2_BtnFocus</texture_d>
-		</btn_nav_4>
-		-->
 	</btn_nav_parent>
 
 	<second_task_wnd x="0" y="0" width="360" height="646">

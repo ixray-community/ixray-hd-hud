@@ -13,17 +13,17 @@
 	<indicator_intoxication override="remove"/>
 
 	<indicator_stack_panel override="remove"/>
-	<indicator_stack_panel x="765" y="664" width="198" height="30" sp_align="right" spacing="6" override="add"/>
-	<indicator_starvation x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_helmet_broken x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_outfit_broken x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_weapon_broken x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_overweight x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_radiation x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_bleeding x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_thirst x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_sleepiness x="0" y="0" width="22" height="30" stretch="1" override="add"/>
-	<indicator_intoxication x="0" y="0" width="22" height="30" stretch="1" override="add"/>
+	<indicator_stack_panel x="775" y="664" width="198" height="28" sp_align="right" spacing="6" override="add"/>
+	<indicator_starvation x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_helmet_broken x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_outfit_broken x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_weapon_broken x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_overweight x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_radiation x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_bleeding x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_thirst x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_sleepiness x="0" y="0" width="20" height="28" stretch="1" override="add"/>
+	<indicator_intoxication x="0" y="0" width="20" height="28" stretch="1" override="add"/>
 
 	<indicator_booster_psy override="remove"/>
 	<indicator_booster_radia override="remove"/>
@@ -200,7 +200,7 @@
 		<progress_bar_health x="911" y="738" width="95" height="16" stretch="1" horz="1" min="0" max="1" pos="0"
 			expression="floor(fltPlayerHealth * 55.0) / 55.0" override="replace">
 			<progress stretch="1">
-				<texture r="161" g="76" b="66" gradient="h" gradient_r="242" gradient_g="110" gradient_b="82">ui_inGame2_Patroni_HUD_red_bar</texture>
+				<texture r="163" g="44" b="44" gradient="h" gradient_r="206" gradient_g="32" gradient_b="32">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
 		</progress_bar_health>
 
@@ -223,18 +223,6 @@
 				<text complex_mode="0" font="font_oswald_18" r="233" g="229" b="214" a="128" align="l" vert_align="c"/>
 			</total_text>
 		</static_ammo_adaptive>
-<!--
-		<static_ammo_qualitative x="921.000" y="690.000" width="75" height="25" stretch="1" override="add">
-			<text complex_mode="0" font="font_oswald_18" r="230" g="236" b="236" a="255" align="l" vert_align="c"/>
-			<color_full r="230" g="236" b="236" a="255"/>
-			<color_critical r="220" g="48" b="48" a="255"/>
-				<level id="empty" max_ratio="0" text="st_hud_ammo_qual_empty"/>
-				<level id="almost_empty" max_ratio="0.15" text="st_hud_ammo_qual_almost_empty"/>
-				<level id="low" max_ratio="0.35" text="st_hud_ammo_qual_low"/>
-				<level id="enough" max_ratio="0.75" text="st_hud_ammo_qual_enough"/>
-				<level id="full" max_ratio="1" text="st_hud_ammo_qual_full"/>
-		</static_ammo_qualitative>
--->
 
 		<static_wpn_icon x="990.000" y="710" width="45" height="24" align="c" alignment="c" stretch="1" 
 						caliber="1" hud_group_catalog="hud_group_catalog.xml" override="replace">
@@ -250,23 +238,6 @@
 			</caliber_icon>
 		</static_wpn_icon>
 
-<!--
-		<static_wpn_icon x="500" y="692" width="50" height="30" align="l" alignment="c" stretch="1" caliber="1" hud_group_catalog="hud_group_catalog.xml" override="replace">
-			<caliber_text x="0" y="8" width="50" height="20" stretch="1">
-				<text font="font_oswald_20" align="c" vert_align="c" r="230" g="236" b="236" a="255"/>
-			</caliber_text>
-		</static_wpn_icon>
--->
-<!--
-		<static_fire_mode x="885" y="680" width="30" height="20" stretch="1" use_text_labels="1" override="replace">
-			<mode_label text="1" st="ui_fire_mode_single"/>
-			<mode_label text="A" st="ui_fire_mode_auto"/>
-			<mode_label text="a" st="ui_fire_mode_auto"/>
-			<mode_label text="2" st="ui_fire_mode_burst_2"/>
-			<mode_label text="3" st="ui_fire_mode_burst_3"/>
-			<text font="font_oswald_20" r="201" g="198" b="198" a="255" align="c" vert_align="c"/>
-		</static_fire_mode>
--->
 		<static_fire_mode x="899" y="707" width="14" height="17" stretch="1" use_icon="1" override="replace">
 			<mode_mapping text="1" icon="ui_inGame2_icon_fmode_1"/>
 			<mode_mapping text="A" icon="ui_inGame2_icon_fmode_a"/>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="windows-1252" ?>
+<string_table>
+	<string id="st_rp_tip_stats">
+		<text>SPECIFICATIONS</text>
+	</string>
+	<string id="st_rp_tip_protection">
+		<text>PROTECTION</text>
+	</string>
+	<string id="st_rp_tip_properties">
+		<text>PROPERTIES</text>
+	</string>
+	<string id="st_rp_tip_effects">
+		<text>EFFECTS</text>
+	</string>
+	<string id="st_rp_tip_upgrades">
+		<text>UPGRADES</text>
+	</string>
+</string_table>

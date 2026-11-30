@@ -1,14 +1,14 @@
 <w>
-    <file name="ui\ui_inventory_new">
-	    <texture id="ui_inGame2_inventory_backpack_new" x="2822" y="0" width="1274" height="2048" />
-	    <texture id="ui_inGame2_inventory_slots_new" x="1714" y="0" width="1108" height="2048" />
-	    <texture id="ui_inGame2_inventory_health_progess_new" x="1073" y="13" width="616" height="32" />
-	    <texture id="ui_inGame2_inventory_condition_progess_new" x="1465" y="47" width="224" height="10" />
-	    <texture id="ui_inGame2_inventory_character_overlay_new" x="0" y="0" width="538" height="313" />
-	    <texture id="ui_inGame2_inventory_detector_highlight_cs" x="1076" y="543" width="280" height="165" />
-	    <texture id="ui_inGame2_inventory_outfit_highlight_cs" x="1076" y="70" width="280" height="441" />
-	    <texture id="ui_inGame2_inventory_weapon_highlight_cs" x="1418" y="70" width="275" height="835" />
-	    <texture id="ui_inGame2_inventory_bleeding" x="1301" y="724" width="84" height="84" />
+	<file name="ui\ui_inventory_new">
+		<texture id="ui_inGame2_inventory_backpack_new" x="2822" y="0" width="1274" height="2048" />
+		<texture id="ui_inGame2_inventory_slots_new" x="1714" y="0" width="1108" height="2048" />
+		<texture id="ui_inGame2_inventory_health_progess_new" x="1073" y="13" width="616" height="32" />
+		<texture id="ui_inGame2_inventory_condition_progess_new" x="1465" y="47" width="224" height="10" />
+		<texture id="ui_inGame2_inventory_character_overlay_new" x="0" y="0" width="538" height="313" />
+		<texture id="ui_inGame2_inventory_detector_highlight_cs" x="1076" y="543" width="280" height="165" />
+		<texture id="ui_inGame2_inventory_outfit_highlight_cs" x="1076" y="70" width="280" height="441" />
+		<texture id="ui_inGame2_inventory_weapon_highlight_cs" x="1418" y="70" width="275" height="835" />
+		<texture id="ui_inGame2_inventory_bleeding" x="1301" y="724" width="84" height="84" />
 		<texture id="ui_inGame2_inventory_rad_overlay" x="569" y="23" width="275" height="275"/>
 		<texture id="ui_inGame2_inventory_indicator_arrow" x="897" y="107" width="14" height="70"/>
 		<texture id="ui_inGame2_inventory_indicator_arrow_main" x="919" y="107" width="14" height="70"/>

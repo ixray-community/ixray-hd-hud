@@ -1,5 +1,5 @@
 <w>
-    <file name="ui\ui_actor_dialog_new_screen" scale="2">
-	    <texture id="ui_actor_dialog_new_screen" x="0" y="0" width="477" height="754" />
-   </file>
+	<file name="ui\ui_actor_dialog_new_screen" scale="2">
+		<texture id="ui_actor_dialog_new_screen" x="0" y="0" width="477" height="754" />
+	</file>
 </w>

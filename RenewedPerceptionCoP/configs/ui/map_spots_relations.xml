@@ -33,15 +33,4 @@
 		<texture r="130" g="141" b="150">ui_mmap_death_actor_2</texture>
 		<compass x="0" y="0" width="11.5" height="11.5" max_dist="10" vert_align="center" r="130" g="141" b="150">ui_mmap_death_actor_2<shadows thickness="0"/></compass>
 	</deadbody_mini_spot>
-	
-<!-- map_spot_new_xform
 
-  <location_squad_attack_point>
-    <mini_map spot="location_squad_attack_point_spot_mini"/>
-  </location_squad_attack_point>
-  <location_squad_attack_point_spot_mini x="0" y="0" width="9" height="9" alignment="c" stretch="1" scale_min="3.0" scale_max="5.1" scale="0" location_level="10">
-    <texture r="11" g="178" b="248">ui_mmap_common_actor</texture>
-  </location_squad_attack_point_spot_mini>
-
-
--->

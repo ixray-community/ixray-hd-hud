@@ -2,20 +2,20 @@
 <window>
 	<minimap>
 		<level_frame x="14" y="570" width="140" height="170"/>
-		
-		<background x="-6" y="534" width="187" height="250" stretch="1"> 
+
+		<background x="-6" y="534" width="187" height="250" stretch="1">
 			<texture>ui_inGame2_minimap_new_background</texture>
-			
+
 			<dist_text x="35" y="210" width="38" height="14">
 				<text align="l" font="font_oswald_20"/>
 			</dist_text>
 		</background>
-		
+
 		<compass x="117" y="18" width="31" height="31" heading="1" s_tretch="0">
 			<texture a="0">ui_hud_compas</texture>
 		</compass>
-		
-		<center width="3" height="4" alignment="c" stretch="1"> 
+
+		<center width="3" height="4" alignment="c" stretch="1">
 			<texture >ui_minimap_point</texture>
 		</center>
 

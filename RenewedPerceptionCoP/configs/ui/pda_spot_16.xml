@@ -8,7 +8,7 @@
 	<spot_name_edit x="402" y="315" width="192" height="50">
 		<text x="5" font="font_rubik_18" vert_align="c" align="l"/>
 		<texture>ui_inGame2_edit_wnd</texture>
-	</spot_name_edit>	
+	</spot_name_edit>
 
 	<btn_apply x="391" y="358" width="80" height="22" check_mode="0">
 		<text font="font_rubik_18">ui_inv_ok</text>

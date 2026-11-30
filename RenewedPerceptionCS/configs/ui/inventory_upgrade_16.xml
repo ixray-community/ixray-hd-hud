@@ -1,364 +1,361 @@
 <w>
-  <main x="0" y="0" width="400" height="768">
-  </main>
-  <scheme x="0" y="280" width="276" height="488" />
-  <property x="127" y="15" width="16" height="19" />
-  
-  <background x="0" y="0" width="360" height="768" stretch="1">
-    <texture>ui_gunsl_tech_16</texture>
-  </background>
-  
-  <!--delimiter  x="0" y="260" width="275" height="19" stretch="1">
-    <texture>ui_inv_delimiter</texture>
-  </delimiter-->
-  
-  <repair_button x="305" y="212" width="47" height="57" stretch="1">
-    <window_name>repair_button</window_name>
+	<main x="0" y="0" width="400" height="768">
+	</main>
+	<scheme x="0" y="280" width="276" height="488" />
+	<property x="127" y="15" width="16" height="19" />
+
+	<background x="0" y="0" width="360" height="768" stretch="1">
+	<texture>ui_gunsl_tech_16</texture>
+	</background>
+
+
+	<repair_button x="305" y="212" width="47" height="57" stretch="1">
+	<window_name>repair_button</window_name>
 	<texture>ui_bt_repair</texture>
 	<hint_text delay="800">ui_repair_button_hint</hint_text>
-  </repair_button>
+	</repair_button>
 
-  <disassemble_button x="305" y="152" width="47" height="57" stretch="1">
-    <window_name>gunsl_disassemble_button</window_name>
+	<disassemble_button x="305" y="152" width="47" height="57" stretch="1">
+	<window_name>gunsl_disassemble_button</window_name>
 	<texture>ui_gunsl_bt_disassemble</texture>
 	<hint_text delay="800">ui_gunsl_disassemble_button_hint</hint_text>
-  </disassemble_button>
+	</disassemble_button>
 
-  <border texture="ui_bt_upgrade_border" />
-  <inking texture="ui_bt_upgrade_chain" />
+	<border texture="ui_bt_upgrade_border" />
+	<inking texture="ui_bt_upgrade_chain" />
 
-  <cell_states>
-    <state>
-      <type>enabled</type>
-      <back_texture></back_texture>
-    </state>
+	<cell_states>
+	<state>
+		<type>enabled</type>
+		<back_texture></back_texture>
+	</state>
 
-    <state>
-      <type>highlight</type>
-      <back_texture></back_texture>
-    </state>
+	<state>
+		<type>highlight</type>
+		<back_texture></back_texture>
+	</state>
 
-    <state>
-      <type>touched</type>
-      <back_texture></back_texture>
-    </state>
+	<state>
+		<type>touched</type>
+		<back_texture></back_texture>
+	</state>
 
-    <state>
-      <type>selected</type>
-      <back_texture>ui_bt_upgrade_taken</back_texture>
-    </state>
+	<state>
+		<type>selected</type>
+		<back_texture>ui_bt_upgrade_taken</back_texture>
+	</state>
 
-    <state>
-      <type>unknown</type>
-      <back_texture>ui_bt_upgrade_unknown</back_texture>
-    </state>
-	
-    <state>
-      <type>disabled_parent</type>
-      <back_texture>ui_bt_upgrade_not_allowed</back_texture>
-    </state>
+	<state>
+		<type>unknown</type>
+		<back_texture>ui_bt_upgrade_unknown</back_texture>
+	</state>
 
-    <state>
-      <type>disabled_group</type>
-      <back_texture>ui_bt_upgrade_dissabled</back_texture>
-    </state>
+	<state>
+		<type>disabled_parent</type>
+		<back_texture>ui_bt_upgrade_not_allowed</back_texture>
+	</state>
 
-    <state>
-      <type>disabled_money</type>
-      <back_texture>ui_bt_upgrade_not_allowed</back_texture>
-    </state>
-	
-    <state>
-      <type>disabled_quest</type>
-      <back_texture>ui_bt_upgrade_not_allowed</back_texture>
-    </state>
+	<state>
+		<type>disabled_group</type>
+		<back_texture>ui_bt_upgrade_dissabled</back_texture>
+	</state>
 
-  </cell_states>
+	<state>
+		<type>disabled_money</type>
+		<back_texture>ui_bt_upgrade_not_allowed</back_texture>
+	</state>
 
-  <templates>
+	<state>
+		<type>disabled_quest</type>
+		<back_texture>ui_bt_upgrade_not_allowed</back_texture>
+	</state>
+
+	</cell_states>
+
+	<templates>
 	<cell_item   x="0"  y="0"  width="58"  height="40"/>
-  	<cell_border x="-4" y="-5" width="88" height="56"/>
+	<cell_border x="-4" y="-5" width="88" height="56"/>
 <!-- outfit upgrade schemes -->
-    <template name="upgrade_scheme_u20a">
+	<template name="upgrade_scheme_u20a">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-     </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+	</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="195" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-        <cell x="100" y="335" />
-        <cell x="100" y="385" />
-      </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="195" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		<cell x="100" y="335" />
+		<cell x="100" y="385" />
+		</column>
 
-      <column>
-        <cell x="183" y="50"  />
-        <cell x="183" y="100" />
-        <cell x="183" y="195" />
-        <cell x="183" y="290" />       
-      </column>
+		<column>
+		<cell x="183" y="50"  />
+		<cell x="183" y="100" />
+		<cell x="183" y="195" />
+		<cell x="183" y="290" />
+		</column>
 
-    </template>
+	</template>
 		<template name="upgrade_scheme_u19a">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-     </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+	</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="195" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-        <cell x="100" y="335" />        
-      </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="195" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		<cell x="100" y="335" />
+		</column>
 
-      <column>
-        <cell x="183" y="50"  />
-        <cell x="183" y="100" />
-        <cell x="183" y="195" />
-        <cell x="183" y="290" />       
-      </column>
-	
+		<column>
+		<cell x="183" y="50"  />
+		<cell x="183" y="100" />
+		<cell x="183" y="195" />
+		<cell x="183" y="290" />
+		</column>
+
 	</template>
-	   <template name="upgrade_scheme_u17a">
+		<template name="upgrade_scheme_u17a">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+		</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-        <cell x="100" y="385" />
-       </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		<cell x="100" y="385" />
+		</column>
 
-      <column>
-        <cell x="183" y="145" />
-        <cell x="183" y="195" />
-        <cell x="183" y="385" />
-      </column>
+		<column>
+		<cell x="183" y="145" />
+		<cell x="183" y="195" />
+		<cell x="183" y="385" />
+		</column>
 
-    </template>
+	</template>
 
-   <template name="upgrade_scheme_u16a">
+	<template name="upgrade_scheme_u16a">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+		</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-        <cell x="100" y="385" />
-       </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		<cell x="100" y="385" />
+		</column>
 
-      <column>
-        <cell x="183" y="145" />
-        <cell x="183" y="195" />
-      </column>
+		<column>
+		<cell x="183" y="145" />
+		<cell x="183" y="195" />
+		</column>
 
-    </template>	
+	</template>
 
-   <template name="upgrade_scheme_cs_heavy_outfit">
+	<template name="upgrade_scheme_cs_heavy_outfit">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-       </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		</column>
 
-      <column>
-        <cell x="183" y="145" />
-        <cell x="183" y="195" />
-      </column>
+		<column>
+		<cell x="183" y="145" />
+		<cell x="183" y="195" />
+		</column>
 
-    </template>	
-	
+	</template>
+
 	<template name="upgrade_scheme_u15a">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+		</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-        <cell x="100" y="385" />
-       </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		<cell x="100" y="385" />
+		</column>
 
-      <column>
-        <cell x="183" y="385" />
-      </column>
+		<column>
+		<cell x="183" y="385" />
+		</column>
 
-    </template>		
-	
+	</template>
+
 	<template name="upgrade_scheme_u15">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+		</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-       </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		</column>
 
-      <column>
-        <cell x="183" y="145" />
-        <cell x="183" y="195" />
-      </column>
+		<column>
+		<cell x="183" y="145" />
+		<cell x="183" y="195" />
+		</column>
 
-    </template>	
+	</template>
 
 	<template name="upgrade_scheme_u14b">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+		</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
 		<cell x="100" y="385" />
-      </column>
+		</column>
 
-    </template>
-		
+	</template>
+
 	<template name="upgrade_scheme_u13a">
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-        <cell x="17" y="240" />
-        <cell x="17" y="290" />
-        <cell x="17" y="335" />
-        <cell x="17" y="385" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		<cell x="17" y="240" />
+		<cell x="17" y="290" />
+		<cell x="17" y="335" />
+		<cell x="17" y="385" />
+		</column>
 
-      <column>
-        <cell x="100" y="50"  />
-        <cell x="100" y="100" />
-        <cell x="100" y="240" />
-        <cell x="100" y="290" />
-      </column>
+		<column>
+		<cell x="100" y="50"  />
+		<cell x="100" y="100" />
+		<cell x="100" y="240" />
+		<cell x="100" y="290" />
+		</column>
 
-    </template>	
-	
-    <template name="upgrade_scheme_novice_outfit">
+	</template>
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="50"  />
-        <cell x="17" y="100" />
-        <cell x="17" y="145" />
-        <cell x="17" y="195" />
-      </column>
+	<template name="upgrade_scheme_novice_outfit">
 
-      <column>
-        <cell x="100" y="195" />
-      </column>
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="50"  />
+		<cell x="17" y="100" />
+		<cell x="17" y="145" />
+		<cell x="17" y="195" />
+		</column>
 
-    </template>	
-	
-    <template name="upgrade_scheme_u7">
+		<column>
+		<cell x="100" y="195" />
+		</column>
 
-      <column>
-        <cell x="17" y="5"   />
-        <cell x="17" y="55"  />
-        <cell x="17" y="105" />
-        <cell x="17" y="155" />
-        <cell x="17" y="205" />
-        <cell x="17" y="255" />
-        <cell x="17" y="305" />
-      </column>
+	</template>
 
-    </template>
+	<template name="upgrade_scheme_u7">
+
+		<column>
+		<cell x="17" y="5"   />
+		<cell x="17" y="55"  />
+		<cell x="17" y="105" />
+		<cell x="17" y="155" />
+		<cell x="17" y="205" />
+		<cell x="17" y="255" />
+		<cell x="17" y="305" />
+		</column>
+
+	</template>
 
 <!-- weapon upgrade schemes -->
 
@@ -384,55 +381,55 @@
 				<cell x="17" y="410" point_x="249" point_y="170" /> <!-- sights -->
 			</column>
 		</template>
-	    <template name="upgrade_scheme_desert_eagle">
-	        <column>
-	            <cell x="17" y="24" point_x="120" point_y="160"/>
-	            <cell x="17" y="126" point_x="205" point_y="170"/>
-	            <cell x="17" y="228" point_x="105" point_y="185"/>
-	            <cell x="17" y="330" point_x="135" point_y="200"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="24" point_x="90" point_y="155"/>
-	            <cell x="100" y="126" point_x="260" point_y="175"/>
-	            <cell x="100" y="204" point_x="80" point_y="240"/>
-	            <cell x="100" y="253" point_x="85" point_y="210"/>
-	            <cell x="100" y="330" point_x="125" point_y="185"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="135" point_y="160"/>
-	            <cell x="183" y="49" point_x="85" point_y="170"/>
-	            <cell x="183" y="102" point_x="230" point_y="175"/>
-	            <cell x="183" y="151" point_x="165" point_y="165"/>
-	            <cell x="183" y="228" point_x="80" point_y="255"/>
-	        </column>
-	    </template>
-	    <template name="upgrade_scheme_fn2000">
-	        <column>
-	            <cell x="17" y="24" point_x="95" point_y="205"/>
-	            <cell x="17" y="126" point_x="110" point_y="195"/>
-	            <cell x="17" y="228" point_x="80" point_y="190"/>
-	            <cell x="17" y="335" point_x="110" point_y="160"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="120" point_y="200"/>
-	            <cell x="100" y="49" point_x="210" point_y="205"/>
-	            <cell x="100" y="102" point_x="185" point_y="200"/>
-	            <cell x="100" y="151" point_x="185" point_y="200"/>
-	            <cell x="100" y="204" point_x="135" point_y="195"/>
-	            <cell x="100" y="253" point_x="60" point_y="185"/>
-	            <cell x="100" y="335" point_x="175" point_y="160"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="95" point_y="185"/>
-	            <cell x="183" y="49" point_x="250" point_y="205"/>
-	            <cell x="183" y="102" point_x="125" point_y="190"/>
-	            <cell x="183" y="151" point_x="125" point_y="190"/>
-	            <cell x="183" y="204" point_x="160" point_y="200"/>
-	            <cell x="183" y="253" point_x="145" point_y="170"/>
-	            <cell x="183" y="310" point_x="145" point_y="170"/>
-	            <cell x="183" y="360" point_x="110" point_y="160"/>
-	        </column>
-	    </template>
+		<template name="upgrade_scheme_desert_eagle">
+			<column>
+				<cell x="17" y="24" point_x="120" point_y="160"/>
+				<cell x="17" y="126" point_x="205" point_y="170"/>
+				<cell x="17" y="228" point_x="105" point_y="185"/>
+				<cell x="17" y="330" point_x="135" point_y="200"/>
+			</column>
+			<column>
+				<cell x="100" y="24" point_x="90" point_y="155"/>
+				<cell x="100" y="126" point_x="260" point_y="175"/>
+				<cell x="100" y="204" point_x="80" point_y="240"/>
+				<cell x="100" y="253" point_x="85" point_y="210"/>
+				<cell x="100" y="330" point_x="125" point_y="185"/>
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="135" point_y="160"/>
+				<cell x="183" y="49" point_x="85" point_y="170"/>
+				<cell x="183" y="102" point_x="230" point_y="175"/>
+				<cell x="183" y="151" point_x="165" point_y="165"/>
+				<cell x="183" y="228" point_x="80" point_y="255"/>
+			</column>
+		</template>
+		<template name="upgrade_scheme_fn2000">
+			<column>
+				<cell x="17" y="24" point_x="95" point_y="205"/>
+				<cell x="17" y="126" point_x="110" point_y="195"/>
+				<cell x="17" y="228" point_x="80" point_y="190"/>
+				<cell x="17" y="335" point_x="110" point_y="160"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="120" point_y="200"/>
+				<cell x="100" y="49" point_x="210" point_y="205"/>
+				<cell x="100" y="102" point_x="185" point_y="200"/>
+				<cell x="100" y="151" point_x="185" point_y="200"/>
+				<cell x="100" y="204" point_x="135" point_y="195"/>
+				<cell x="100" y="253" point_x="60" point_y="185"/>
+				<cell x="100" y="335" point_x="175" point_y="160"/>
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="95" point_y="185"/>
+				<cell x="183" y="49" point_x="250" point_y="205"/>
+				<cell x="183" y="102" point_x="125" point_y="190"/>
+				<cell x="183" y="151" point_x="125" point_y="190"/>
+				<cell x="183" y="204" point_x="160" point_y="200"/>
+				<cell x="183" y="253" point_x="145" point_y="170"/>
+				<cell x="183" y="310" point_x="145" point_y="170"/>
+				<cell x="183" y="360" point_x="110" point_y="160"/>
+			</column>
+		</template>
 		<template name="upgrade_scheme_fort">
 			<column>
 				<cell x="100" y="22" point_x="242" point_y="173" /> <!-- barrel_sil -->
@@ -450,30 +447,30 @@
 				<cell x="17" y="200" point_x="120" point_y="187" /> <!-- podacha -->
 			</column>
 		</template>
-	    <template name="upgrade_scheme_g36">
-	        <column>
-	            <cell x="17" y="24" point_x="110" point_y="210"/>
-	            <cell x="17" y="126" point_x="80" point_y="195"/>
-	            <cell x="17" y="228" point_x="270" point_y="215"/>
-	            <cell x="17" y="330" point_x="135" point_y="175"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="24" point_x="135" point_y="205"/>
-	            <cell x="100" y="102" point_x="25" point_y="200"/>
-	            <cell x="100" y="151" point_x="25" point_y="200"/>
-	            <cell x="100" y="228" point_x="300" point_y="220"/>
-	            <cell x="100" y="330" point_x="125" point_y="160"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="215" point_y="205"/>
-	            <cell x="183" y="49" point_x="120" point_y="190"/>
-	            <cell x="183" y="126" point_x="100" point_y="190"/>
-	            <cell x="183" y="204" point_x="240" point_y="210"/>
-	            <cell x="183" y="253" point_x="240" point_y="210"/>
-	            <cell x="183" y="306" point_x="110" point_y="165"/>
-	            <cell x="183" y="355" point_x="110" point_y="165"/>
-	        </column>
-	    </template>
+		<template name="upgrade_scheme_g36">
+			<column>
+				<cell x="17" y="24" point_x="110" point_y="210"/>
+				<cell x="17" y="126" point_x="80" point_y="195"/>
+				<cell x="17" y="228" point_x="270" point_y="215"/>
+				<cell x="17" y="330" point_x="135" point_y="175"/>
+			</column>
+			<column>
+				<cell x="100" y="24" point_x="135" point_y="205"/>
+				<cell x="100" y="102" point_x="25" point_y="200"/>
+				<cell x="100" y="151" point_x="25" point_y="200"/>
+				<cell x="100" y="228" point_x="300" point_y="220"/>
+				<cell x="100" y="330" point_x="125" point_y="160"/>
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="215" point_y="205"/>
+				<cell x="183" y="49" point_x="120" point_y="190"/>
+				<cell x="183" y="126" point_x="100" point_y="190"/>
+				<cell x="183" y="204" point_x="240" point_y="210"/>
+				<cell x="183" y="253" point_x="240" point_y="210"/>
+				<cell x="183" y="306" point_x="110" point_y="165"/>
+				<cell x="183" y="355" point_x="110" point_y="165"/>
+			</column>
+		</template>
 		<template name="upgrade_scheme_groza">
 			<column>
 				<cell x="100" y="244" point_x="164" point_y="190" /> <!-- gascam -->
@@ -550,95 +547,95 @@
 				<cell x="100" y="334" point_x="124" point_y="169" /> <!-- titan_details -->
 			</column>
 		</template>
-	    <template name="upgrade_scheme_lr300">
-	        <column>
-	            <cell x="17" y="24" point_x="114" point_y="196"/>
-	            <cell x="17" y="126" point_x="80" point_y="191"/>
-	            <cell x="17" y="228" point_x="127" point_y="198"/>
-	            <cell x="17" y="330" point_x="99" point_y="200"/>
-	            <cell x="17" y="409" point_x="121" point_y="239"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="193" point_y="207"/>
-	            <cell x="100" y="49" point_x="170" point_y="193"/>
-	            <cell x="100" y="126" point_x="182" point_y="205"/>
-	            <cell x="100" y="204" point_x="104" point_y="185"/>
-	            <cell x="100" y="253" point_x="103" point_y="196"/>
-	            <cell x="100" y="330" point_x="94" point_y="211"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="24" point_x="139" point_y="199"/>
-	            <cell x="183" y="102" point_x="90" point_y="190"/>
-	            <cell x="183" y="151" point_x="86" point_y="201"/>
-	            <cell x="183" y="228" point_x="120" point_y="208"/>
-	            <cell x="183" y="306" point_x="86" point_y="225"/>
-	            <cell x="183" y="355" point_x="109" point_y="207"/>
-	        </column>
-	    </template>
-	    <template name="upgrade_scheme_pb">
-	        <column>
-	            <cell x="100" y="0" point_x="134" point_y="193" /> <!-- barrel_compensation -->
-	            <cell x="100" y="46" point_x="134" point_y="169" /> <!-- sil_reliability -->
-	            <cell x="17" y="23" point_x="102" point_y="176" /> <!-- barrel_speed -->
-	            <cell x="183" y="23" point_x="148" point_y="183" /> <!-- barrel_accuracy -->
-	            <cell x="183" y="306" point_x="74" point_y="197" /> <!-- body_reliability -->
-	            <cell x="17" y="163" point_x="64" point_y="158" /> <!-- shell_ejector -->
-	            <cell x="100" y="141" point_x="81" point_y="172" /> <!-- patronnik_zapiratel -->
-	            <cell x="100" y="187" point_x="67" point_y="169" /> <!-- patronnik_accuracy -->
-	            <cell x="100" y="306" point_x="106" point_y="193" /> <!-- ramka -->
-	            <cell x="183" y="117" point_x="84" point_y="197" /> <!-- usm_rpm -->
-	            <cell x="100" y="406" point_x="53" point_y="225" /> <!-- handle -->
-	            <cell x="183" y="163" point_x="43" point_y="169" /> <!-- usm_recoil -->
-	            <cell x="183" y="209" point_x="60" point_y="179" /> <!-- usm_accuracy -->
-	            <cell x="183" y="406" point_x="57" point_y="253" /> <!-- plastic_mag -->
-	            <cell x="17" y="406" point_x="46" point_y="155" /> <!-- sights -->
-	            <cell x="17" y="284" point_x="46" point_y="171" /> <!-- light_details -->
-	            <cell x="17" y="330" point_x="67" point_y="189" /> <!-- hard_details -->
-	        </column>
-	    </template>
-	    <template name="upgrade_scheme_pkm">
-	        <column>
-	            <cell x="17" y="24" point_x="55" point_y="185"/>
-	            <cell x="17" y="126" point_x="90" point_y="190"/>
-	            <cell x="17" y="228" point_x="70" point_y="185"/>
-	            <cell x="17" y="330" point_x="20" point_y="185"/>
-	            <cell x="17" y="409" point_x="100" point_y="225"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="100" point_y="180"/>
-	            <cell x="100" y="49" point_x="90" point_y="180"/>
-	            <cell x="100" y="126" point_x="70" point_y="170"/>
-	            <cell x="100" y="204" point_x="215" point_y="210"/>
-	            <cell x="100" y="253" point_x="195" point_y="210"/>
-	            <cell x="100" y="330" point_x="50" point_y="180"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="24" point_x="145" point_y="195"/>
-	            <cell x="183" y="102" point_x="80" point_y="175"/>
-	            <cell x="183" y="151" point_x="80" point_y="185"/>
-	            <cell x="183" y="228" point_x="300" point_y="225"/>
-	            <cell x="183" y="330" point_x="45" point_y="180"/>
-	        </column>
-	    </template>
-	    <template name="upgrade_scheme_pm">
-	        <column>
-	            <cell x="17" y="24" point_x="130" point_y="160"/>
-	            <cell x="17" y="126" point_x="190" point_y="170"/>
-	            <cell x="17" y="228" point_x="125" point_y="185"/>
-	            <cell x="17" y="330" point_x="165" point_y="200"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="115" point_y="155"/>
-	            <cell x="100" y="49" point_x="150" point_y="160"/>
-	            <cell x="100" y="126" point_x="225" point_y="170"/>
-	            <cell x="100" y="204" point_x="120" point_y="220"/>
-	            <cell x="100" y="253" point_x="115" point_y="200"/>
-	            <cell x="100" y="330" point_x="105" point_y="170"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="24" point_x="150" point_y="160"/>
-	        </column>
-	    </template>
+		<template name="upgrade_scheme_lr300">
+			<column>
+				<cell x="17" y="24" point_x="114" point_y="196"/>
+				<cell x="17" y="126" point_x="80" point_y="191"/>
+				<cell x="17" y="228" point_x="127" point_y="198"/>
+				<cell x="17" y="330" point_x="99" point_y="200"/>
+				<cell x="17" y="409" point_x="121" point_y="239"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="193" point_y="207"/>
+				<cell x="100" y="49" point_x="170" point_y="193"/>
+				<cell x="100" y="126" point_x="182" point_y="205"/>
+				<cell x="100" y="204" point_x="104" point_y="185"/>
+				<cell x="100" y="253" point_x="103" point_y="196"/>
+				<cell x="100" y="330" point_x="94" point_y="211"/>
+			</column>
+			<column>
+				<cell x="183" y="24" point_x="139" point_y="199"/>
+				<cell x="183" y="102" point_x="90" point_y="190"/>
+				<cell x="183" y="151" point_x="86" point_y="201"/>
+				<cell x="183" y="228" point_x="120" point_y="208"/>
+				<cell x="183" y="306" point_x="86" point_y="225"/>
+				<cell x="183" y="355" point_x="109" point_y="207"/>
+			</column>
+		</template>
+		<template name="upgrade_scheme_pb">
+			<column>
+				<cell x="100" y="0" point_x="134" point_y="193" /> <!-- barrel_compensation -->
+				<cell x="100" y="46" point_x="134" point_y="169" /> <!-- sil_reliability -->
+				<cell x="17" y="23" point_x="102" point_y="176" /> <!-- barrel_speed -->
+				<cell x="183" y="23" point_x="148" point_y="183" /> <!-- barrel_accuracy -->
+				<cell x="183" y="306" point_x="74" point_y="197" /> <!-- body_reliability -->
+				<cell x="17" y="163" point_x="64" point_y="158" /> <!-- shell_ejector -->
+				<cell x="100" y="141" point_x="81" point_y="172" /> <!-- patronnik_zapiratel -->
+				<cell x="100" y="187" point_x="67" point_y="169" /> <!-- patronnik_accuracy -->
+				<cell x="100" y="306" point_x="106" point_y="193" /> <!-- ramka -->
+				<cell x="183" y="117" point_x="84" point_y="197" /> <!-- usm_rpm -->
+				<cell x="100" y="406" point_x="53" point_y="225" /> <!-- handle -->
+				<cell x="183" y="163" point_x="43" point_y="169" /> <!-- usm_recoil -->
+				<cell x="183" y="209" point_x="60" point_y="179" /> <!-- usm_accuracy -->
+				<cell x="183" y="406" point_x="57" point_y="253" /> <!-- plastic_mag -->
+				<cell x="17" y="406" point_x="46" point_y="155" /> <!-- sights -->
+				<cell x="17" y="284" point_x="46" point_y="171" /> <!-- light_details -->
+				<cell x="17" y="330" point_x="67" point_y="189" /> <!-- hard_details -->
+			</column>
+		</template>
+		<template name="upgrade_scheme_pkm">
+			<column>
+				<cell x="17" y="24" point_x="55" point_y="185"/>
+				<cell x="17" y="126" point_x="90" point_y="190"/>
+				<cell x="17" y="228" point_x="70" point_y="185"/>
+				<cell x="17" y="330" point_x="20" point_y="185"/>
+				<cell x="17" y="409" point_x="100" point_y="225"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="100" point_y="180"/>
+				<cell x="100" y="49" point_x="90" point_y="180"/>
+				<cell x="100" y="126" point_x="70" point_y="170"/>
+				<cell x="100" y="204" point_x="215" point_y="210"/>
+				<cell x="100" y="253" point_x="195" point_y="210"/>
+				<cell x="100" y="330" point_x="50" point_y="180"/>
+			</column>
+			<column>
+				<cell x="183" y="24" point_x="145" point_y="195"/>
+				<cell x="183" y="102" point_x="80" point_y="175"/>
+				<cell x="183" y="151" point_x="80" point_y="185"/>
+				<cell x="183" y="228" point_x="300" point_y="225"/>
+				<cell x="183" y="330" point_x="45" point_y="180"/>
+			</column>
+		</template>
+		<template name="upgrade_scheme_pm">
+			<column>
+				<cell x="17" y="24" point_x="130" point_y="160"/>
+				<cell x="17" y="126" point_x="190" point_y="170"/>
+				<cell x="17" y="228" point_x="125" point_y="185"/>
+				<cell x="17" y="330" point_x="165" point_y="200"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="115" point_y="155"/>
+				<cell x="100" y="49" point_x="150" point_y="160"/>
+				<cell x="100" y="126" point_x="225" point_y="170"/>
+				<cell x="100" y="204" point_x="120" point_y="220"/>
+				<cell x="100" y="253" point_x="115" point_y="200"/>
+				<cell x="100" y="330" point_x="105" point_y="170"/>
+			</column>
+			<column>
+				<cell x="183" y="24" point_x="150" point_y="160"/>
+			</column>
+		</template>
 		<template name="upgrade_scheme_sig220">
 			<column>
 				<cell x="183" y="1" point_x="245" point_y="172" /> <!-- barrel_sil -->
@@ -703,73 +700,73 @@
 				<cell x="100" y="67" point_x="93" point_y="182" /> <!-- zatvor_balancer -->
 			</column>
 		</template>
-	    <template name="upgrade_scheme_spas12">
-	        <column>
-	            <cell x="17" y="24" point_x="245" point_y="210"/>
-	            <cell x="17" y="126" point_x="35" point_y="200"/>
-	            <cell x="17" y="228" point_x="55" point_y="195"/>
-	            <cell x="17" y="330" point_x="75" point_y="200"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="265" point_y="215"/>
-	            <cell x="100" y="49" point_x="300" point_y="220"/>
-	            <cell x="100" y="102" point_x="35" point_y="220"/>
-	            <cell x="100" y="151" point_x="30" point_y="210"/>
-	            <cell x="100" y="204" point_x="165" point_y="215"/>
-	            <cell x="100" y="253" point_x="110" point_y="205"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="210" point_y="210"/>
-	            <cell x="183" y="49" point_x="290" point_y="215"/>
-	            <cell x="183" y="204" point_x="65" point_y="200"/>
-	            <cell x="183" y="253" point_x="70" point_y="190"/>
-	        </column>
-	    </template>
-	    <template name="upgrade_scheme_svd">
-	        <column>
-	            <cell x="17" y="24" point_x="155" point_y="220"/>
-	            <cell x="17" y="126" point_x="245" point_y="195"/>
-	            <cell x="17" y="228" point_x="30" point_y="235"/>
-	            <cell x="17" y="330" point_x="120" point_y="150"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="155" point_y="185"/>
-	            <cell x="100" y="49" point_x="130" point_y="185"/>
-	            <cell x="100" y="102" point_x="265" point_y="195"/>
-	            <cell x="100" y="151" point_x="290" point_y="195"/>
-	            <cell x="100" y="228" point_x="95" point_y="190"/>
-	            <cell x="100" y="330" point_x="145" point_y="155"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="160" point_y="200"/>
-	            <cell x="183" y="49" point_x="150" point_y="210"/>
+		<template name="upgrade_scheme_spas12">
+			<column>
+				<cell x="17" y="24" point_x="245" point_y="210"/>
+				<cell x="17" y="126" point_x="35" point_y="200"/>
+				<cell x="17" y="228" point_x="55" point_y="195"/>
+				<cell x="17" y="330" point_x="75" point_y="200"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="265" point_y="215"/>
+				<cell x="100" y="49" point_x="300" point_y="220"/>
+				<cell x="100" y="102" point_x="35" point_y="220"/>
+				<cell x="100" y="151" point_x="30" point_y="210"/>
+				<cell x="100" y="204" point_x="165" point_y="215"/>
+				<cell x="100" y="253" point_x="110" point_y="205"/>
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="210" point_y="210"/>
+				<cell x="183" y="49" point_x="290" point_y="215"/>
+				<cell x="183" y="204" point_x="65" point_y="200"/>
+				<cell x="183" y="253" point_x="70" point_y="190"/>
+			</column>
+		</template>
+		<template name="upgrade_scheme_svd">
+			<column>
+				<cell x="17" y="24" point_x="155" point_y="220"/>
+				<cell x="17" y="126" point_x="245" point_y="195"/>
+				<cell x="17" y="228" point_x="30" point_y="235"/>
+				<cell x="17" y="330" point_x="120" point_y="150"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="155" point_y="185"/>
+				<cell x="100" y="49" point_x="130" point_y="185"/>
+				<cell x="100" y="102" point_x="265" point_y="195"/>
+				<cell x="100" y="151" point_x="290" point_y="195"/>
+				<cell x="100" y="228" point_x="95" point_y="190"/>
+				<cell x="100" y="330" point_x="145" point_y="155"/>
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="160" point_y="200"/>
+				<cell x="183" y="49" point_x="150" point_y="210"/>
 
-	            <cell x="183" y="228" point_x="125" point_y="200"/>
-	            <cell x="183" y="306" point_x="180" point_y="160"/>
-	            <cell x="183" y="355" point_x="205" point_y="165"/>
-	        </column>
-	    </template>
-	    <template name="upgrade_scheme_walther">
-	        <column>
-	            <cell x="17" y="24" point_x="75" point_y="165"/>
-	            <cell x="17" y="126" point_x="155" point_y="175"/>
-	            <cell x="17" y="228" point_x="85" point_y="180"/>
-	            <cell x="17" y="330" point_x="110" point_y="205"/>
- 	            <cell x="17" y="409" point_x="225" point_y="185"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="45" point_y="160"/>
-	            <cell x="100" y="49" point_x="125" point_y="170"/>
-	            <cell x="100" y="126" point_x="175" point_y="175"/>
-	            <cell x="100" y="204" point_x="60" point_y="225"/>
-	            <cell x="100" y="253" point_x="60" point_y="200"/>
-	            <cell x="100" y="330" point_x="100" point_y="190"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="102" point_x="140" point_y="75"/>
-	            <cell x="183" y="151" point_x="140" point_y="75"/>
-	        </column>
-	    </template>
+				<cell x="183" y="228" point_x="125" point_y="200"/>
+				<cell x="183" y="306" point_x="180" point_y="160"/>
+				<cell x="183" y="355" point_x="205" point_y="165"/>
+			</column>
+		</template>
+		<template name="upgrade_scheme_walther">
+			<column>
+				<cell x="17" y="24" point_x="75" point_y="165"/>
+				<cell x="17" y="126" point_x="155" point_y="175"/>
+				<cell x="17" y="228" point_x="85" point_y="180"/>
+				<cell x="17" y="330" point_x="110" point_y="205"/>
+				<cell x="17" y="409" point_x="225" point_y="185"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="45" point_y="160"/>
+				<cell x="100" y="49" point_x="125" point_y="170"/>
+				<cell x="100" y="126" point_x="175" point_y="175"/>
+				<cell x="100" y="204" point_x="60" point_y="225"/>
+				<cell x="100" y="253" point_x="60" point_y="200"/>
+				<cell x="100" y="330" point_x="100" point_y="190"/>
+			</column>
+			<column>
+				<cell x="183" y="102" point_x="140" point_y="75"/>
+				<cell x="183" y="151" point_x="140" point_y="75"/>
+			</column>
+		</template>
 		<template name="upgrade_scheme_wincheaster1300">
 			<column>
 				<cell x="183" y="82" point_x="246" point_y="208" /> <!-- barrel_short -->
@@ -793,7 +790,7 @@
 				<cell x="100" y="82" point_x="164" point_y="195" /> <!-- barrel_dispersion -->
 			</column>
 		</template>
-		
+
 		<template name="upgrade_scheme_wincheaster1300_trapper">
 			<column>
 				<cell x="183" y="82" point_x="278" point_y="215" /> <!-- barrel_short -->
@@ -816,77 +813,77 @@
 				<cell x="100" y="226" point_x="156" point_y="199" /> <!-- patronnik_accuracy -->
 				<cell x="100" y="82" point_x="212" point_y="205" /> <!-- barrel_dispersion -->
 			</column>
-		</template>		
+		</template>
 <!--GUNSLINGER'S schemes-->
 
-	    <template name="upgrade_scheme_killer_outfit">
-	        <column>
-	            <cell x="17" y="24" point_x="163" point_y="188"/>
-	            <cell x="17" y="126" point_x="216" point_y="190"/>
-	            <cell x="17" y="228" point_x="193" point_y="263"/>
-	            <cell x="17" y="330" point_x="163" point_y="136"/>
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="186" point_y="180"/>
-	            <cell x="100" y="49" point_x="138" point_y="180"/>
-	            <cell x="100" y="102" point_x="71" point_y="212"/>
-	            <cell x="100" y="151" point_x="163" point_y="260"/>
-	            <cell x="100" y="228" point_x="189" point_y="223"/>
+		<template name="upgrade_scheme_killer_outfit">
+			<column>
+				<cell x="17" y="24" point_x="163" point_y="188"/>
+				<cell x="17" y="126" point_x="216" point_y="190"/>
+				<cell x="17" y="228" point_x="193" point_y="263"/>
+				<cell x="17" y="330" point_x="163" point_y="136"/>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="186" point_y="180"/>
+				<cell x="100" y="49" point_x="138" point_y="180"/>
+				<cell x="100" y="102" point_x="71" point_y="212"/>
+				<cell x="100" y="151" point_x="163" point_y="260"/>
+				<cell x="100" y="228" point_x="189" point_y="223"/>
 				<cell x="100" y="330" point_x="163" point_y="150"/>
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="163" point_y="226"/>
-	            <cell x="183" y="49" point_x="151" point_y="188"/>
-	            <cell x="183" y="126" point_x="161" point_y="181"/>
-	            <cell x="183" y="228" point_x="176" point_y="245"/>
-	        </column>
-	    </template>
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="163" point_y="226"/>
+				<cell x="183" y="49" point_x="151" point_y="188"/>
+				<cell x="183" y="126" point_x="161" point_y="181"/>
+				<cell x="183" y="228" point_x="176" point_y="245"/>
+			</column>
+		</template>
 
 <!--иконку считаем 50 пикселей-->
-	    <template name="upgrade_scheme_glock17">
-	        <column>
-	            <cell x="17" y="50" point_x="140" point_y="186"/>	<!--надежность-->
+		<template name="upgrade_scheme_glock17">
+			<column>
+				<cell x="17" y="50" point_x="140" point_y="186"/>	<!--надежность-->
 				<cell x="17" y="174" point_x="102" point_y="266"/>	<!--магазин на 19 патронов-->
 				<cell x="17" y="248" point_x="83" point_y="143"/>	<!--светящиеся приспособления-->
-	        </column>
-	        <column>
-	            <cell x="100" y="25" point_x="253" point_y="197"/> 	<!--резьба глушителя-->
-	            <cell x="100" y="75" point_x="269" point_y="198"/> 	<!--компенсатор-->
+			</column>
+			<column>
+				<cell x="100" y="25" point_x="253" point_y="197"/> 	<!--резьба глушителя-->
+				<cell x="100" y="75" point_x="269" point_y="198"/> 	<!--компенсатор-->
 				<cell x="100" y="174" point_x="74" point_y="280"/> 	<!--магазин на 33 патрона-->
 				<cell x="100" y="248" point_x="204" point_y="231"/> <!--ЛЦУ-->
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="139" point_y="176"/>	<!--усм - точность -->
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="139" point_y="176"/>	<!--усм - точность -->
 				<cell x="183" y="50" point_x="86" point_y="161"/>	<!--усм - любые очереди-->
-	            <cell x="183" y="100" point_x="86" point_y="161"/>	<!--усм - очереди по 3-->
-	        </column>
-	    </template>
+				<cell x="183" y="100" point_x="86" point_y="161"/>	<!--усм - очереди по 3-->
+			</column>
+		</template>
 
-	    <template name="upgrade_scheme_57">
-	        <column>
-	            <cell x="17" y="0" point_x="133" point_y="192"/>	<!--Спецпокрытие-->
+		<template name="upgrade_scheme_57">
+			<column>
+				<cell x="17" y="0" point_x="133" point_y="192"/>	<!--Спецпокрытие-->
 				<cell x="17" y="100" point_x="233" point_y="166"/>	<!--светящийся целик-->
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="251" point_y="184"/> 	<!--резьба глушителя-->
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="251" point_y="184"/> 	<!--резьба глушителя-->
 				<cell x="100" y="100" point_x="201" point_y="213"/> <!--фонарь-->
-	        </column>
-	        <column>
-	            <cell x="183" y="0" point_x="119" point_y="172"/>	<!--калибровка усм -->
-	        </column>
-	    </template>
+			</column>
+			<column>
+				<cell x="183" y="0" point_x="119" point_y="172"/>	<!--калибровка усм -->
+			</column>
+		</template>
 
-	    <template name="upgrade_scheme_p90">
-	        <column>
-	            <cell x="17" y="0" point_x="230" point_y="225"/>		<!--Надежность-->
+		<template name="upgrade_scheme_p90">
+			<column>
+				<cell x="17" y="0" point_x="230" point_y="225"/>		<!--Надежность-->
 				<cell x="17" y="100" point_x="216" point_y="176"/>	<!--Фонарь-->
-	        </column>
-	        <column>
-	            <cell x="100" y="0" point_x="186" point_y="231"/> 	<!--УСМ-->
-	        </column>
-	    </template>
+			</column>
+			<column>
+				<cell x="100" y="0" point_x="186" point_y="231"/> 	<!--УСМ-->
+			</column>
+		</template>
 
-	    <template name="upgrade_scheme_toz34">
+		<template name="upgrade_scheme_toz34">
 			<column>
 				<cell x="17" y="-2" point_x="43" point_y="174" /> <!-- stock -->
 				<cell x="17" y="46" point_x="25" point_y="174" /> <!-- plate -->
@@ -898,7 +895,7 @@
 				<cell x="17" y="302" point_x="125" point_y="172" /> <!-- weaver -->
 				<cell x="100" y="152" point_x="180" point_y="200" /> <!-- barrel_narezka -->
 			</column>
-	    </template>
+		</template>
 
 		<template name="upgrade_scheme_bm16">
 			<column>
@@ -1639,7 +1636,7 @@
 				<cell x="100" y="0" point_x="161" point_y="217" /> <!-- light_details -->
 			</column>
 		</template>
-		
+
 		<template name="upgrade_scheme_protecta">
 			<column>
 				<cell x="17" y="382" point_x="146" point_y="172" /> <!-- rail -->
@@ -1656,7 +1653,7 @@
 				<cell x="100" y="112" point_x="112" point_y="181" /> <!-- usm_recoil -->
 				<cell x="100" y="68" point_x="106" point_y="199" /> <!-- usm_rpm -->
 			</column>
-		</template>		
+		</template>
 
 		<template name="upgrade_scheme_protecta_nimble">
 			<column>
