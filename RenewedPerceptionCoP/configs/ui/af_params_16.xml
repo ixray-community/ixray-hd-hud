@@ -1,5 +1,5 @@
 <af_params x="0" y="0" width="318" height="20">
-	<positive_color r="104" g="212" b="132"/>
+	<positive_color r="142" g="196" b="110"/>
 	<prop_line x="0" y="0" width="318" height="24">
 		<auto_static x="0" y="8" width="2.25" height="9" stretch="1">
 			<texture a="255" r="214" g="166" b="88">ui_rp_tip_white</texture>
@@ -7,236 +7,236 @@
 		<auto_static x="0" y="20" width="318" height="1" stretch="1">
 			<texture a="120" r="214" g="166" b="88">ui_rp_tip_fade</texture>
 		</auto_static>
-		<text x="8" font="font_rubik_bold_12" r="206" g="170" b="112" align="l" vert_align="c">st_rp_tip_properties</text>
+		<text x="8" font="hd_label_13" color="hd_sand" align="l" vert_align="c">st_rp_tip_properties</text>
 	</prop_line>
 	<condition x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_condition</texture>
 			<svg>ui_rp_icon_am_condition.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" unit_str="st_proc" text_colorize="0">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</condition>
 	<health_restore_speed x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_propery_05</texture>
 			<svg>ui_rp_icon_am_propery_05.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="6600" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</health_restore_speed>
 	<radiation_restore_speed x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_propery_09</texture>
 			<svg>ui_rp_icon_am_propery_09.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="1000" sign_inverse="1" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</radiation_restore_speed>
 	<satiety_restore_speed x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_satiety_restore_speed</texture>
 			<svg>ui_rp_icon_am_prop_satiety_restore_speed.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="10" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</satiety_restore_speed>
 	<thirst_restore_speed x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_satiety_restore_speed</texture>
 			<svg>ui_rp_icon_am_prop_satiety_restore_speed.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="10" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</thirst_restore_speed>
 	<power_restore_speed x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_propery_07</texture>
 			<svg>ui_rp_icon_am_propery_07.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="2000" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</power_restore_speed>
 	<bleeding_restore_speed x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_restore_bleeding</texture>
 			<svg>ui_rp_icon_am_prop_restore_bleeding.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="1000" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</bleeding_restore_speed>
 	<jump_height_modifier x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_artefact</texture>
 			<svg>ui_rp_icon_am_prop_artefact.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" unit_str="st_proc" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</jump_height_modifier>
 	<movement_speed_modifier x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_artefact</texture>
 			<svg>ui_rp_icon_am_prop_artefact.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" unit_str="st_proc" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</movement_speed_modifier>
 	<sleepiness_restore_speed x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_artefact</texture>
 			<svg>ui_rp_icon_am_prop_artefact.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="10000" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</sleepiness_restore_speed>
 	<equipment_durability_modifier x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_artefact</texture>
 			<svg>ui_rp_icon_am_prop_artefact.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" unit_str="st_proc" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</equipment_durability_modifier>
 	<inventory_weight_modifier x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_artefact</texture>
 			<svg>ui_rp_icon_am_prop_artefact.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" unit_str="st_proc" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</inventory_weight_modifier>
 	<burn_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_thermo</texture>
 			<svg>ui_rp_icon_am_prop_thermo.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="30" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</burn_immunity>
 	<shock_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_electro</texture>
 			<svg>ui_rp_icon_am_prop_electro.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="48" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</shock_immunity>
 	<radiation_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_propery_09</texture>
 			<svg>ui_rp_icon_am_propery_09.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="30" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</radiation_immunity>
 	<telepatic_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_propery_11</texture>
 			<svg>ui_rp_icon_am_propery_11.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="30" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</telepatic_immunity>
 	<chemical_burn_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_chem</texture>
 			<svg>ui_rp_icon_am_prop_chem.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="30" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</chemical_burn_immunity>
 	<af_slots x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_artefact</texture>
 			<svg>ui_rp_icon_am_prop_artefact.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="1" text_colorize="0">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</af_slots>
 	<wound_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_wound</texture>
 			<svg>ui_rp_icon_am_prop_wound.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</wound_immunity>
 	<fire_wound_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_propery_01</texture>
 			<svg>ui_rp_icon_am_propery_01.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</fire_wound_immunity>
 	<explosion_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_explo</texture>
 			<svg>ui_rp_icon_am_prop_explo.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</explosion_immunity>
 	<strike_immunity x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_prop_strike</texture>
 			<svg>ui_rp_icon_am_prop_strike.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="100" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</strike_immunity>
 	<additional_weight x="0" y="0" width="318" height="20">
 		<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 			<texture>ui_am_propery_08</texture>
 			<svg>ui_rp_icon_am_propery_08.svg</svg>
-			<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+			<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 		</caption>
 		<value x="228" y="0" width="90" height="20" magnitude="1" unit_str="st_kg" text_colorize="1">
-			<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+			<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 		</value>
 	</additional_weight>
 </af_params>

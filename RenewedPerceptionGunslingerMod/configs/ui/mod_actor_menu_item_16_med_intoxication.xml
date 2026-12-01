@@ -4,10 +4,10 @@
 			<caption x="0" y="2" width="12" height="16" stretch="1" complex_mode="0">
 				<texture>ui_am_prop_chem</texture>
 				<svg>ui_rp_icon_am_prop_chem.svg</svg>
-				<text r="171" g="179" b="187" font="font_rubik_16" vert_align="c" x="18" y="0"/>
+				<text color="hd_secondary" font="hd_text_16" vert_align="c" x="18" y="0"/>
 			</caption>
 			<value x="228" y="0" width="90" height="20" magnitude="1" show_sign="0" text_colorize="0">
-				<text font="font_rubik_16" align="r" vert_align="c" r="222" g="228" b="234"/>
+				<text font="hd_text_16" align="r" vert_align="c" color="hd_text"/>
 			</value>
 		</boost_intoxication>
 	</booster_params>

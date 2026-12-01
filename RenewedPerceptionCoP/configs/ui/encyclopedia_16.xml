@@ -11,7 +11,7 @@
 				<texture a="128">ui_RP2_Header_Template</texture>
 			</auto_static>
 			<auto_static x="17" y="11" width="344" height="16">
-				<text font="font_roboto_16" r="36" g="39" b="40" a="255" align="l">pda_ref_list_caption</text>
+				<text font="hd_text_16" color="hd_ink" align="l">pda_ref_list_caption</text>
 			</auto_static>
 		</auto_static>
 		<auto_static x="415" y="62" width="592" height="648">
@@ -22,7 +22,7 @@
 				<texture a="128">ui_RP2_Header_Template</texture>
 			</auto_static>
 			<auto_static x="17" y="11" width="556" height="16">
-				<text font="font_roboto_16" r="36" g="39" b="40" a="255" align="l">pda_enc_article_caption</text>
+				<text font="hd_text_16" color="hd_ink" align="l">pda_enc_article_caption</text>
 			</auto_static>
 		</auto_static>
 	</catalog>
@@ -31,7 +31,7 @@
 
 	<group_header x="0" y="0" width="348" height="26" collapsible="1" counters="1" prefix_open="- " prefix_closed="+ " stretch="1">
 		<texture a="45">ui_RP2_Header_Template</texture>
-		<text x="9" align="l" vert_align="c" font="font_roboto_16" r="230" g="235" b="240" a="255"/>
+		<text x="9" align="l" vert_align="c" font="hd_text_16" color="hd_text"/>
 	</group_header>
 
 	<list_item x="0" y="0" width="348" height="28" padding="6">
@@ -43,42 +43,42 @@
 		</new_mark>
 		<icon x="11" y="3" width="34" height="22" stretch="1" keep_aspect="1"/>
 		<title x="53" y="6" width="289" height="16" complex_mode="1">
-			<text align="l" font="font_roboto_16" r="193" g="201" b="209"/>
+			<text align="l" font="hd_text_16" color="hd_text"/>
 		</title>
 		<colors>
-			<normal r="193" g="201" b="209"/>
-			<new r="230" g="205" b="100"/>
+			<normal r="206" g="211" b="214"/>
+			<new r="232" g="196" b="84"/>
 		</colors>
 	</list_item>
 
 	<t_empty x="53" y="112" width="330" height="60" complex_mode="1">
-		<text align="l" font="font_roboto_16" r="140" g="148" b="156">pda_ref_empty</text>
+		<text align="l" font="hd_text_16" color="hd_secondary">pda_ref_empty</text>
 	</t_empty>
 
 	<details x="415" y="62" width="592" height="648">
 		<empty x="17" y="48" width="556" height="20">
-			<text align="l" font="font_roboto_16" r="140" g="148" b="156">pda_ref_select</text>
+			<text align="l" font="hd_text_16" color="hd_secondary">pda_ref_select</text>
 		</empty>
 		<subtitle x="337" y="42" width="226" height="22">
-			<text align="r" vert_align="c" font="font_roboto_16" r="214" g="223" b="232"/>
+			<text align="r" vert_align="c" font="hd_text_16" color="hd_text"/>
 		</subtitle>
 		<icon x="397" y="78" width="180" height="120" gap="12" stretch="1" keep_aspect="1" push_body="0" use_3d="1" anchor="stats"/>
 		<body x="5" y="39" width="582" height="603" vert_interval="6" top_indent="2" scroll_profile="pda_logs" always_show_scroll="0"/>
 
 		<line_path x="12" y="0" width="310" height="22" complex_mode="1">
-			<text align="l" vert_align="c" font="font_roboto_16" r="130" g="138" b="146"/>
+			<text align="l" vert_align="c" font="hd_text_16" color="hd_muted"/>
 		</line_path>
 		<line_heading x="12" y="0" width="548" height="34" complex_mode="1">
-			<text align="l" vert_align="c" font="font_oswald_24" r="230" g="235" b="240"/>
+			<text align="l" vert_align="c" font="hd_title_24" color="hd_text"/>
 		</line_heading>
 		<line_text x="12" y="0" width="548" height="16" complex_mode="1">
-			<text align="l" font="font_roboto_16" r="193" g="201" b="209"/>
+			<text align="l" font="hd_text_16" color="hd_text"/>
 		</line_text>
 		<line_caption x="12" y="0" width="360" height="30">
-			<text align="l" vert_align="b" font="font_oswald_20" r="214" g="223" b="232"/>
+			<text align="l" vert_align="b" font="hd_title_20" color="hd_text"/>
 		</line_caption>
 		<line_stat x="24" y="0" width="348" height="18" complex_mode="1">
-			<text align="l" font="font_roboto_16" r="193" g="201" b="209"/>
+			<text align="l" font="hd_text_16" color="hd_text"/>
 		</line_stat>
 	</details>
 </window>

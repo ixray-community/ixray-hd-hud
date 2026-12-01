@@ -128,7 +128,7 @@
 		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
 			<texture a="128">ui_rp_quick_slot_counter</texture>
-			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
+			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
 			<texture a="0">ui_rp_quick_slot_back</texture>
@@ -139,7 +139,7 @@
 		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
 			<texture a="128">ui_rp_quick_slot_counter</texture>
-			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
+			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
 			<texture a="0">ui_rp_quick_slot_back</texture>
@@ -150,7 +150,7 @@
 		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
 			<texture a="128">ui_rp_quick_slot_counter</texture>
-			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
+			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
 			<texture a="0">ui_rp_quick_slot_back</texture>
@@ -161,7 +161,7 @@
 		<counter x="14" y="18" width="16" height="16" stretch="1">
 			<window_name>counter</window_name>
 			<texture a="128">ui_rp_quick_slot_counter</texture>
-			<text y="1" font="font_roboto_16" r="240" g="240" b="240" align="c" vert_align="c"/>
+			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
 		</counter>
 		<auto_frameline x="10" y="20" width="17" height="17">
 			<texture a="0">ui_rp_quick_slot_back</texture>
@@ -169,16 +169,16 @@
 	</quick_slot3>
 
 	<quick_slot0_text x="-89200" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_1</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_1</text>
 	</quick_slot0_text>
 	<quick_slot1_text x="-926000" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_2</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_2</text>
 	</quick_slot1_text>
 	<quick_slot2_text x="-96100" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_3</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_3</text>
 	</quick_slot2_text>
 	<quick_slot3_text x="-99600" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="font_roboto_16" r="201" g="198" b="198">quick_use_str_4</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_4</text>
 	</quick_slot3_text>
 
 	<hud_states x="0" y="0" width="1024" height="768" stretch="1">
@@ -217,17 +217,17 @@
 
 		<static_ammo_adaptive x="910.000" y="698" width="72.000" height="36.000" separator="/" override="add">
 			<clip_text x="-2" y="0" width="30" height="36">
-				<text complex_mode="0" font="font_oswald_semibold_40" r="233" g="229" b="214" a="255" align="r" vert_align="c"/>
+				<text complex_mode="0" font="hd_display_40" color="hd_text" align="r" vert_align="c"/>
 			</clip_text>
 			<total_text x="30" y="0" width="30" height="36">
-				<text complex_mode="0" font="font_oswald_18" r="233" g="229" b="214" a="128" align="l" vert_align="c"/>
+				<text complex_mode="0" font="hd_title_18" r="222" g="226" b="228" a="128" align="l" vert_align="c"/>
 			</total_text>
 		</static_ammo_adaptive>
 
 		<static_wpn_icon x="990.000" y="710" width="45" height="24" align="c" alignment="c" stretch="1" 
 						caliber="1" hud_group_catalog="hud_group_catalog.xml" override="replace">
 			<caliber_text x="-4" y="9" width="30" height="20" stretch="1">
-				<text font="font_oswald_18" align="r" vert_align="l" r="233" g="229" b="214" a="128"/>
+				<text font="hd_title_18" align="r" vert_align="l" r="222" g="226" b="228" a="128"/>
 			</caliber_text>
 			<caliber_icon x="30" y="10" width="10" height="13" align="l" stretch="1">
 				<texture>ui_ammo_caliber_icon_regular</texture>

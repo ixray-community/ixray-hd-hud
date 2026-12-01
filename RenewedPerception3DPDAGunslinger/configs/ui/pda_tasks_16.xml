@@ -21,12 +21,12 @@
 		<texture_t>ui_RP2_TaskBtn_t</texture_t>
 		<texture_h>ui_RP2_TaskBtn_h</texture_h>
 		<texture_d>ui_RP2_TaskBtn_e</texture_d>
-		<text align="c" vert_align="c" x="0" y="0" width="150" height="26" font="font_roboto_16">pda_btn_missions_list</text>
+		<text align="c" vert_align="c" x="0" y="0" width="150" height="26" font="hd_text_16">pda_btn_missions_list</text>
 		<text_color>
-				<e r="193" g="201" b="209" a="100"/>
-				<t r="233" g="251" b="255" a="255"/>
-				<d r="122" g="135" b="148" a="255"/>
-				<h r="160" g="175" b="190" a="255"/>
+				<e r="222" g="226" b="228" a="100"/>
+				<t r="242" g="244" b="245" a="255"/>
+				<d r="120" g="128" b="136" a="255"/>
+				<h r="166" g="175" b="183" a="255"/>
 		</text_color>
 	</btn_second_task>
 
@@ -39,20 +39,20 @@
 		<map_hint_item x="0" y="0" width="300" height="200">
 			<texture>ui_icons_PDA_tooltips</texture>
 			<simple_text x="8" y="12" width="185" height="192" complex_mode="1">
-				<text  align="l" font="font_roboto_16"/>
+				<text  align="l" font="hd_text_16"/>
 			</simple_text>
 			<t_icon x="8" y="15" width="62" height="35"/>
 			<t_caption x="80" y="12" width="190" height="18" complex_mode="1">
-				<text align="l" font="font_roboto_16"/>
+				<text align="l" font="hd_text_16"/>
 			</t_caption>
 			<t_time x="80" y="38" width="190" height="18">
-				<text align="l" font="font_roboto_16" r="170" g="170" b="170"/>
+				<text align="l" font="hd_text_16" color="hd_secondary"/>
 			</t_time>
 			<t_time_rem x="80" y="58" width="190" height="18" _light_anim="ui_too_slow_blinking" la_cyclic="1" la_texture="0" la_text="1" la_alpha="1">
-				<text align="l" font="font_roboto_16" r="170" g="170" b="170"/>
+				<text align="l" font="hd_text_16" color="hd_secondary"/>
 			</t_time_rem>
 			<t_hint_text x="8" y="75" width="275" height="18" complex_mode="1">
-				<text  align="l" font="font_roboto_16"/>
+				<text  align="l" font="hd_text_16"/>
 			</t_hint_text>
 		</map_hint_item>
 		<zoom_scale x="-52" y="230" width="70" height="150" inertion="0.85" label_format="x%.1f"
@@ -66,10 +66,10 @@
 				</thumb>
 			</rail>
 			<tick_label_bound x="13" y="0" width="26" height="14">
-				<text align="l" font="font_rubik_14" r="255" g="255" b="255"/>
+				<text align="l" font="hd_text_14" color="hd_title"/>
 			</tick_label_bound>
 			<tick_label_value x="13" y="0" width="34" height="14">
-				<text align="l" font="font_rubik_14" r="255" g="255" b="255"/>
+				<text align="l" font="hd_text_14" color="hd_title"/>
 			</tick_label_value>
 		</zoom_scale>
 	</map_wnd>
@@ -79,48 +79,48 @@
 	<filter_primary_objects x="518" y="716" width="110" height="26" frame_mode="1">
 			<window_name>filter_primary_objects</window_name>
 			<texture>ui_RP2_button_filter</texture>
-			<text x="0" y="0" align="c" vert_align="c" font="font_roboto_16">filter_rp_locations_text</text>
+			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_rp_locations_text</text>
 			<text_color>
-				<t r="149" g="153" b="152"/>
-				<e r="195" g="197" b="195"/>
-				<e r="195" g="197" b="195"/>
-				<h r="192" g="195" b="194"/>
+				<t r="166" g="175" b="183"/>
+				<e r="222" g="226" b="228"/>
+				<e r="222" g="226" b="228"/>
+				<h r="206" g="211" b="214"/>
 			</text_color>
 	</filter_primary_objects>
 
 	<filter_quest_npcs x="622.5" y="716" width="110" height="26" frame_mode="1">
 			<window_name>filter_quest_npcs</window_name>
 			<texture>ui_RP2_button_filter</texture>
-			<text x="0" y="0" align="c" vert_align="c" font="font_roboto_16">filter_rp_npcs_text</text>
+			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_rp_npcs_text</text>
 			<text_color>
-				<t r="149" g="153" b="152"/>
-				<e r="195" g="197" b="195"/>
-				<e r="195" g="197" b="195"/>
-				<h r="192" g="195" b="194"/>
+				<t r="166" g="175" b="183"/>
+				<e r="222" g="226" b="228"/>
+				<e r="222" g="226" b="228"/>
+				<h r="206" g="211" b="214"/>
 			</text_color>
 	</filter_quest_npcs>
 
 	<filter_personal_spots x="832" y="716" width="110" height="26" frame_mode="1">
 			<window_name>filter_personal_spots</window_name>
 			<texture>ui_RP2_button_filter</texture>
-			<text x="0" y="0" align="c" vert_align="c" font="font_roboto_16">filter_rp_marks_text</text>
+			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_rp_marks_text</text>
 			<text_color>
-				<t r="149" g="153" b="152"/>
-				<e r="195" g="197" b="195"/>
-				<e r="195" g="197" b="195"/>
-				<h r="192" g="195" b="194"/>
+				<t r="166" g="175" b="183"/>
+				<e r="222" g="226" b="228"/>
+				<e r="222" g="226" b="228"/>
+				<h r="206" g="211" b="214"/>
 			</text_color>
 	</filter_personal_spots>
 
 	<filter_treasures x="727.5" y="716" width="110" height="26" frame_mode="1">
 			<window_name>filter_treasures</window_name>
 			<texture>ui_RP2_button_filter</texture>
-			<text x="0" y="0" align="c" vert_align="c" font="font_roboto_16">filter_rp_stashes_text</text>
+			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_rp_stashes_text</text>
 			<text_color>
-				<t r="149" g="153" b="152"/>
-				<e r="195" g="197" b="195"/>
-				<e r="195" g="197" b="195"/>
-				<h r="192" g="195" b="194"/>
+				<t r="166" g="175" b="183"/>
+				<e r="222" g="226" b="228"/>
+				<e r="222" g="226" b="228"/>
+				<h r="206" g="211" b="214"/>
 			</text_color>
 	</filter_treasures>
 
@@ -166,7 +166,7 @@
 			</auto_frameline>
 		</background_frame>
 		<t_caption x="14" y="6" width="290" height="24">
-			<text font="font_roboto_16" r="55" g="59" b="60" align="l" vert_align="c">pda_missions_list_caption</text>
+			<text font="hd_text_16" color="hd_ink" align="l" vert_align="c">pda_missions_list_caption</text>
 		</t_caption>
 		<btn_close x="330" y="7" width="24" height="21">
 			<window_name>task_btn_close</window_name>
@@ -177,34 +177,34 @@
 			<button id="all" x="0" y="0" width="120" height="27" frame_mode="0">
 				<window_name>task_filter_tab_all</window_name>
 				<texture>ui_RP2_Btn_FilterTask</texture>
-				<text align="c" vert_align="c" x="0" y="0" width="120" height="27" font="font_roboto_16">ui_pda_all_task</text>
+				<text align="c" vert_align="c" x="0" y="0" width="120" height="27" font="hd_text_16">ui_pda_all_task</text>
 				<text_color>
-					<e r="150" g="154" b="154"/>
-					<t r="230" g="232" b="232"/>
-					<h r="205" g="208" b="208"/>
-					<d r="110" g="114" b="114"/>
+					<e r="166" g="175" b="183"/>
+					<t r="242" g="244" b="245"/>
+					<h r="206" g="211" b="214"/>
+					<d r="120" g="128" b="136"/>
 				</text_color>
 			</button>
 			<button id="story" x="120" y="0" width="120" height="27" frame_mode="0">
 				<window_name>task_filter_tab_story</window_name>
 				<texture>ui_RP2_Btn_FilterTask</texture>
-				<text align="c" vert_align="c" x="0" y="0" width="120" height="27" font="font_roboto_16">ui_pda_story_task</text>
+				<text align="c" vert_align="c" x="0" y="0" width="120" height="27" font="hd_text_16">ui_pda_story_task</text>
 				<text_color>
-					<e r="150" g="154" b="154"/>
-					<t r="230" g="232" b="232"/>
-					<h r="205" g="208" b="208"/>
-					<d r="110" g="114" b="114"/>
+					<e r="166" g="175" b="183"/>
+					<t r="242" g="244" b="245"/>
+					<h r="206" g="211" b="214"/>
+					<d r="120" g="128" b="136"/>
 				</text_color>
 			</button>
 			<button id="side" x="240" y="0" width="120" height="27" frame_mode="0">
 				<window_name>task_filter_tab_side</window_name>
 				<texture>ui_RP2_Btn_FilterTask</texture>
-				<text align="c" vert_align="c" x="0" y="0" width="120" height="27" font="font_roboto_16">ui_pda_side_task</text>
+				<text align="c" vert_align="c" x="0" y="0" width="120" height="27" font="hd_text_16">ui_pda_side_task</text>
 				<text_color>
-					<e r="150" g="154" b="154"/>
-					<t r="230" g="232" b="232"/>
-					<h r="205" g="208" b="208"/>
-					<d r="110" g="114" b="114"/>
+					<e r="166" g="175" b="183"/>
+					<t r="242" g="244" b="245"/>
+					<h r="206" g="211" b="214"/>
+					<d r="120" g="128" b="136"/>
 				</text_color>
 			</button>
 		</task_filter_tabs>
@@ -213,11 +213,11 @@
 
 		<task_item x="0" y="0" width="344" height="35">
 			<activ  r="255" g="255" b="255"/>
-			<unread r="220" g="220" b="220"/>
-			<read   r="100" g="100" b="100"/>
+			<unread r="222" g="226" b="228"/>
+			<read   r="120" g="128" b="136"/>
 			<st_story x="4" y="9.5" width="16" height="17" stretch="1"/>
 			<name x="26" y="9" width="290" height="18">
-				<text align="l" vert_align="c" font="font_rubik_16" complex_mode="1"/>
+				<text align="l" vert_align="c" font="hd_text_16" complex_mode="1"/>
 			</name>
 			<btn_focus x="324" y="11" width="14" height="14" hint="ui_task_btn_focus_center" stretch="1">
 				<window_name>task_item_btn_focus</window_name>
@@ -233,7 +233,7 @@
 			<t_icon x="0" y="1" width="47" height="29"/>
 			<t_icon_over x="0" y="1" width="47" height="29"/>
 			<t_caption x="52" y="2" width="276" height="27" complex_mode="1">
-				<text align="l" vert_align="c" font="font_rubik_16" r="220" g="220" b="220"/>
+				<text align="l" vert_align="c" font="hd_text_16" color="hd_text"/>
 			</t_caption>
 			<btn_task_focus x="336" y="8" width="14" height="14" hint="ui_task_btn_focus_center">
 				<window_name>btn_task_focus_list</window_name>
@@ -253,7 +253,7 @@
 		</auto_frameline>
 	</background_frame>
 	<t_caption x="10" y="8" width="220" height="16">
-		<text align="l" font="font_roboto_16" r="55" g="59" b="60" a="255">pda_map_legend_caption</text>
+		<text align="l" font="hd_text_16" color="hd_ink">pda_map_legend_caption</text>
 	</t_caption>
 	<btn_close x="236" y="5" width="24" height="22">
 		<window_name>task_btn_close</window_name>
@@ -267,7 +267,7 @@
 				<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_main_task</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_main_task</text>
 			</text_static>
 		</item>
 
@@ -277,7 +277,7 @@
 				<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_side_task</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_side_task</text>
 			</text_static>
 		</item>
 
@@ -287,7 +287,7 @@
 				<texture>ui_inGame2_PDA_icon_secret<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_stashes</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_stashes</text>
 			</text_static>
 		</item>
 
@@ -297,7 +297,7 @@
 				<texture>ui_inGame2_PDA_personal_spot<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_personal_spots</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_personal_spots</text>
 			</text_static>
 		</item>
 
@@ -306,7 +306,7 @@
 				<texture r="240" g="248" b="255">ui_inGame2_PDA_icon_location_2<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_locations</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_locations</text>
 			</text_static>
 		</item>
 
@@ -316,7 +316,7 @@
 				<texture>ui_inGame2_PDA_icon_Place_to_rest<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_rest</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_rest</text>
 			</text_static>
 		</item>
 
@@ -326,7 +326,7 @@
 				<texture>ui_inGame2_PDA_icon_Actor_Box<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_actor_box</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_actor_box</text>
 			</text_static>
 		</item>
 
@@ -336,7 +336,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_Trader<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_trader</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_trader</text>
 			</text_static>
 		</item>
 
@@ -346,7 +346,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_guide<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_guide</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_guide</text>
 			</text_static>
 		</item>
 
@@ -356,7 +356,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_machanik<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_mechanic</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_mechanic</text>
 			</text_static>
 		</item>
 
@@ -366,7 +366,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_Medic<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="font_rubik_16" r="250" g="250" b="250" a="200">pda_legend_medic</text>
+				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_medic</text>
 			</text_static>
 		</item>
 	</legend_list>

@@ -10,7 +10,7 @@
 	<repair_button x="293.5" y="108" width="66" height="28" hint="ui_repair_button_hint" stretch="1">
 		<window_name>repair_button</window_name>
 		<texture>ui_inGame2_repair_button</texture>
-		<text align="c" font="letterica18" r="200" g="200" b="200">ui_st_inv_repair</text>
+		<text align="c" font="hd_narrow_20" color="hd_text">ui_st_inv_repair</text>
 	</repair_button>
 	<cell_states>
 		<state>

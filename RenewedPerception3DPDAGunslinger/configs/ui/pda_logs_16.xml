@@ -10,27 +10,27 @@
 	</right_frame_window>
 
 	<center_caption x="55" y="157" width="650" height="16">
-		<text align="l" font="letterica16" r="100" g="100" b="100" a="0"/>
+		<text align="l" font="hd_narrow_18" r="120" g="128" b="136" a="0"/>
 	</center_caption>
 
 	<filter_news x="320" y="85" width="14" height="17" frame_mode="1">
 		<window_name>filter_news</window_name>
 		<texture>ui_RP2_TaskBtn</texture>
-		<text x="18" font="letterica16" r="170" g="170" b="170">pda_filter_news</text>
+		<text x="18" font="hd_narrow_18" color="hd_secondary">pda_filter_news</text>
 		<options_item entry="pda_filter_news" group="pda_filter_logs"/>
 	</filter_news>
 
 	<filter_talk x="470" y="85" width="14" height="17" frame_mode="1">
 		<window_name>filter_talk</window_name>
 		<texture>ui_RP2_TaskBtn</texture>
-		<text x="18" font="letterica16" r="170" g="170" b="170">pda_filter_talk</text>
+		<text x="18" font="hd_narrow_18" color="hd_secondary">pda_filter_talk</text>
 		<options_item entry="pda_filter_talk" group="pda_filter_logs"/>
 	</filter_talk>
 
 	<tab_caption_frame x="35" y="85" width="280" height="30">
 		<auto_frameline x="0" y="0" width="280" height="30" vertical="0">
 			<title x="15" y="4" width="260" height="20">
-				<text font="font_roboto_16" r="36" g="39" b="40" a="255" align="l">pda_tab_journal</text>
+				<text font="hd_text_16" color="hd_ink" align="l">pda_tab_journal</text>
 			</title>
 			<texture a="128">ui_RP2_Header_Template</texture>
 		</auto_frameline>
@@ -38,20 +38,20 @@
 
 	<logs_list_news x="3" y="3" width="324" height="642" item_height="35" top_indent="36"
         scroll_profile="pda_logs" always_show_scroll="1">
-		<font font="letterica18" color="ui_4"/>
+		<font font="hd_narrow_20" color="hd_secondary"/>
 		<auto_static x="-1" y="0" width="320" height="30" stretch="1">
 			<texture a="128">ui_RP2_Header_Template</texture>
-			<text x="15" font="font_roboto_16" r="36" g="39" b="40" a="255" align="l" vert_align="c">pda_log_journal_events</text>
+			<text x="15" font="hd_text_16" color="hd_ink" align="l" vert_align="c">pda_log_journal_events</text>
 		</auto_static>
 		<logs_item x="0" y="0" width="306" height="38">
 			<date_static x="65" y="1" width="120" height="14">
-				<text align="l" font="font_roboto_16" color="ui_3"/>
+				<text align="l" font="hd_text_16" color="hd_muted"/>
 			</date_static>
 			<caption_static x="190" y="1" width="116" height="14">
-				<text align="l" font="font_roboto_16" color="ui_1"/>
+				<text align="l" font="hd_text_16" color="hd_title"/>
 			</caption_static>
 			<text_static x="65" y="16" width="240" height="14" complex_mode="1">
-				<text align="l" font="font_roboto_16" color="ui_4"/>
+				<text align="l" font="hd_text_16" color="hd_secondary"/>
 			</text_static>
 			<image x="5" y="0" width="53" height="29" stretch="1"/>
 		</logs_item>
@@ -59,10 +59,10 @@
 
 	<logs_list_dialogs x="3" y="3" width="636" height="642" item_height="35" top_indent="36" vert_interval="12"
         scroll_profile="pda_logs" always_show_scroll="1">
-		<font font="letterica18" color="ui_4"/>
+		<font font="hd_narrow_20" color="hd_secondary"/>
 		<auto_static x="0" y="0" width="630" height="30" stretch="1">
 			<texture a="128">ui_RP2_Header_Template</texture>
-			<text x="11" font="font_roboto_16" r="36" g="39" b="40" a="255" align="l" vert_align="c">pda_log_journal_dialogs</text>
+			<text x="11" font="hd_text_16" color="hd_ink" align="l" vert_align="c">pda_log_journal_dialogs</text>
 		</auto_static>
 
 		<btn_talk_sort_oldest x="118" y="5.5" width="19" height="19" stretch="1" hint="pda_log_sort_oldest_hint">
@@ -75,23 +75,23 @@
 
 		<logs_item x="0" y="0" width="618" height="52">
 			<date_static x="90" y="2" width="56" height="18">
-				<text align="l" font="font_roboto_16" r="120" g="130" b="140" a="255"/>
+				<text align="l" font="hd_text_16" color="hd_muted"/>
 			</date_static>
 			<caption_static x="151" y="2" width="447" height="18">
-				<text align="l" font="font_roboto_16" r="230" g="200" b="130" a="255"/>
+				<text align="l" font="hd_text_16" color="hd_sand"/>
 			</caption_static>
 			<text_static x="90" y="24" width="500" height="18" complex_mode="1">
-				<text align="l" font="font_roboto_16" r="214" g="223" b="232" a="255"/>
+				<text align="l" font="hd_text_16" color="hd_text"/>
 			</text_static>
 			<dialog_replica_line x="90" y="24" width="500" height="18" complex_mode="1">
-				<text align="l" font="font_roboto_16" r="214" g="223" b="232" a="255"/>
+				<text align="l" font="hd_text_16" color="hd_text"/>
 			</dialog_replica_line>
 			<image x="10" y="2" width="65" height="46" stretch="1"/>
 		</logs_item>
 	</logs_list_dialogs>
 
 	<period x="870" y="65" width="104" height="30" stretch="1">
-		<text align="c" vert_align="c" font="font_roboto_16" r="120" g="122" b="124"/>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_muted"/>
 	</period>
 
 	<btn_prev_period x="847" y="70.5" width="21" height="21" stretch="1" hint="pda_date_prev_hint">

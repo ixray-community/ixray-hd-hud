@@ -2,38 +2,38 @@
 <!-- CHARACTER INFO IN THE PDA CONTACT -->
 <window>
 	<name_static x="120" y="4" width="270" height="18">
-		<text x="0" y="0" font="font_rubik_18" r="230" g="232" b="232"/>
+		<text x="0" y="0" font="hd_text_18" color="hd_text"/>
 	</name_static>
 
 	<!-- ICON -->
 	<icon_static x="10" y="6" width="100" height="71" stretch="1"/>
 
 	<community_caption x="120" y="24" width="94" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_community</text>
+		<text x="0" y="0" font="hd_text_16" color="hd_muted">ui_st_community</text>
 	</community_caption>
 	<community_static x="218" y="24" width="174" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+		<text x="0" y="0" font="hd_text_16" color="hd_text"/>
 	</community_static>
 
 	<reputation_caption x="120" y="38" width="94" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_reputation</text>
+		<text x="0" y="0" font="hd_text_16" color="hd_muted">ui_st_reputation</text>
 	</reputation_caption>
 	<reputation_static x="218" y="38" width="174" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+		<text x="0" y="0" font="hd_text_16" color="hd_text"/>
 	</reputation_static>
 
 	<relation_caption x="120" y="52" width="94" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_relation</text>
+		<text x="0" y="0" font="hd_text_16" color="hd_muted">ui_st_relation</text>
 	</relation_caption>
 	<relation_static x="218" y="52" width="174" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+		<text x="0" y="0" font="hd_text_16" color="hd_text"/>
 	</relation_static>
 
 	<rank_caption x="120" y="66" width="94" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="110" g="114" b="116" a="255">ui_st_rank</text>
+		<text x="0" y="0" font="hd_text_16" color="hd_muted">ui_st_rank</text>
 	</rank_caption>
 	<rank_static x="218" y="66" width="174" height="14">
-		<text x="0" y="0" font="font_roboto_16" r="196" g="200" b="202" a="255"/>
+		<text x="0" y="0" font="hd_text_16" color="hd_text"/>
 	</rank_static>
 
 	<pda_char_auto_statics>

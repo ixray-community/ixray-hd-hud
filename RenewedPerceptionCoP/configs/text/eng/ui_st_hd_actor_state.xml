@@ -4,31 +4,31 @@
 		<text>CONDITION</text>
 	</string>
 	<string id="st_hd_actor_state_header_status_hint">
-		<text>%c[255,235,235,235]Condition\n%c[255,165,165,165]What is happening to your body right now.</text>
+		<text>%c[255,222,226,228]Condition\n%c[255,166,175,183]What is happening to your body right now.</text>
 	</string>
 	<string id="st_hd_actor_state_header_protection">
 		<text>PROTECTION</text>
 	</string>
 	<string id="st_hd_actor_state_header_protection_hint">
-		<text>%c[255,235,235,235]Protection\n%c[255,165,165,165]Combined effect of equipped gear and artefacts. Higher is better.</text>
+		<text>%c[255,222,226,228]Protection\n%c[255,166,175,183]Combined effect of equipped gear and artefacts. Higher is better.</text>
 	</string>
 	<string id="st_hd_actor_state_health">
 		<text>Health</text>
 	</string>
 	<string id="st_hd_actor_state_health_hint">
-		<text>%c[255,235,235,235]Health\n%c[255,165,165,165]You die at 0%. Restored with medkits.</text>
+		<text>%c[255,222,226,228]Health\n%c[255,166,175,183]You die at 0%. Restored with medkits.</text>
 	</string>
 	<string id="st_hd_actor_state_radiation">
 		<text>Rad. dose</text>
 	</string>
 	<string id="st_hd_actor_state_radiation_hint">
-		<text>%c[255,235,235,235]Accumulated radiation\n%c[255,165,165,165]Lower is better. Drains health. Removed with anti-radiation remedies.</text>
+		<text>%c[255,222,226,228]Accumulated radiation\n%c[255,166,175,183]Lower is better. Drains health. Removed with anti-radiation remedies.</text>
 	</string>
 	<string id="st_hd_actor_state_thirst">
 		<text>Thirst</text>
 	</string>
 	<string id="st_hd_actor_state_thirst_hint">
-		<text>%c[255,235,235,235]Thirst\n%c[255,165,165,165]100% means no thirst. The lower the value, the more you need to drink.</text>
+		<text>%c[255,222,226,228]Thirst\n%c[255,166,175,183]100% means no thirst. The lower the value, the more you need to drink.</text>
 	</string>
 	<string id="st_hd_actor_state_intoxication">
 		<text>Intoxication</text>
@@ -37,48 +37,48 @@
 		<text>Armor</text>
 	</string>
 	<string id="st_hd_actor_state_fire_wound_hint">
-		<text>%c[255,235,235,235]Armor\n%c[255,165,165,165]Protection from bullets. Depends on suit, helmet, their condition and artefacts.</text>
+		<text>%c[255,222,226,228]Armor\n%c[255,166,175,183]Protection from bullets. Depends on suit, helmet, their condition and artefacts.</text>
 	</string>
 	<string id="st_hd_actor_state_wound">
 		<text>Wounds</text>
 	</string>
 	<string id="st_hd_actor_state_wound_hint">
-		<text>%c[255,235,235,235]Wound protection\n%c[255,165,165,165]Reduces damage from mutant claws and fangs.</text>
+		<text>%c[255,222,226,228]Wound protection\n%c[255,166,175,183]Reduces damage from mutant claws and fangs.</text>
 	</string>
 	<string id="st_hd_actor_state_radia">
 		<text>Radiation</text>
 	</string>
 	<string id="st_hd_actor_state_radia_hint">
-		<text>%c[255,235,235,235]Radiation protection\n%c[255,165,165,165]Slows radiation buildup. Includes gear, artefacts and drugs.</text>
+		<text>%c[255,222,226,228]Radiation protection\n%c[255,166,175,183]Slows radiation buildup. Includes gear, artefacts and drugs.</text>
 	</string>
 	<string id="st_hd_actor_state_acid">
 		<text>Chemical</text>
 	</string>
 	<string id="st_hd_actor_state_acid_hint">
-		<text>%c[255,235,235,235]Chemical protection\n%c[255,165,165,165]Reduces damage from chemical anomalies. Includes gear, artefacts and drugs.</text>
+		<text>%c[255,222,226,228]Chemical protection\n%c[255,166,175,183]Reduces damage from chemical anomalies. Includes gear, artefacts and drugs.</text>
 	</string>
 	<string id="st_hd_actor_state_fire">
 		<text>Thermal</text>
 	</string>
 	<string id="st_hd_actor_state_fire_hint">
-		<text>%c[255,235,235,235]Thermal protection\n%c[255,165,165,165]Reduces damage from fire and thermal anomalies.</text>
+		<text>%c[255,222,226,228]Thermal protection\n%c[255,166,175,183]Reduces damage from fire and thermal anomalies.</text>
 	</string>
 	<string id="st_hd_actor_state_shock">
 		<text>Electrical</text>
 	</string>
 	<string id="st_hd_actor_state_shock_hint">
-		<text>%c[255,235,235,235]Electrical protection\n%c[255,165,165,165]Reduces damage from electrical anomalies.</text>
+		<text>%c[255,222,226,228]Electrical protection\n%c[255,166,175,183]Reduces damage from electrical anomalies.</text>
 	</string>
 	<string id="st_hd_actor_state_psi">
 		<text>Psi</text>
 	</string>
 	<string id="st_hd_actor_state_psi_hint">
-		<text>%c[255,235,235,235]Psi protection\n%c[255,165,165,165]Reduces psi damage. Includes gear, artefacts and drugs.</text>
+		<text>%c[255,222,226,228]Psi protection\n%c[255,166,175,183]Reduces psi damage. Includes gear, artefacts and drugs.</text>
 	</string>
 	<string id="st_hd_actor_state_power">
 		<text>Stamina regen</text>
 	</string>
 	<string id="st_hd_actor_state_power_hint">
-		<text>%c[255,235,235,235]Stamina recovery\n%c[255,165,165,165]How fast stamina returns. Depends on gear, artefacts and satiety.</text>
+		<text>%c[255,222,226,228]Stamina recovery\n%c[255,166,175,183]How fast stamina returns. Depends on gear, artefacts and satiety.</text>
 	</string>
 </string_table>

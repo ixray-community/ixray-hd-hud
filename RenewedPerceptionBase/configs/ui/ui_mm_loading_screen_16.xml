@@ -23,22 +23,22 @@
 	</loading_progress>
 
 	<loading_progress_percent x="310" y="574" width="405" height="20" stretch="1">
-		<text align="c" r="170" g="170" b="170" a="0" font="letterica18"/>
+		<text align="c" r="166" g="175" b="183" a="0" font="hd_narrow_20"/>
 	</loading_progress_percent>
 
 	<loading_stage x="310" y="530" width="405" height="20" stretch="1">
-		<text align="c" r="170" g="170" b="170" font="letterica18"/>
+		<text align="c" color="hd_secondary" font="hd_narrow_20"/>
 	</loading_stage>
 
 	<loading_header x="310" y="622" width="405" height="20" stretch="1">
-		<text align="c" r="103" g="103" b="103" font="letterica18"/>
+		<text align="c" color="hd_muted" font="hd_narrow_20"/>
 	</loading_header>
 
 	<loading_tip_number x="310" y="658" width="405" height="20" stretch="1">
-		<text align="c" r="103" g="103" b="103" font="letterica18"/>
+		<text align="c" color="hd_muted" font="hd_narrow_20"/>
 	</loading_tip_number>
 
 	<loading_tip x="298" y="676" width="430" height="80" complex_mode="1" stretch="1">
-		<text alignment="c" align="c" r="103" g="103" b="103" font="letterica18"/>
+		<text alignment="c" align="c" color="hd_muted" font="hd_narrow_20"/>
 	</loading_tip>
 </w>

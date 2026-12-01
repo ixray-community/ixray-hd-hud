@@ -3,8 +3,8 @@
 		<texture>ui_inGame2_demo_player_info_window</texture>
 		<list x="0" y="0" width="10" height="10" item_height="18" always_show_scroll="0" can_select="1"
 			bottom_indent="10" right_ident="10" left_ident="20">
-			<font_s r="220" g="220" b="220"/>
-			<font r="150" g="150" b="150" font="letterica16"/>
+			<font_s r="222" g="226" b="228"/>
+			<font color="hd_secondary" font="hd_narrow_18"/>
 		</list>
 	</properties_box>
 
@@ -28,35 +28,35 @@
 	<!-- Start -->
 	<actor_ch_info x="657" y="12" width="257" height="89">
 		<name_static x="110" y="4" width="145" height="24">
-			<text align="r" font="font_roboto_light_16" color="ui_7"/>
+			<text align="r" font="hd_light_16" color="hd_accent"/>
 		</name_static>
 
 		<community_caption x="5" y="19" width="145" height="14">
-			<text align="l" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="128">ui_st_community</text>
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_st_community</text>
 		</community_caption>
 		<community_static x="110" y="19" width="145" height="14">
-			<text align="r" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="255"/>
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
 		</community_static>
 
 		<rank_caption x="5" y="32" width="145" height="14">
-			<text align="l" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="128">ui_st_rank</text>
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_st_rank</text>
 		</rank_caption>
 		<rank_static x="110" y="32" width="145" height="14">
-			<text align="r" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="255"/>
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
 		</rank_static>
 
 		<reputation_caption x="5" y="44" width="145" height="14">
-			<text align="l" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="128">ui_st_reputation</text>
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_st_reputation</text>
 		</reputation_caption>
 		<reputation_static x="110" y="44" width="145" height="14">
-			<text align="r" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="255"/>
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
 		</reputation_static>
 
 		<game_time_caption x="5" y="4" width="25" height="14">
-			<text align="l" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="128">ui_inv_time</text>
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_inv_time</text>
 		</game_time_caption>
 		<game_time_static x="28" y="4" width="25" height="14">
-			<text align="r" vert_align="c" font="font_roboto_light_16" r="255" g="255" b="255" a="255"/>
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
 		</game_time_static>
 
 		<icon x="260.5" y="1" width="99" height="87" stretch="1">
@@ -69,44 +69,44 @@
 	<!-- Start -->
 	<partner_ch_info x="110" y="10" width="257" height="89">
 		<name_static align="r" x="4" y="0" width="145" height="24">
-			<text align="r" font="font_oswald_24" r="193" g="201" b="209"/>
+			<text align="r" font="hd_title_24" color="hd_text"/>
 		</name_static>
 		<icon x="158" y="1" width="99" height="87" stretch="1">
 			<deadbody r="255" g="160" b="160" a="205"/>
 		</icon>
 		<community_caption x="-97" y="14" width="145" height="14">
-			<text align="l" vert_align="c" font="font_rubik_14" color="ui_3">ui_st_community</text>
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_community</text>
 		</community_caption>
 		<community_static x="5" y="14" width="145" height="14">
-			<text align="r" vert_align="c" font="font_rubik_14" color="ui_3"/>
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
 		</community_static>
 		<rank_caption x="-97" y="25" width="145" height="14">
-			<text align="l" vert_align="c" font="font_rubik_14" color="ui_3">ui_st_rank</text>
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_rank</text>
 		</rank_caption>
 		<rank_static x="5" y="25" width="145" height="14">
-			<text align="r" vert_align="c" font="font_rubik_14" color="ui_3"/>
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
 		</rank_static>
 		<reputation_caption x="-97" y="36" width="145" height="14">
-			<text align="l" vert_align="c" font="font_rubik_14" color="ui_3">ui_st_reputation</text>
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_reputation</text>
 		</reputation_caption>
 		<reputation_static x="5" y="36" width="145" height="14">
-			<text align="r" vert_align="c" font="font_rubik_14" color="ui_3"/>
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
 		</reputation_static>
 		<relation_caption x="-97" y="47" width="145" height="14">
-			<text align="l" vert_align="c" font="font_rubik_14" color="ui_3">ui_st_relation</text>
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_relation</text>
 		</relation_caption>
 		<relation_static x="5" y="47" width="145" height="14">
-			<text align="r" vert_align="c" font="font_rubik_14" color="ui_3"/>
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
 		</relation_static>
 	</partner_ch_info>
 	<!-- Finish -->
 
 	<actor_money_static x="804" y="78" width="104" height="22">
-		<text align="r" font="font_oswald_22" r="255" g="255" b="255" a="255"/>
+		<text align="r" font="hd_title_22" color="hd_title"/>
 	</actor_money_static>
 
 	<partner_money_static x="155" y="78" width="104" height="22">
-		<text align="r" font="font_oswald_22" r="255" g="255" b="255" a="255"/>
+		<text align="r" font="hd_title_22" color="hd_title"/>
 	</partner_money_static>
 
 	<inventory_slot_wnd>
@@ -127,8 +127,8 @@
 						<svg>ui_item_condition.svg</svg>
 					</icon>
 				</indicator_display>
-					<min_color r="202" g="46" b="46"/>
-					<middle_color r="210" g="201" b="2"/>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
 					<max_color r="255" g="255" b="255"/>
 			</slot_progress_percent>
 		</slot>
@@ -147,8 +147,8 @@
 						<svg>ui_item_condition.svg</svg>
 					</icon>
 				</indicator_display>
-					<min_color r="202" g="46" b="46"/>
-					<middle_color r="210" g="201" b="2"/>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
 					<max_color r="255" g="255" b="255"/>
 			</slot_progress_percent>
 		</slot>
@@ -170,8 +170,8 @@
 						<svg>ui_item_condition.svg</svg>
 					</icon>
 				</indicator_display>
-					<min_color r="202" g="46" b="46"/>
-					<middle_color r="210" g="201" b="2"/>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
 					<max_color r="255" g="255" b="255"/>
 			</slot_progress_percent>
 			<slot_highlight x="385.5" y="111" width="96" height="174" stretch="1">
@@ -204,8 +204,8 @@
 						<svg>ui_item_condition.svg</svg>
 					</icon>
 				</indicator_display>
-					<min_color r="202" g="46" b="46"/>
-					<middle_color r="210" g="201" b="2"/>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
 					<max_color r="255" g="255" b="255"/>
 			</slot_progress_percent>
 			<slot_dragdrop x="386" y="8" width="95" height="107"
@@ -246,8 +246,8 @@
 						<svg>ui_item_condition.svg</svg>
 					</icon>
 				</indicator_display>
-					<min_color r="202" g="46" b="46"/>
-					<middle_color r="210" g="201" b="2"/>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
 					<max_color r="255" g="255" b="255"/>
 			</slot_progress_percent>
 		</slot>
@@ -262,53 +262,53 @@
 	</artefact_slot_highlight>
 
 	<quick_slot1_text x="429" y="414" width="14" height="13">
-		<text align="c" color="ui_3" font="font_roboto_16">quick_use_str_1</text>
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_1</text>
 	</quick_slot1_text>
 	<quick_slot2_text x="494" y="414" width="14" height="13">
-		<text align="c" color="ui_3" font="font_roboto_16">quick_use_str_2</text>
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_2</text>
 	</quick_slot2_text>
 	<quick_slot3_text x="559" y="414" width="14" height="13">
-		<text align="c" color="ui_3" font="font_roboto_16">quick_use_str_3</text>
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_3</text>
 	</quick_slot3_text>
 	<quick_slot4_text x="623" y="414" width="14" height="13">
-		<text align="c" color="ui_3" font="font_roboto_16">quick_use_str_4</text>
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_4</text>
 	</quick_slot4_text>
 
 	<actor_weight_caption x="820" y="735" width="57" height="16">
-		<text align="r" font="font_oswald_22" r="255" g="255" b="255" a="128">ui_total_weight</text>
+		<text align="r" font="hd_title_22" r="242" g="244" b="245" a="128">ui_total_weight</text>
 	</actor_weight_caption>
 	<actor_weight x="908" y="735" width="35" height="16">
-		<text align="c" font="font_oswald_22" r="255" g="255" b="255" a="255"/>
+		<text align="c" font="hd_title_22" color="hd_title"/>
 	</actor_weight>
 	<actor_weight_max x="955" y="735" width="68" height="16">
-		<text align="l" font="font_oswald_22" r="255" g="255" b="255" a="128"/>
+		<text align="l" font="hd_title_22" r="242" g="244" b="245" a="128"/>
 	</actor_weight_max>
 
 	<partner_weight_caption x="265" y="735" width="68" height="14">
-		<text align="r" font="font_oswald_22" r="255" g="255" b="255" a="255">ui_total_weight</text>
+		<text align="r" font="hd_title_22" color="hd_title">ui_total_weight</text>
 	</partner_weight_caption>
 	<partner_weight x="360" y="735" width="36" height="14">
-		<text align="l" font="font_oswald_22" r="255" g="255" b="255" a="255"/>
+		<text align="l" font="hd_title_22" color="hd_title"/>
 	</partner_weight>
 
 	<!-- partner  -->
 	<left_delimiter x="0" y="226" width="375" height="162" stretch="1">
 		<texture>ui_invaddon_trade_16</texture>
 		<trade_price x="260" y="70" width="40" height="16">
-			<text align="l" font="font_oswald_24" r="168" g="163" b="146" a="255"/>
+			<text align="l" font="hd_title_24" color="hd_secondary"/>
 		</trade_price>
 		<trade_weight_max x="320" y="70" width="40" height="16">
-			<text align="l" font="font_oswald_24" r="121" g="128" b="110" a="255"/>
+			<text align="l" font="hd_title_24" color="hd_muted"/>
 		</trade_weight_max>
 	</left_delimiter>
 	<!-- actor -->
 	<right_delimiter x="649" y="226" width="376.5" height="163" stretch="1">
 		<texture>ui_invaddon_trade_16</texture>
 		<trade_price x="260" y="70" width="40" height="16">
-			<text align="c" font="font_oswald_24" r="168" g="163" b="146" a="255"/>
+			<text align="c" font="hd_title_24" color="hd_secondary"/>
 		</trade_price>
 		<trade_weight_max x="325" y="70" width="40" height="16">
-			<text align="l" font="font_oswald_24" r="121" g="128" b="110" a="255"/>
+			<text align="l" font="hd_title_24" color="hd_muted"/>
 		</trade_weight_max>
 	</right_delimiter>
 
@@ -358,9 +358,9 @@
 	<trade_buy_button x="14" y="295" width="105" height="24" stretch="1" hint="ui_st_buy_hint">
 		<window_name>trade_buy_button</window_name>
 		<texture>ui_inGame2_inventory_button</texture>
-		<text font="font_oswald_30" align="c">ui_st_buy</text>
+		<text font="hd_title_30" align="c">ui_st_buy</text>
 		<text_color>
-			<e color ="ui_6"/>
+			<e color ="hd_sand"/>
 			<t color ="ui_black"/>
 			<d color ="ui_5"/>
 			<h color ="ui_black"/>
@@ -370,9 +370,9 @@
 	<trade_sell_button x="662" y="295" width="105" height="24" stretch="1" hint="ui_st_sell_hint">
 		<window_name>trade_sell_button</window_name>
 		<texture>ui_inGame2_inventory_button</texture>
-		<text font="font_oswald_30" align="c">ui_st_sell</text>
+		<text font="hd_title_30" align="c">ui_st_sell</text>
 		<text_color>
-			<e color ="ui_6"/>
+			<e color ="hd_sand"/>
 			<t color ="ui_black"/>
 			<d color ="ui_5"/>
 			<h color ="ui_black"/>
@@ -382,9 +382,9 @@
 	<takeall_button x="16" y="694" width="346" height="24" stretch="1" hint="ui_st_take_all_hint">
 		<window_name>takeall_button</window_name>
 		<texture>ui_invaddon_bigbutton_16</texture>
-		<text font="font_oswald_30" align="c">ui_st_take_all</text>
+		<text font="hd_title_30" align="c">ui_st_take_all</text>
 		<text_color>
-			<e color ="ui_6"/>
+			<e color ="hd_sand"/>
 			<t color ="ui_black"/>
 			<d color ="ui_5"/>
 			<h color ="ui_black"/>
@@ -394,9 +394,9 @@
 	<putall_button x="662" y="694" width="346" height="24" stretch="1" hint="ui_st_put_all_hint">
 		<window_name>putall_button</window_name>
 		<texture>ui_invaddon_bigbutton_16</texture>
-		<text font="font_oswald_30" align="c">ui_st_put_all</text>
+		<text font="hd_title_30" align="c">ui_st_put_all</text>
 		<text_color>
-			<e color ="ui_6"/>
+			<e color ="hd_sand"/>
 			<t color ="ui_black"/>
 			<d color ="ui_5"/>
 			<h color ="ui_black"/>
@@ -406,9 +406,9 @@
 	<exit_button x="420" y="730" width="200" height="26" stretch="1" hint="ui_st_exit_hint">
 		<window_name>exit_button</window_name>
 		<texture>ui_inGame2_big_inventory_button</texture>
-		<text font="font_oswald_22" align="c">ui_inv_exit</text>
+		<text font="hd_title_22" align="c">ui_inv_exit</text>
 		<text_color>
-			<e color ="ui_6"/>
+			<e color ="hd_sand"/>
 			<t color ="ui_black"/>
 			<d color ="ui_5"/>
 			<h color ="ui_black"/>
@@ -434,7 +434,7 @@
 			<texture>ui_inGame2_hint_wnd_main_window</texture>
 		</background>
 		<text x="20" y="20" width="190" height="100">
-			<text font="font_rubik_16" color="ui_6" complex_mode="1" align="l" vert_align="t"/>
+			<text font="hd_text_16" color="hd_sand" complex_mode="1" align="l" vert_align="t"/>
 		</text>
 	</hint_wnd>
 
@@ -444,7 +444,7 @@
 				<texture>ui_inGame2_hint_wnd_main_window</texture>
 			</background>
 			<text x="16" y="14" width="218" height="100">
-				<text font="font_rubik_16" r="170" g="170" b="170" align="l" vert_align="t" complex_mode="1"/>
+				<text font="hd_text_16" color="hd_secondary" align="l" vert_align="t" complex_mode="1"/>
 			</text>
 		</hint_wnd>
 
@@ -464,7 +464,7 @@
 			value_color="235,235,235,255"
 			value_format="%d%%"
 			value_magnitude="100"
-			font="font_roboto_16"
+			font="hd_text_16"
 			layout="icon,caption,value"
 			value_align="right"
 			caption_align="left"
@@ -472,7 +472,7 @@
 			caption_x="24"
 			value_x="108">
 
-			<item type="header" layout="caption" row_height="17" font="font_oswald_16" caption_color="205,205,205,255" caption_x="6"
+			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="205,205,205,255" caption_x="6"
 				caption="st_hd_actor_state_header_status" hint_text="st_hd_actor_state_header_status_hint"/>
 			<separator height="3" color="0,0,0,0"/>
 			<item type="health" caption="st_hd_actor_state_health" hint_text="st_hd_actor_state_health_hint"
@@ -486,7 +486,7 @@
 
 			<separator height="5" color="0,0,0,0"/>
 
-			<item type="header" layout="caption" row_height="17" font="font_oswald_16" caption_color="205,205,205,255" caption_x="6"
+			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="205,205,205,255" caption_x="6"
 				caption="st_hd_actor_state_header_protection" hint_text="st_hd_actor_state_header_protection_hint"/>
 			<separator height="3" color="0,0,0,0"/>
 			<item type="fire_wound" caption="st_hd_actor_state_fire_wound" hint_text="st_hd_actor_state_fire_wound_hint"
@@ -586,100 +586,100 @@
 
 	<inventory_sort_order_tabs x="662" y="110" width="352" height="40">
 		<button x="0" y="0" width="50" height="33" stretch="1" id="general" hint="st_inv_sort_order_general_hint">
-			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="font_oswald_16">st_inv_sort_order_general</text>
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_general</text>
 			<texture_e>ui_inv_sort_order_general_e</texture_e>
 			<texture_h>ui_inv_sort_order_general_h</texture_h>
 			<texture_t>ui_inv_sort_order_general_t</texture_t>
 			<texture_d>ui_inv_sort_order_general_d</texture_d>
 			<text_color>
-				<e r="141" g="130" b="119"/>
-				<h r="206" g="188" b="170"/>
-				<t r="248" g="226" b="203"/>
-				<d r="141" g="130" b="119"/>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
 		<button x="50" y="0" width="50" height="33" stretch="1" id="by_type" hint="st_inv_sort_order_by_type_hint">
-			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="font_oswald_16">st_inv_sort_order_by_type</text>
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_type</text>
 			<texture_e>ui_inv_sort_order_by_type_e</texture_e>
 			<texture_h>ui_inv_sort_order_by_type_h</texture_h>
 			<texture_t>ui_inv_sort_order_by_type_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_type_d</texture_d>
 			<text_color>
-				<e r="141" g="130" b="119"/>
-				<h r="206" g="188" b="170"/>
-				<t r="248" g="226" b="203"/>
-				<d r="141" g="130" b="119"/>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
 		<button x="100" y="0" width="50" height="33" stretch="1" id="by_weight" hint="st_inv_sort_order_by_weight_hint">
-			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="font_oswald_16">st_inv_sort_order_by_weight</text>
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_weight</text>
 			<texture_e>ui_inv_sort_order_by_weight_e</texture_e>
 			<texture_h>ui_inv_sort_order_by_weight_h</texture_h>
 			<texture_t>ui_inv_sort_order_by_weight_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_weight_d</texture_d>
 			<text_color>
-				<e r="141" g="130" b="119"/>
-				<h r="206" g="188" b="170"/>
-				<t r="248" g="226" b="203"/>
-				<d r="141" g="130" b="119"/>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
 		<button x="150" y="0" width="50" height="33" stretch="1" id="by_condition" hint="st_inv_sort_order_by_condition_hint">
-			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="font_oswald_16">st_inv_sort_order_by_condition</text>
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_condition</text>
 			<texture_e>ui_inv_sort_order_by_condition_e</texture_e>
 			<texture_h>ui_inv_sort_order_by_condition_h</texture_h>
 			<texture_t>ui_inv_sort_order_by_condition_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_condition_d</texture_d>
 			<text_color>
-				<e r="141" g="130" b="119"/>
-				<h r="206" g="188" b="170"/>
-				<t r="248" g="226" b="203"/>
-				<d r="141" g="130" b="119"/>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
 		<button x="200" y="0" width="50" height="33" stretch="1" id="by_cost" hint="st_inv_sort_order_by_cost_hint">
-			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="font_oswald_16">st_inv_sort_order_by_cost</text>
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_cost</text>
 			<texture_e>ui_inv_sort_order_by_cost_e</texture_e>
 			<texture_h>ui_inv_sort_order_by_cost_h</texture_h>
 			<texture_t>ui_inv_sort_order_by_cost_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_cost_d</texture_d>
 			<text_color>
-				<e r="141" g="130" b="119"/>
-				<h r="206" g="188" b="170"/>
-				<t r="248" g="226" b="203"/>
-				<d r="141" g="130" b="119"/>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
 		<button x="250" y="0" width="50" height="33" stretch="1" id="by_novelty" hint="st_inv_sort_order_by_novelty_hint">
-			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="font_oswald_16">st_inv_sort_order_by_novelty</text>
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_novelty</text>
 			<texture_e>ui_inv_sort_order_by_novelty_e</texture_e>
 			<texture_h>ui_inv_sort_order_by_novelty_h</texture_h>
 			<texture_t>ui_inv_sort_order_by_novelty_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_novelty_d</texture_d>
 			<text_color>
-				<e r="141" g="130" b="119"/>
-				<h r="206" g="188" b="170"/>
-				<t r="248" g="226" b="203"/>
-				<d r="141" g="130" b="119"/>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
 		<button x="300" y="0" width="52" height="33" stretch="1" id="by_importance" hint="st_inv_sort_order_by_importance_hint">
-			<text align="c" vert_align="c" x="0" y="0" width="52" height="33" font="font_oswald_16">st_inv_sort_order_by_importance</text>
+			<text align="c" vert_align="c" x="0" y="0" width="52" height="33" font="hd_title_16">st_inv_sort_order_by_importance</text>
 			<texture_e>ui_inv_sort_order_by_importance_e</texture_e>
 			<texture_h>ui_inv_sort_order_by_importance_h</texture_h>
 			<texture_t>ui_inv_sort_order_by_importance_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_importance_d</texture_d>
 			<text_color>
-				<e r="141" g="130" b="119"/>
-				<h r="206" g="188" b="170"/>
-				<t r="248" g="226" b="203"/>
-				<d r="141" g="130" b="119"/>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>

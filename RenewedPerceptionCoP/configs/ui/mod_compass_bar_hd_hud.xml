@@ -35,7 +35,7 @@
 
 		<cardinals alignment="c" x="0" y="0.25" width="0.065" height="0.4" stretch="1">
 			<main show="true">
-				<text align="c" font="font_blender_pro_b_16" vert_align="c" stretch="1" r="211" g="211" b="211">
+				<text align="c" font="hd_label_17" vert_align="c" stretch="1" color="hd_text">
 					<shadows thickness="0.5" r="0" g="0" b="0" a="100"/>
 				</text>
 				<point id="n" text="N" r="227" g="79" b="56"/>
@@ -44,7 +44,7 @@
 				<point id="w" text="W" align="l"/>
 			</main>
 			<intermediate show="false">
-				<text align="c" font="font_blender_pro_b_16" vert_align="c" stretch="1" r="211" g="211" b="211">
+				<text align="c" font="hd_label_17" vert_align="c" stretch="1" color="hd_text">
 					<shadows thickness="0.5" r="0" g="0" b="0" a="100"/>
 				</text>
 				<point id="ne" text="NE"/>
@@ -53,7 +53,7 @@
 				<point id="nw" text="NW"/>
 			</intermediate>
 			<degrees show="false" step="30" y="0.25">
-				<text align="c" font="font_blender_pro_b_16" vert_align="c" stretch="1" r="220" g="220" b="220">
+				<text align="c" font="hd_label_17" vert_align="c" stretch="1" color="hd_text">
 					<shadows thickness="0.5" r="0" g="0" b="0" a="100"/>
 				</text>
 			</degrees>
@@ -81,7 +81,7 @@
 				</draw>
 			</marker>
 			<distance_text show="true" x="-0.0361" y="-0.0151" width="0.0781" height="0.0182" align="c" vert_align="c">
-				<text align="c" font="font_rubik_bold_12" r="233" g="229" b="214" a="255" vert_align="c">
+				<text align="c" font="hd_label_13" color="hd_text" vert_align="c">
 					<shadows thickness="0.5" r="0" g="0" b="0" a="100"/>
 				</text>
 			</distance_text>

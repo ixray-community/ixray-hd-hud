@@ -8,6 +8,6 @@
 	</loading_progress>
 
 	<loading_tip x="298" y="676" width="430" height="80" complex_mode="1" stretch="1" override="replace">
-		<text alignment="c" align="c" r="103" g="103" b="103" font="letterica18"/>
+		<text alignment="c" align="c" color="hd_muted" font="hd_narrow_20"/>
 	</loading_tip>
 </w>
