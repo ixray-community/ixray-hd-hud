@@ -1,4 +1,4 @@
 name: RenewedPerceptionCoP
 platform: cop
-script: ixr_hd_hud
+script: ixr_hd_hud.script
 depends: RenewedPerceptionBase
