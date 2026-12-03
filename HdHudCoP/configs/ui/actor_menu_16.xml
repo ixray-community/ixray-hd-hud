@@ -403,15 +403,15 @@
 		</text_color>
 	</putall_button>
 
-	<exit_button x="420" y="730" width="200" height="26" stretch="1" hint="ui_st_exit_hint">
+	<exit_button x="384" y="730" width="256" height="26" stretch="1" hint="ui_st_exit_hint">
 		<window_name>exit_button</window_name>
 		<texture>ui_inGame2_big_inventory_button</texture>
 		<text font="hd_title_22" align="c">ui_inv_exit</text>
 		<text_color>
-			<e color="hd_sand"/>
-			<t color="hd_ink"/>
-			<d color="hd_muted"/>
-			<h color="hd_ink"/>
+	        <e color ="ui_6"/>
+	        <t color ="ui_black"/>
+	        <d color ="ui_5"/>
+	        <h color ="ui_black"/>
 		</text_color>
 	</exit_button>
 
