@@ -1,7 +1,28 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
+	<string id="kb_forward">
+		<text>Вперед</text>
+	</string>
+	<string id="kb_weapon1">
+		<text>Нож</text>
+	</string>
+	<string id="kb_weapon2">
+		<text>Оружие 1</text>
+	</string>
+	<string id="kb_weapon3">
+		<text>Оружие 2</text>
+	</string>
+	<string id="kb_weapon4">
+		<text>Граната</text>
+	</string>
+	<string id="kb_weapon6">
+		<text>Болт</text>
+	</string>
 	<string id="kb_weapon7">
 		<text>Пистолет</text>
+	</string>
+	<string id="kb_clear_gasmask">
+		<text>Протирание маски</text>
 	</string>
 	<string id="kb_show_quick_slots">
 		<text>Показ панели быстрого доступа</text>

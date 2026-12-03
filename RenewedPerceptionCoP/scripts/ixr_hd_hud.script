@@ -9,8 +9,6 @@ this.inventory_grid_disabled = true
 this.crosshair_ready = false
 
 function on_game_start()
-	hd_hud_achievement_articles.on_game_start()
-	hd_hud_encyclopedia_discovery.on_game_start()
 	SetOptionTitle("st_rp_options_title")
 	SetOptionAddonName("st_rp_options_addon")
 	SetOptionScriptVersion("1.1")
@@ -30,15 +28,17 @@ function run_console(command, flag)
 	get_console():execute(command .. (flag and " 1" or " 0"))
 end
 
+function read_ini_value(ini, section, key, method)
+	if ini:section_exist(section) and ini:line_exist(section, key) then
+		return ini[method](ini, section, key)
+	end
+	return nil
+end
+
 function read_engine_external_bool(key, default)
 	local ok, value = pcall(function ()
-		local ini = ini_file("engine_external.ltx")
-		if ini:section_exist("ui") and ini:line_exist("ui", key) then
-			return ini:r_bool("ui", key)
-		end
-		return nil
+		return read_ini_value(ini_file("engine_external.ltx"), "ui", key, "r_bool")
 	end)
-
 	if ok and value ~= nil then
 		return value
 	end
@@ -51,13 +51,8 @@ end
 
 function read_boot_inventory_sort_system()
 	local ok, value = pcall(function ()
-		local ini = system_ini()
-		if ini:section_exist("inventory_sort") and ini:line_exist("inventory_sort", "system") then
-			return ini:r_string("inventory_sort", "system")
-		end
-		return nil
+		return read_ini_value(system_ini(), "inventory_sort", "system", "r_string")
 	end)
-
 	if ok and value then
 		return normalize_inventory_sort_system(value)
 	end
@@ -71,36 +66,26 @@ function read_boot_inventory_grid_disabled()
 		end
 		return read_engine_external_bool("DisableInventoryGrid", true)
 	end)
-
-	if ok then
-		return value == true
-	end
-	return true
+	return not ok or value == true
 end
 
 function normalize_navigation_mode(value)
-	if value == this.MODE_COMPASS then
-		return this.MODE_COMPASS
-	end
-	return this.MODE_MINIMAP
+	return value == this.MODE_COMPASS and this.MODE_COMPASS or this.MODE_MINIMAP
 end
 
 function normalize_inventory_sort_system(value)
-	if value == this.SORT_ORDERING then
-		return this.SORT_ORDERING
-	end
-	return this.SORT_CATEGORIES
+	return value == this.SORT_ORDERING and this.SORT_ORDERING or this.SORT_CATEGORIES
 end
 
 function get_maingame()
-	if db and db.actor and ActorMenu and ActorMenu.get_maingame then
+	if db.actor and ActorMenu and ActorMenu.get_maingame then
 		return ActorMenu.get_maingame()
 	end
 	return nil
 end
 
 function get_actor_menu()
-	if db and db.actor and ActorMenu and ActorMenu.get_actor_menu then
+	if db.actor and ActorMenu and ActorMenu.get_actor_menu then
 		return ActorMenu.get_actor_menu()
 	end
 	return nil
@@ -148,27 +133,22 @@ function on_actor_hud_ready()
 	end
 end
 
+function console_toggle(command, inverted)
+	return function (group, name, value)
+		run_console(command, inverted and not value or value)
+	end
+end
+
 function register_options(_ref)
 	local navigation_default_index = this.navigation_mode == this.MODE_COMPASS and 1 or 2
 	local sort_default_index = this.inventory_sort_system == this.SORT_ORDERING and 2 or 1
 
 	_ref.register_option("st_rp_group_general", "hud_visible", "st_rp_show_hud", _ref.check_box(true),
-		function (group, name, value)
-			run_console("hud_draw", value)
-		end
-	)
-
+		console_toggle("hud_draw"))
 	_ref.register_option("st_rp_group_general", "quick_slots_visible", "st_rp_show_quick_slots", _ref.check_box(true),
-		function (group, name, value)
-			run_console("hud_hide_quick_slots", not value)
-		end
-	)
-
+		console_toggle("hud_hide_quick_slots", true))
 	_ref.register_option("st_rp_group_general", "contextual_status_widget", "st_rp_contextual_status", _ref.check_box(false),
-		function (group, name, value)
-			run_console("hud_contextual_status", value)
-		end
-	)
+		console_toggle("hud_contextual_status"))
 
 	_ref.register_option("st_rp_group_navigation", "navigation_hud", "st_rp_navigation_mode",
 		_ref.combo_box(navigation_default_index, {
@@ -179,12 +159,8 @@ function register_options(_ref)
 			apply_navigation_mode(value)
 		end
 	)
-
 	_ref.register_option("st_rp_group_navigation", "navigation_visible", "st_rp_show_navigation", _ref.check_box(true),
-		function (group, name, value)
-			run_console("hud_minimap", value)
-		end
-	)
+		console_toggle("hud_minimap"))
 
 	_ref.register_option("st_rp_group_inventory", "inventory_sort_system", "st_rp_inventory_sort_mode",
 		_ref.combo_box(sort_default_index, {
@@ -195,7 +171,6 @@ function register_options(_ref)
 			apply_inventory_sort_system(value)
 		end
 	)
-
 	_ref.register_option("st_rp_group_inventory", "inventory_grid", "st_rp_inventory_grid",
 		_ref.check_box(not this.inventory_grid_disabled),
 		function (group, name, value)
@@ -205,24 +180,13 @@ function register_options(_ref)
 
 	_ref.register_option("st_rp_group_crosshair", "crosshair_visible", "st_rp_show_crosshair", _ref.check_box(true),
 		function (group, name, value)
-			if not this.crosshair_ready then
-				return
+			if this.crosshair_ready then
+				run_console("hud_crosshair", value)
 			end
-			run_console("hud_crosshair", value)
 		end
 	)
-
 	_ref.register_option("st_rp_group_crosshair", "switch_to_crosshair_point_mode", "st_rp_crosshair_dot",
-		_ref.check_box(false),
-		function (group, name, value)
-			run_console("hud_crosshair_point", value)
-		end
-	)
-
+		_ref.check_box(false), console_toggle("hud_crosshair_point"))
 	_ref.register_option("st_rp_group_crosshair", "show_crosshair_target_distance", "st_rp_crosshair_distance",
-		_ref.check_box(false),
-		function (group, name, value)
-			run_console("hud_crosshair_dist", value)
-		end
-	)
+		_ref.check_box(false), console_toggle("hud_crosshair_dist"))
 end

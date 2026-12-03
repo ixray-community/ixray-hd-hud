@@ -432,15 +432,6 @@
 	<string id="stalker">
 		<text>Stalker</text>
 	</string>
-	<string id="ui_inv_cancel">
-		<text>Cancel</text>
-	</string>
-	<string id="ui_inv_money">
-		<text>Money</text>
-	</string>
-	<string id="ui_inv_ok">
-		<text>OK</text>
-	</string>
 	<string id="ui_logs_center_caption">
 		<text>Message log</text>
 	</string>

@@ -1,10 +1,10 @@
-local CheckInterval = 2000
-local PlaceDistanceSqr = 60 * 60
-local MeetDistanceSqr = 7 * 7
-local SightDistanceSqr = 15 * 15
-local NextCheck = 0
+CheckInterval = 2000
+PlaceDistanceSqr = 60 * 60
+MeetDistanceSqr = 7 * 7
+SightDistanceSqr = 15 * 15
+NextCheck = 0
 
-local Places = {
+Places = {
 	{info = "hd_hud_place_skadovsk", smart = "zat_stalker_base_smart"},
 	{info = "hd_hud_place_sawmill", smart = "zat_b104_zombied"},
 	{info = "hd_hud_place_forestry", smart = "zat_b5_smart_terrain"},
@@ -61,7 +61,7 @@ local Places = {
 	{info = "hd_hud_place_volcano", smart = "pri_b307"},
 }
 
-local Characters = {
+Characters = {
 	["zat_a2_stalker_barmen"] = "hd_hud_char_beard",
 	["zat_a2_stalker_mechanic"] = "hd_hud_char_kardan",
 	["zat_a2_stalker_nimble"] = "hd_hud_char_nimble",
@@ -89,7 +89,7 @@ local Characters = {
 	["pri_b305_strelok"] = "hd_hud_char_strelok",
 }
 
-local Factions = {
+Factions = {
 	["stalker"] = "hd_hud_faction_stalker",
 	["dolg"] = "hd_hud_faction_dolg",
 	["freedom"] = "hd_hud_faction_freedom",
@@ -101,13 +101,13 @@ local Factions = {
 	["zombied"] = "hd_hud_faction_zombied",
 }
 
-local function Discover(info)
+function Discover(info)
 	if info and not has_alife_info(info) then
 		db.actor:give_info_portion(info)
 	end
 end
 
-local function CheckPlaces()
+function CheckPlaces()
 	local board = sim_board.get_sim_board()
 	local position = db.actor:position()
 	local level_name = level.name()
@@ -119,7 +119,7 @@ local function CheckPlaces()
 	end
 end
 
-local function CheckPeople()
+function CheckPeople()
 	local position = db.actor:position()
 	for _, storage in pairs(db.storage) do
 		local npc = storage.object
@@ -135,7 +135,7 @@ local function CheckPeople()
 	end
 end
 
-local function Update()
+function Update()
 	if not db.actor or time_global() < NextCheck then
 		return
 	end

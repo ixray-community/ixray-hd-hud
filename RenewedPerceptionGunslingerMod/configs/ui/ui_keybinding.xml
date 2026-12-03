@@ -35,6 +35,8 @@
 		<command id="gunsl_keys_night_vision"			exe="night_vision"/>
 		<command id="gunsl_keys_detector"					exe="show_detector"/>
 		<command id="kb_clear_gasmask"			exe="clear_gasmask"/>
+		<command id="kb_show_quick_slots"			exe="show_quick_slots"/>
+		<command id="kb_inv_unload_ruck"			exe="inv_unload_ruck"/>
 	</group>
 
 	<group name="gunsl_keys_quickuse">

@@ -1,0 +1,61 @@
+this.BaseGetStat = nil
+
+this.ExtraStats = {
+	[7] = function () return tostring(db.actor:actor_money_earned()) end,
+	[8] = function () return tostring(db.actor:actor_money_spent()) end,
+	[9] = function () return tostring(db.actor:actor_help_wounded()) end,
+	[10] = function () return tostring(db.actor:actor_headshots()) end,
+	[11] = function () return tostring(db.actor:actor_deaths()) end,
+	[12] = function () return string.format("%.2f km", db.actor:actor_distance_km()) end,
+}
+
+function GetStat(index)
+	local extra = this.ExtraStats[index]
+	if extra then
+		return extra()
+	end
+	return this.BaseGetStat(index)
+end
+
+function GetSectionCost(ini, section)
+	if ini:section_exist(section) and ini:line_exist(section, "cost") then
+		return tonumber(ini:r_string(section, "cost")) or 0
+	end
+	return 0
+end
+
+function GetMostValuableArtefact()
+	if not (xr_statistic and xr_statistic.artefacts_table) then
+		return nil
+	end
+
+	local ini = system_ini()
+	local best_section = nil
+	local best_cost = -1
+	for section, is_found in pairs(xr_statistic.artefacts_table) do
+		if is_found then
+			local cost = GetSectionCost(ini, section)
+			if cost > best_cost then
+				best_cost = cost
+				best_section = section
+			end
+		end
+	end
+	return best_section
+end
+
+function GetValuableArtifactIcon()
+	local section = GetMostValuableArtefact()
+	if not section then
+		return ""
+	end
+	return section .. "_icon"
+end
+
+function on_game_start()
+	if pda.get_stat ~= this.GetStat then
+		this.BaseGetStat = pda.get_stat
+		pda.get_stat = this.GetStat
+	end
+	pda.get_valuable_artifact_icon = this.GetValuableArtifactIcon
+end

@@ -1,8 +1,8 @@
-local CheckInterval = 3000
-local NextCheck = 0
-local Achievements = nil
+CheckInterval = 3000
+NextCheck = 0
+Achievements = nil
 
-local function LoadAchievements()
+function LoadAchievements()
 	Achievements = {}
 	local ini = ini_file("misc\\achievements.ltx")
 	if not ini or not ini:section_exist("achievements") then
@@ -20,7 +20,7 @@ local function LoadAchievements()
 	end
 end
 
-local function IsGained(entry)
+function IsGained(entry)
 	local module = _G[entry.module_name]
 	local check = module and module[entry.function_name]
 	if type(check) ~= "function" then
@@ -30,7 +30,7 @@ local function IsGained(entry)
 	return ok and result == true
 end
 
-local function Update()
+function Update()
 	if not db.actor or time_global() < NextCheck then
 		return
 	end

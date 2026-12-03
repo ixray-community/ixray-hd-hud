@@ -1,7 +1,31 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
+	<string id="kb_vote_no">
+		<text>Vote "No"</text>
+	</string>
+	<string id="kb_vote_yes">
+		<text>Vote "Yes"</text>
+	</string>
+	<string id="kb_weapon1">
+		<text>Knife</text>
+	</string>
+	<string id="kb_weapon2">
+		<text>Weapon 1</text>
+	</string>
+	<string id="kb_weapon3">
+		<text>Weapon 2</text>
+	</string>
+	<string id="kb_weapon4">
+		<text>Grenade</text>
+	</string>
+	<string id="kb_weapon6">
+		<text>Bolt</text>
+	</string>
 	<string id="kb_weapon7">
 		<text>Pistol</text>
+	</string>
+	<string id="kb_clear_gasmask">
+		<text>Remove gas mask</text>
 	</string>
 	<string id="kb_show_quick_slots">
 		<text>Show quick access panel</text>
