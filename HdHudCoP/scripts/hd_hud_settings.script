@@ -2,30 +2,22 @@ this.MODE_COMPASS = "compass_bar"
 this.MODE_MINIMAP = "minimap"
 this.SORT_CATEGORIES = "categories"
 this.SORT_ORDERING = "ordering"
+this.LEGACY_SCRIPT_NAME = "ixr_hd_hud"
 
-this.navigation_mode = this.MODE_COMPASS
-this.inventory_sort_system = this.SORT_ORDERING
-this.inventory_grid_disabled = true
-this.crosshair_ready = false
+this.Registered = {}
+this.Values = {}
+this.Ready = false
 
 function on_game_start()
 	SetOptionTitle("st_hd_hud_options_title")
 	SetOptionAddonName("st_hd_hud_options_addon")
-	SetOptionScriptVersion("1.1")
+	SetOptionScriptVersion("1.2")
 	SetOptionAuthors("Desert Cliff, Drombeys, St4lker0k765")
 	SetOptionIcon("ui\\ixr_options\\icons\\ixr_addon_icon")
 
-	this.navigation_mode = read_boot_navigation_mode()
-	this.inventory_sort_system = read_boot_inventory_sort_system()
-	this.inventory_grid_disabled = read_boot_inventory_grid_disabled()
-
-	RegisterScriptCallback("main_menu_on_init", on_main_menu_ready)
-	RegisterScriptCallback("actor_on_first_update", on_actor_hud_ready)
+	RegisterScriptCallback("main_menu_on_init", on_hud_ready)
+	RegisterScriptCallback("actor_on_first_update", on_hud_ready)
 	RegisterScriptCallback("on_init_ixr_options", register_options)
-end
-
-function run_console(command, flag)
-	get_console():execute(command .. (flag and " 1" or " 0"))
 end
 
 function read_ini_value(ini, section, key, method)
@@ -35,7 +27,7 @@ function read_ini_value(ini, section, key, method)
 	return nil
 end
 
-function read_engine_external_bool(key, default)
+function read_config_bool(key, default)
 	local ok, value = pcall(function ()
 		return read_ini_value(ini_file("engine_external.ltx"), "ui", key, "r_bool")
 	end)
@@ -45,36 +37,41 @@ function read_engine_external_bool(key, default)
 	return default
 end
 
-function read_boot_navigation_mode()
-	return read_engine_external_bool("UseCompassBar", true) and this.MODE_COMPASS or this.MODE_MINIMAP
+function default_navigation_mode()
+	return read_config_bool("UseCompassBar", true) and this.MODE_COMPASS or this.MODE_MINIMAP
 end
 
-function read_boot_inventory_sort_system()
+function default_inventory_sort()
 	local ok, value = pcall(function ()
 		return read_ini_value(system_ini(), "inventory_sort", "system", "r_string")
 	end)
-	if ok and value then
-		return normalize_inventory_sort_system(value)
-	end
-	return this.SORT_ORDERING
+	return ok and value == this.SORT_CATEGORIES and this.SORT_CATEGORIES or this.SORT_ORDERING
 end
 
-function read_boot_inventory_grid_disabled()
-	local ok, value = pcall(function ()
+function default_inventory_grid_enabled()
+	local ok, disabled = pcall(function ()
 		if level and level.is_inventory_grid_disabled then
 			return level.is_inventory_grid_disabled()
 		end
-		return read_engine_external_bool("DisableInventoryGrid", true)
+		return read_config_bool("DisableInventoryGrid", true)
 	end)
-	return not ok or value == true
+	return ok and disabled ~= true
 end
 
-function normalize_navigation_mode(value)
-	return value == this.MODE_COMPASS and this.MODE_COMPASS or this.MODE_MINIMAP
+function set_hud_flag(command, enabled)
+	get_console():execute(command .. (enabled and " 1" or " 0"))
 end
 
-function normalize_inventory_sort_system(value)
-	return value == this.SORT_ORDERING and this.SORT_ORDERING or this.SORT_CATEGORIES
+function hud_flag(command)
+	return function (enabled)
+		set_hud_flag(command, enabled)
+	end
+end
+
+function hidden_hud_flag(command)
+	return function (visible)
+		set_hud_flag(command, not visible)
+	end
 end
 
 function get_maingame()
@@ -91,102 +88,130 @@ function get_actor_menu()
 	return nil
 end
 
-function apply_navigation_mode(value)
-	this.navigation_mode = normalize_navigation_mode(value)
-
+function apply_navigation_mode(mode)
 	local maingame = get_maingame()
 	if maingame then
-		maingame:SetNavigationMode(this.navigation_mode == this.MODE_COMPASS)
+		maingame:SetNavigationMode(mode == this.MODE_COMPASS)
 	end
 end
 
-function apply_inventory_sort_system(value)
-	this.inventory_sort_system = normalize_inventory_sort_system(value)
-
+function apply_inventory_sort(system)
 	local actor_menu = get_actor_menu()
 	if actor_menu and actor_menu.SetInventorySortSystem then
-		actor_menu:SetInventorySortSystem(this.inventory_sort_system)
+		actor_menu:SetInventorySortSystem(system)
 	end
 end
 
-function apply_inventory_grid_disabled(disabled)
-	this.inventory_grid_disabled = disabled == true
-
+function apply_inventory_grid(enabled)
 	if level and level.set_inventory_grid_disabled then
-		level.set_inventory_grid_disabled(this.inventory_grid_disabled)
+		level.set_inventory_grid_disabled(not enabled)
 	end
 end
 
-function on_main_menu_ready()
-	this.crosshair_ready = true
+function combo_box(_ref, items, default_value)
+	local default_index = 1
+	local list = {}
+	for index, item in ipairs(items) do
+		list[index] = _ref.combo_box_item(item.label, true, item.value)
+		if item.value == default_value then
+			default_index = index
+		end
+	end
+	return _ref.combo_box(default_index, list)
 end
 
-function on_actor_hud_ready()
-	this.crosshair_ready = true
-	apply_navigation_mode(this.navigation_mode)
-	apply_inventory_sort_system(this.inventory_sort_system)
-	apply_inventory_grid_disabled(this.inventory_grid_disabled)
+function build_options(_ref)
+	local navigation_items = {
+		{label = "st_hd_hud_nav_compass", value = this.MODE_COMPASS},
+		{label = "st_hd_hud_nav_minimap", value = this.MODE_MINIMAP},
+	}
+	local sort_items = {
+		{label = "st_hd_hud_inv_sort_categories", value = this.SORT_CATEGORIES},
+		{label = "st_hd_hud_inv_sort_ordering", value = this.SORT_ORDERING},
+	}
 
-	local maingame = get_maingame()
-	if maingame and maingame.IsCompassBarMode then
-		this.navigation_mode = maingame:IsCompassBarMode() and this.MODE_COMPASS or this.MODE_MINIMAP
+	return {
+		{
+			group = "st_hd_hud_group_general", key = "hud_visible", label = "st_hd_hud_show_hud",
+			control = _ref.check_box(true), apply = hud_flag("hud_draw"),
+		},
+		{
+			group = "st_hd_hud_group_general", key = "quick_slots_visible", label = "st_hd_hud_show_quick_slots",
+			control = _ref.check_box(true), apply = hidden_hud_flag("hud_hide_quick_slots"),
+		},
+		{
+			group = "st_hd_hud_group_general", key = "contextual_status_widget", label = "st_hd_hud_contextual_status",
+			control = _ref.check_box(false), apply = hud_flag("hud_contextual_status"),
+		},
+		{
+			group = "st_hd_hud_group_navigation", key = "navigation_hud", label = "st_hd_hud_navigation_mode",
+			control = combo_box(_ref, navigation_items, default_navigation_mode()),
+			apply = apply_navigation_mode, deferred = true,
+		},
+		{
+			group = "st_hd_hud_group_navigation", key = "navigation_visible", label = "st_hd_hud_show_navigation",
+			control = _ref.check_box(true), apply = hud_flag("hud_minimap"),
+		},
+		{
+			group = "st_hd_hud_group_inventory", key = "inventory_sort_system", label = "st_hd_hud_inventory_sort_mode",
+			control = combo_box(_ref, sort_items, default_inventory_sort()),
+			apply = apply_inventory_sort, deferred = true,
+		},
+		{
+			group = "st_hd_hud_group_inventory", key = "inventory_grid", label = "st_hd_hud_inventory_grid",
+			control = _ref.check_box(default_inventory_grid_enabled()), apply = apply_inventory_grid,
+		},
+		{
+			group = "st_hd_hud_group_crosshair", key = "crosshair_visible", label = "st_hd_hud_show_crosshair",
+			control = _ref.check_box(true), apply = hud_flag("hud_crosshair"), deferred = true,
+		},
+		{
+			group = "st_hd_hud_group_crosshair", key = "switch_to_crosshair_point_mode", label = "st_hd_hud_crosshair_dot",
+			control = _ref.check_box(false), apply = hud_flag("hud_crosshair_point"),
+		},
+		{
+			group = "st_hd_hud_group_crosshair", key = "show_crosshair_target_distance", label = "st_hd_hud_crosshair_distance",
+			control = _ref.check_box(false), apply = hud_flag("hud_crosshair_dist"),
+		},
+	}
+end
+
+function migrate_legacy_values(_ref, options)
+	for _, option in ipairs(options) do
+		if not _ref.has_variable_value("hd_hud_settings", option.key) and _ref.has_variable_value(this.LEGACY_SCRIPT_NAME, option.key) then
+			_ref.set_variable_value("hd_hud_settings", option.key, _ref.get_stored_variable(this.LEGACY_SCRIPT_NAME, option.key))
+		end
 	end
 end
 
-function console_toggle(command, inverted)
-	return function (group, name, value)
-		run_console(command, inverted and not value or value)
+function on_option_changed(option, value)
+	this.Values[option.key] = value
+	if option.deferred and not this.Ready then
+		return
+	end
+	option.apply(value)
+end
+
+function on_hud_ready()
+	this.Ready = true
+	for key, option in pairs(this.Registered) do
+		local value = this.Values[key]
+		if value ~= nil then
+			option.apply(value)
+		end
 	end
 end
 
 function register_options(_ref)
-	local navigation_default_index = this.navigation_mode == this.MODE_COMPASS and 1 or 2
-	local sort_default_index = this.inventory_sort_system == this.SORT_ORDERING and 2 or 1
+	local options = build_options(_ref)
+	migrate_legacy_values(_ref, options)
 
-	_ref.register_option("st_hd_hud_group_general", "hud_visible", "st_hd_hud_show_hud", _ref.check_box(true),
-		console_toggle("hud_draw"))
-	_ref.register_option("st_hd_hud_group_general", "quick_slots_visible", "st_hd_hud_show_quick_slots", _ref.check_box(true),
-		console_toggle("hud_hide_quick_slots", true))
-	_ref.register_option("st_hd_hud_group_general", "contextual_status_widget", "st_hd_hud_contextual_status", _ref.check_box(false),
-		console_toggle("hud_contextual_status"))
-
-	_ref.register_option("st_hd_hud_group_navigation", "navigation_hud", "st_hd_hud_navigation_mode",
-		_ref.combo_box(navigation_default_index, {
-			_ref.combo_box_item("st_hd_hud_nav_compass", true, this.MODE_COMPASS),
-			_ref.combo_box_item("st_hd_hud_nav_minimap", true, this.MODE_MINIMAP),
-		}),
-		function (group, name, value)
-			apply_navigation_mode(value)
-		end
-	)
-	_ref.register_option("st_hd_hud_group_navigation", "navigation_visible", "st_hd_hud_show_navigation", _ref.check_box(true),
-		console_toggle("hud_minimap"))
-
-	_ref.register_option("st_hd_hud_group_inventory", "inventory_sort_system", "st_hd_hud_inventory_sort_mode",
-		_ref.combo_box(sort_default_index, {
-			_ref.combo_box_item("st_hd_hud_inv_sort_categories", true, this.SORT_CATEGORIES),
-			_ref.combo_box_item("st_hd_hud_inv_sort_ordering", true, this.SORT_ORDERING),
-		}),
-		function (group, name, value)
-			apply_inventory_sort_system(value)
-		end
-	)
-	_ref.register_option("st_hd_hud_group_inventory", "inventory_grid", "st_hd_hud_inventory_grid",
-		_ref.check_box(not this.inventory_grid_disabled),
-		function (group, name, value)
-			apply_inventory_grid_disabled(not value)
-		end
-	)
-
-	_ref.register_option("st_hd_hud_group_crosshair", "crosshair_visible", "st_hd_hud_show_crosshair", _ref.check_box(true),
-		function (group, name, value)
-			if this.crosshair_ready then
-				run_console("hud_crosshair", value)
+	for _, option in ipairs(options) do
+		this.Registered[option.key] = option
+		_ref.register_option(option.group, option.key, option.label, option.control,
+			function (group, key, value)
+				on_option_changed(option, value)
 			end
-		end
-	)
-	_ref.register_option("st_hd_hud_group_crosshair", "switch_to_crosshair_point_mode", "st_hd_hud_crosshair_dot",
-		_ref.check_box(false), console_toggle("hud_crosshair_point"))
-	_ref.register_option("st_hd_hud_group_crosshair", "show_crosshair_target_distance", "st_hd_hud_crosshair_distance",
-		_ref.check_box(false), console_toggle("hud_crosshair_dist"))
+		)
+	end
 end
