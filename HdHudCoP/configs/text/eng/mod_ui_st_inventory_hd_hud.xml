@@ -22,6 +22,6 @@
 		<text>Assign to quick slot 4</text>
 	</string>
 	<string id="ui_inv_thirst" override="add">
-		<text>Quenching thirst</text>
+		<text>Thirst</text>
 	</string>
 </string_table>

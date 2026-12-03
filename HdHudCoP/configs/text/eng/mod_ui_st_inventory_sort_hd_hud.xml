@@ -37,10 +37,10 @@
 		<text>Show consumables only</text>
 	</string>
 	<string id="st_inv_sort_artefacts" override="add">
-		<text>Trophies</text>
+		<text>Artifacts</text>
 	</string>
 	<string id="st_inv_sort_artefacts_hint" override="add">
-		<text>Show only artifacts</text>
+		<text>Show artifacts only</text>
 	</string>
 	<string id="st_inv_sort_attachments" override="add">
 		<text>Attachments</text>
@@ -55,28 +55,31 @@
 		<text>By type</text>
 	</string>
 	<string id="st_inv_sort_order_by_type_hint" override="replace">
-		<text>Sort by type. Click again or press Alt to cycle type focus</text>
+		<text>Sort by type. Click again or Alt to cycle type focus</text>
 	</string>
 	<string id="st_inv_sort_order_by_weight" override="replace">
 		<text>By weight</text>
 	</string>
 	<string id="st_inv_sort_order_by_weight_hint" override="replace">
-		<text>Sort by weight. Click again or press Alt to invert direction</text>
+		<text>Sort by weight. Click again or Alt to invert direction</text>
 	</string>
 	<string id="st_inv_sort_order_by_condition" override="replace">
 		<text>Condition</text>
 	</string>
 	<string id="st_inv_sort_order_by_condition_hint" override="replace">
-		<text>Sort by condition. Click again or press Alt to invert direction</text>
+		<text>Sort by condition. Click again or Alt to invert direction</text>
 	</string>
 	<string id="st_inv_sort_order_by_cost" override="replace">
 		<text>By cost</text>
 	</string>
 	<string id="st_inv_sort_order_by_cost_hint" override="replace">
-		<text>Sort by cost. Click again or press Alt to invert direction</text>
+		<text>Sort by cost. Click again or Alt to invert direction</text>
+	</string>
+	<string id="st_inv_sort_order_by_novelty" override="replace">
+		<text>Newest</text>
 	</string>
 	<string id="st_inv_sort_order_by_novelty_hint" override="replace">
-		<text>Sort by take time. Click again or press Alt to invert direction</text>
+		<text>Sort by take time. Click again or Alt to invert direction</text>
 	</string>
 	<string id="st_inv_sort_order_by_importance" override="replace">
 		<text>Important</text>
