@@ -55,7 +55,9 @@ float4 main(PSInputFullscreen I) : SV_Target
     float4 Focus = actor_fx_params[5];
     float Time = timers.x;
 
-    float Frame = floor(Time * max(Extra.y, 1.0f));
+    float FramePos = Time * max(Extra.y, 1.0f);
+    float Frame = floor(FramePos);
+    float Blend = smoothstep(0.0f, 1.0f, frac(FramePos));
     float2 Uv = I.texcoord;
     float2 Delta = Uv - 0.5f;
 
@@ -67,9 +69,6 @@ float4 main(PSInputFullscreen I) : SV_Target
     float NauseaWeight = saturate((Intensity - Nausea.x) / max(1.0f - Nausea.x, 0.001f));
     float2 Wave = float2(sin(Uv.y * 7.0f + Time * Nausea.z), sin(Uv.x * 5.0f - Time * Nausea.z * 0.83f));
     Uv += Wave * Nausea.y * NauseaWeight * Radial * screen_res.zw;
-
-    float2 Kick = RadiationHash42(float2(Frame, 3.7f)).xy - 0.5f;
-    Uv += Kick * Extra.z * 40.0f * Flash * Radial * screen_res.zw;
 
     float EdgeMask = smoothstep(Edges.z, Edges.z + max(Edges.w, 0.01f), EdgeShape) * Intensity;
 
@@ -98,7 +97,7 @@ float4 main(PSInputFullscreen I) : SV_Target
 
     float2 Pixel = I.hpos.xy * (RadiationBaseHeight / max(screen_res.y, 1.0f));
 
-    float Grain = RadiationHash21(Pixel + Frame * float2(19.19f, 7.77f)) - 0.5f;
+    float Grain = lerp(RadiationHash21(Pixel + Frame * float2(19.19f, 7.77f)), RadiationHash21(Pixel + (Frame + 1.0f) * float2(19.19f, 7.77f)), Blend) - 0.5f;
     Color += Grain * Extra.x * Intensity * Radial;
 
     float Density = Sparks.x * pow(Intensity, 1.5f) * (1.0f + Sparks.y * Flash) * Radial;
@@ -106,8 +105,10 @@ float4 main(PSInputFullscreen I) : SV_Target
     [branch]
     if (Density > 0.0f)
     {
-        float SparkValue = RadiationDot(Pixel, Frame, Density);
-        SparkValue = max(SparkValue, RadiationDot(Pixel + 2.0f, Frame + 0.5f, Density * Sparks.z));
+        float Density2 = Density * Sparks.z;
+        float SparkValue = lerp(RadiationDot(Pixel, Frame, Density), RadiationDot(Pixel, Frame + 1.0f, Density), Blend);
+        float SparkValue2 = lerp(RadiationDot(Pixel + 2.0f, Frame + 0.5f, Density2), RadiationDot(Pixel + 2.0f, Frame + 1.5f, Density2), Blend);
+        SparkValue = max(SparkValue, SparkValue2);
 
         float3 SparkColor = lerp(Spark.rgb, 1.0f, SparkValue * SparkValue);
         Color += SparkColor * SparkValue * Spark.a * (1.0f + 0.6f * Flash);
