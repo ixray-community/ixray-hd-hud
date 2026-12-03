@@ -27,10 +27,10 @@
 	<texture>ui_inGame2_big_inventory_button</texture>
 	<text font="hd_title_24" align="c">ui_st_trade</text>
 	<text_color>
-			<e r="206" g="211" b="214" a="255"/>
-			<t r="242" g="244" b="245" a="255"/>
-			<d r="120" g="128" b="136" a="255"/>
-			<h r="166" g="175" b="183" a="255"/>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
 	</text_color>
 	</button>
 
@@ -46,9 +46,9 @@
 	<content_text x="12" y="2" width="308" height="20" offset="2">
 		<text font="hd_text_18" color="hd_secondary" align="l" complex_mode="1"/>
 		<text_color>
-		<t r="110" g="178" b="214"/>
-		<e r="166" g="175" b="183"/>
-		<h r="222" g="226" b="228"/>
+		<t color="hd_info"/>
+		<e color="hd_secondary"/>
+		<h color="hd_text"/>
 		</text_color>
 	</content_text>
 	</question_item>

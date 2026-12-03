@@ -3,7 +3,7 @@
 		<text align="l" complex_mode="1" font="hd_narrow_18"> </text>
 		<text_color>
 			<e r="242" g="244" b="245" a="150"/>
-			<h r="226" g="86" b="72" a="150"/>
+			<h r="222" g="196" b="150" a="220"/>
 		</text_color>
 	</ixr_product_sans_16_l>
 
@@ -11,15 +11,15 @@
 		<text align="l" complex_mode="1" font="hd_narrow_18"> </text>
 		<text_color>
 			<e r="242" g="244" b="245" a="150"/>
-			<h r="226" g="86" b="72" a="150"/>
+			<h r="222" g="196" b="150" a="220"/>
 		</text_color>
 	</ixr_product_sans_12_l>
 
 	<text_box x="0" y="0" width="556" height="64" file_name_mode="1" override="replace">
 		<text x="3" width="500" font="hd_narrow_18" vert_align="c"/>
 		<text_color>
-			<e r="242" g="244" b="245" a="200"/>
-			<h r="242" g="244" b="245" a="200"/>
+			<e color="hd_text"/>
+			<h color="hd_sand"/>
 		</text_color>
 	</text_box>
 
@@ -27,7 +27,7 @@
 		<text x="3" vert_align="c" horiz_align="c" align="c" complex_mode="1" font="hd_narrow_18"> </text>
 		<text_color>
 			<e r="242" g="244" b="245" a="150"/>
-			<h r="226" g="86" b="72" a="150"/>
+			<h r="222" g="196" b="150" a="220"/>
 		</text_color>
 	</text_box_middle>
 </w>

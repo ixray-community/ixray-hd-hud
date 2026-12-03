@@ -58,10 +58,10 @@
 			<texture_d>ui_RP2_BtnTab_d</texture_d>
 			<text align="c" vert_align="c" x="0" y="0" font="hd_text_16">pda_tab_planner</text>
 			<text_color>
-				<e r="222" g="226" b="228" a="100"/>
-				<t r="242" g="244" b="245" a="255"/>
-				<d r="120" g="128" b="136" a="255"/>
-				<h r="166" g="175" b="183" a="255"/>
+				<e color="hd_muted"/>
+				<t color="hd_title"/>
+				<d color="hd_disabled"/>
+				<h color="hd_text"/>
 			</text_color>
 		</button>
 		<button x="148" y="0" width="110" height="25" id="eptLogs" hint="pda_tab_journal_hint" frame_mode="1">
@@ -71,10 +71,10 @@
 			<texture_d>ui_RP2_BtnTab_d</texture_d>
 			<text align="c" vert_align="c" x="0" y="0" font="hd_text_16">pda_tab_journal</text>
 			<text_color>
-				<e r="222" g="226" b="228" a="100"/>
-				<t r="242" g="244" b="245" a="255"/>
-				<d r="120" g="128" b="136" a="255"/>
-				<h r="166" g="175" b="183" a="255"/>
+				<e color="hd_muted"/>
+				<t color="hd_title"/>
+				<d color="hd_disabled"/>
+				<h color="hd_text"/>
 			</text_color>
 		</button>
 		<button x="244" y="0" width="110" height="25" id="eptContacts" hint="pda_tab_contacts_hint" frame_mode="1">
@@ -84,10 +84,10 @@
 			<texture_d>ui_RP2_BtnTab_d</texture_d>
 			<text align="c" vert_align="c" x="0" y="0" font="hd_text_16">pda_tab_contacts</text>
 			<text_color>
-				<e r="222" g="226" b="228" a="100"/>
-				<t r="242" g="244" b="245" a="255"/>
-				<d r="120" g="128" b="136" a="255"/>
-				<h r="166" g="175" b="183" a="255"/>
+				<e color="hd_muted"/>
+				<t color="hd_title"/>
+				<d color="hd_disabled"/>
+				<h color="hd_text"/>
 			</text_color>
 		</button>
 		<button x="340.000" y="0" width="110" height="25" id="eptEncyclopedia" hint="pda_tab_encyclopedia_hint" frame_mode="1">
@@ -97,10 +97,10 @@
 			<texture_d>ui_RP2_BtnTab_d</texture_d>
 			<text align="c" vert_align="c" x="0" y="0" font="hd_text_16">pda_tab_encyclopedia</text>
 			<text_color>
-				<e r="222" g="226" b="228" a="100"/>
-				<t r="242" g="244" b="245" a="255"/>
-				<d r="120" g="128" b="136" a="255"/>
-				<h r="166" g="175" b="183" a="255"/>
+				<e color="hd_muted"/>
+				<t color="hd_title"/>
+				<d color="hd_disabled"/>
+				<h color="hd_text"/>
 			</text_color>
 		</button>
 	</tab>

@@ -23,10 +23,10 @@
 		<texture_d>ui_RP2_TaskBtn_e</texture_d>
 		<text align="c" vert_align="c" x="0" y="0" width="120" height="19" font="hd_text_16">pda_btn_missions_list</text>
 		<text_color>
-				<e r="222" g="226" b="228" a="100"/>
-				<t r="242" g="244" b="245" a="255"/>
-				<d r="120" g="128" b="136" a="255"/>
-				<h r="166" g="175" b="183" a="255"/>
+				<e color="hd_muted"/>
+				<t color="hd_title"/>
+				<d color="hd_disabled"/>
+				<h color="hd_text"/>
 		</text_color>
 	</btn_second_task>
 
@@ -81,10 +81,10 @@
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_locations_text</text>
 			<text_color>
-				<t r="166" g="175" b="183"/>
-				<e r="222" g="226" b="228"/>
-				<e r="222" g="226" b="228"/>
-				<h r="206" g="211" b="214"/>
+				<t color="hd_title"/>
+				<e color="hd_secondary"/>
+				<d color="hd_muted"/>
+				<h color="hd_text"/>
 			</text_color>
 	</filter_primary_objects>
 
@@ -93,10 +93,10 @@
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_npcs_text</text>
 			<text_color>
-				<t r="166" g="175" b="183"/>
-				<e r="222" g="226" b="228"/>
-				<e r="222" g="226" b="228"/>
-				<h r="206" g="211" b="214"/>
+				<t color="hd_title"/>
+				<e color="hd_secondary"/>
+				<d color="hd_muted"/>
+				<h color="hd_text"/>
 			</text_color>
 	</filter_quest_npcs>
 
@@ -105,10 +105,10 @@
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_marks_text</text>
 			<text_color>
-				<t r="166" g="175" b="183"/>
-				<e r="222" g="226" b="228"/>
-				<e r="222" g="226" b="228"/>
-				<h r="206" g="211" b="214"/>
+				<t color="hd_title"/>
+				<e color="hd_secondary"/>
+				<d color="hd_muted"/>
+				<h color="hd_text"/>
 			</text_color>
 	</filter_personal_spots>
 
@@ -117,10 +117,10 @@
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_stashes_text</text>
 			<text_color>
-				<t r="166" g="175" b="183"/>
-				<e r="222" g="226" b="228"/>
-				<e r="222" g="226" b="228"/>
-				<h r="206" g="211" b="214"/>
+				<t color="hd_title"/>
+				<e color="hd_secondary"/>
+				<d color="hd_muted"/>
+				<h color="hd_text"/>
 			</text_color>
 	</filter_treasures>
 
@@ -179,10 +179,10 @@
 				<texture>ui_RP2_Btn_FilterTask</texture>
 				<text align="c" vert_align="c" x="0" y="0" width="91" height="27" font="hd_text_16">ui_pda_all_task</text>
 				<text_color>
-					<e r="166" g="175" b="183"/>
-					<t r="242" g="244" b="245"/>
-					<h r="206" g="211" b="214"/>
-					<d r="120" g="128" b="136"/>
+					<e color="hd_secondary"/>
+					<t color="hd_title"/>
+					<h color="hd_text"/>
+					<d color="hd_muted"/>
 				</text_color>
 			</button>
 			<button id="story" x="96" y="0" width="96" height="27" frame_mode="0">
@@ -190,10 +190,10 @@
 				<texture>ui_RP2_Btn_FilterTask</texture>
 				<text align="c" vert_align="c" x="0" y="0" width="91" height="27" font="hd_text_16">ui_pda_story_task</text>
 				<text_color>
-					<e r="166" g="175" b="183"/>
-					<t r="242" g="244" b="245"/>
-					<h r="206" g="211" b="214"/>
-					<d r="120" g="128" b="136"/>
+					<e color="hd_secondary"/>
+					<t color="hd_title"/>
+					<h color="hd_text"/>
+					<d color="hd_muted"/>
 				</text_color>
 			</button>
 			<button id="side" x="192" y="0" width="98" height="27" frame_mode="0">
@@ -201,10 +201,10 @@
 				<texture>ui_RP2_Btn_FilterTask</texture>
 				<text align="c" vert_align="c" x="0" y="0" width="93" height="27" font="hd_text_16">ui_pda_side_task</text>
 				<text_color>
-					<e r="166" g="175" b="183"/>
-					<t r="242" g="244" b="245"/>
-					<h r="206" g="211" b="214"/>
-					<d r="120" g="128" b="136"/>
+					<e color="hd_secondary"/>
+					<t color="hd_title"/>
+					<h color="hd_text"/>
+					<d color="hd_muted"/>
 				</text_color>
 			</button>
 		</task_filter_tabs>

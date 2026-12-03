@@ -255,10 +255,10 @@
 		<texture>ui_invaddon_bigbutton_16</texture>
 		<text font="hd_title_30" align="c">ui_st_take_all</text>
 		<text_color>
-			<e r="222" g="226" b="228" a="255"/>
-			<t r="222" g="226" b="228" a="255"/>
-			<d r="120" g="128" b="136" a="255"/>
-			<h r="232" g="163" b="61" a="255"/>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
 		</text_color>
 	</takeall_button>
 
@@ -267,10 +267,10 @@
 		<texture>ui_invaddon_bigbutton_16</texture>
 		<text font="hd_title_30" align="c">ui_st_put_all</text>
 		<text_color>
-			<e r="222" g="226" b="228" a="255"/>
-			<t r="222" g="226" b="228" a="255"/>
-			<d r="120" g="128" b="136" a="255"/>
-			<h r="232" g="163" b="61" a="255"/>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
 		</text_color>
 	</putall_button>
 
@@ -279,10 +279,10 @@
 		<texture>ui_inGame2_big_inventory_button</texture>
 		<text font="hd_title_30" align="c">ui_inv_exit</text>
 		<text_color>
-			<e r="206" g="211" b="214" a="255"/>
-			<t r="242" g="244" b="245" a="255"/>
-			<d r="120" g="128" b="136" a="255"/>
-			<h r="166" g="175" b="183" a="255"/>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
 		</text_color>
 	</exit_button>
 

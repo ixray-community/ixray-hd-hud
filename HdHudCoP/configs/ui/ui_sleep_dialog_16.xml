@@ -69,10 +69,10 @@
 		<texture_t>ui_inGame2_big_inventory_button_t</texture_t>
 		<texture_d>ui_inGame2_big_inventory_button_d</texture_d>
 		<text_color>
-			<e r="206" g="211" b="214" a="255"/>
-			<t r="242" g="244" b="245" a="255"/>
-			<d r="120" g="128" b="136" a="255"/>
-			<h r="166" g="175" b="183" a="255"/>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
 		</text_color>
 	</sleep_preset_btn>
 
@@ -84,10 +84,10 @@
 		<texture_t>ui_inGame2_big_inventory_button_t</texture_t>
 		<texture_d>ui_inGame2_big_inventory_button_d</texture_d>
 		<text_color>
-			<e r="206" g="211" b="214" a="255"/>
-			<t r="242" g="244" b="245" a="255"/>
-			<d r="120" g="128" b="136" a="255"/>
-			<h r="166" g="175" b="183" a="255"/>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
 		</text_color>
 	</btn_sleep>
 
@@ -99,10 +99,10 @@
 		<texture_t>ui_inGame2_big_inventory_button_t</texture_t>
 		<texture_d>ui_inGame2_big_inventory_button_d</texture_d>
 		<text_color>
-			<e r="206" g="211" b="214" a="255"/>
-			<t r="242" g="244" b="245" a="255"/>
-			<d r="120" g="128" b="136" a="255"/>
-			<h r="166" g="175" b="183" a="255"/>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
 		</text_color>
 	</btn_cancel>
 </w>

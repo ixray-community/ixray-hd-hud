@@ -360,10 +360,10 @@
 		<texture>ui_inGame2_inventory_button</texture>
 		<text font="hd_title_30" align="c">ui_st_buy</text>
 		<text_color>
-			<e color ="hd_sand"/>
-			<t color ="ui_black"/>
-			<d color ="ui_5"/>
-			<h color ="ui_black"/>
+			<e color="hd_sand"/>
+			<t color="hd_ink"/>
+			<d color="hd_muted"/>
+			<h color="hd_ink"/>
 		</text_color>
 	</trade_buy_button>
 
@@ -372,10 +372,10 @@
 		<texture>ui_inGame2_inventory_button</texture>
 		<text font="hd_title_30" align="c">ui_st_sell</text>
 		<text_color>
-			<e color ="hd_sand"/>
-			<t color ="ui_black"/>
-			<d color ="ui_5"/>
-			<h color ="ui_black"/>
+			<e color="hd_sand"/>
+			<t color="hd_ink"/>
+			<d color="hd_muted"/>
+			<h color="hd_ink"/>
 		</text_color>
 	</trade_sell_button>
 
@@ -384,10 +384,10 @@
 		<texture>ui_invaddon_bigbutton_16</texture>
 		<text font="hd_title_30" align="c">ui_st_take_all</text>
 		<text_color>
-			<e color ="hd_sand"/>
-			<t color ="ui_black"/>
-			<d color ="ui_5"/>
-			<h color ="ui_black"/>
+			<e color="hd_sand"/>
+			<t color="hd_ink"/>
+			<d color="hd_muted"/>
+			<h color="hd_ink"/>
 		</text_color>
 	</takeall_button>
 
@@ -396,10 +396,10 @@
 		<texture>ui_invaddon_bigbutton_16</texture>
 		<text font="hd_title_30" align="c">ui_st_put_all</text>
 		<text_color>
-			<e color ="hd_sand"/>
-			<t color ="ui_black"/>
-			<d color ="ui_5"/>
-			<h color ="ui_black"/>
+			<e color="hd_sand"/>
+			<t color="hd_ink"/>
+			<d color="hd_muted"/>
+			<h color="hd_ink"/>
 		</text_color>
 	</putall_button>
 
@@ -408,10 +408,10 @@
 		<texture>ui_inGame2_big_inventory_button</texture>
 		<text font="hd_title_22" align="c">ui_inv_exit</text>
 		<text_color>
-			<e color ="hd_sand"/>
-			<t color ="ui_black"/>
-			<d color ="ui_5"/>
-			<h color ="ui_black"/>
+			<e color="hd_sand"/>
+			<t color="hd_ink"/>
+			<d color="hd_muted"/>
+			<h color="hd_ink"/>
 		</text_color>
 	</exit_button>
 
@@ -592,10 +592,10 @@
 			<texture_t>ui_inv_sort_order_general_t</texture_t>
 			<texture_d>ui_inv_sort_order_general_d</texture_d>
 			<text_color>
-				<e r="150" g="138" b="122"/>
-				<h r="222" g="196" b="150"/>
-				<t r="244" g="228" b="200"/>
-				<d r="112" g="106" b="98"/>
+				<e color="hd_secondary"/>
+				<h color="hd_sand"/>
+				<t color="hd_accent"/>
+				<d color="hd_muted"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
@@ -606,10 +606,10 @@
 			<texture_t>ui_inv_sort_order_by_type_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_type_d</texture_d>
 			<text_color>
-				<e r="150" g="138" b="122"/>
-				<h r="222" g="196" b="150"/>
-				<t r="244" g="228" b="200"/>
-				<d r="112" g="106" b="98"/>
+				<e color="hd_secondary"/>
+				<h color="hd_sand"/>
+				<t color="hd_accent"/>
+				<d color="hd_muted"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
@@ -620,10 +620,10 @@
 			<texture_t>ui_inv_sort_order_by_weight_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_weight_d</texture_d>
 			<text_color>
-				<e r="150" g="138" b="122"/>
-				<h r="222" g="196" b="150"/>
-				<t r="244" g="228" b="200"/>
-				<d r="112" g="106" b="98"/>
+				<e color="hd_secondary"/>
+				<h color="hd_sand"/>
+				<t color="hd_accent"/>
+				<d color="hd_muted"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
@@ -634,10 +634,10 @@
 			<texture_t>ui_inv_sort_order_by_condition_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_condition_d</texture_d>
 			<text_color>
-				<e r="150" g="138" b="122"/>
-				<h r="222" g="196" b="150"/>
-				<t r="244" g="228" b="200"/>
-				<d r="112" g="106" b="98"/>
+				<e color="hd_secondary"/>
+				<h color="hd_sand"/>
+				<t color="hd_accent"/>
+				<d color="hd_muted"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
@@ -648,10 +648,10 @@
 			<texture_t>ui_inv_sort_order_by_cost_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_cost_d</texture_d>
 			<text_color>
-				<e r="150" g="138" b="122"/>
-				<h r="222" g="196" b="150"/>
-				<t r="244" g="228" b="200"/>
-				<d r="112" g="106" b="98"/>
+				<e color="hd_secondary"/>
+				<h color="hd_sand"/>
+				<t color="hd_accent"/>
+				<d color="hd_muted"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
@@ -662,10 +662,10 @@
 			<texture_t>ui_inv_sort_order_by_novelty_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_novelty_d</texture_d>
 			<text_color>
-				<e r="150" g="138" b="122"/>
-				<h r="222" g="196" b="150"/>
-				<t r="244" g="228" b="200"/>
-				<d r="112" g="106" b="98"/>
+				<e color="hd_secondary"/>
+				<h color="hd_sand"/>
+				<t color="hd_accent"/>
+				<d color="hd_muted"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>
@@ -676,10 +676,10 @@
 			<texture_t>ui_inv_sort_order_by_importance_t</texture_t>
 			<texture_d>ui_inv_sort_order_by_importance_d</texture_d>
 			<text_color>
-				<e r="150" g="138" b="122"/>
-				<h r="222" g="196" b="150"/>
-				<t r="244" g="228" b="200"/>
-				<d r="112" g="106" b="98"/>
+				<e color="hd_secondary"/>
+				<h color="hd_sand"/>
+				<t color="hd_accent"/>
+				<d color="hd_muted"/>
 			</text_color>
 			<sound_t>interface\inv_open</sound_t>
 		</button>

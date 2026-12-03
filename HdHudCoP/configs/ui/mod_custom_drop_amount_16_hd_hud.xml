@@ -23,10 +23,10 @@
 		<text font="hd_text_16"></text>
 		<texture>ui_drop_amount_btn_dec</texture>
 		<text_color>
-		<e r="206" g="211" b="214" a="255"/>
-		<t r="242" g="244" b="245" a="255"/>
-		<d r="120" g="128" b="136" a="255"/>
-		<h r="166" g="175" b="183" a="255"/>
+		<e color="hd_text"/>
+		<t color="hd_accent"/>
+		<d color="hd_muted"/>
+		<h color="hd_sand"/>
 		</text_color>
 	</button_decrement>
 
@@ -34,10 +34,10 @@
 		<text font="hd_text_16"></text>
 		<texture>ui_drop_amount_btn_inc</texture>
 		<text_color>
-		<e r="206" g="211" b="214" a="255"/>
-		<t r="242" g="244" b="245" a="255"/>
-		<d r="120" g="128" b="136" a="255"/>
-		<h r="166" g="175" b="183" a="255"/>
+		<e color="hd_text"/>
+		<t color="hd_accent"/>
+		<d color="hd_muted"/>
+		<h color="hd_sand"/>
 		</text_color>
 	</button_increment>
 
@@ -55,10 +55,10 @@
 		<text font="hd_title_22">st_split_item_half</text>
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
-		<e r="206" g="211" b="214" a="255"/>
-		<t r="242" g="244" b="245" a="255"/>
-		<d r="120" g="128" b="136" a="255"/>
-		<h r="166" g="175" b="183" a="255"/>
+		<e color="hd_text"/>
+		<t color="hd_accent"/>
+		<d color="hd_muted"/>
+		<h color="hd_sand"/>
 		</text_color>
 	</button_half>
 
@@ -66,10 +66,10 @@
 		<text font="hd_title_22">st_split_item_all</text>
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
-		<e r="206" g="211" b="214" a="255"/>
-		<t r="242" g="244" b="245" a="255"/>
-		<d r="120" g="128" b="136" a="255"/>
-		<h r="166" g="175" b="183" a="255"/>
+		<e color="hd_text"/>
+		<t color="hd_accent"/>
+		<d color="hd_muted"/>
+		<h color="hd_sand"/>
 		</text_color>
 	</button_all>
 
@@ -77,10 +77,10 @@
 		<text font="hd_title_22">st_split_item_cancel</text>
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
-		<e r="206" g="211" b="214" a="255"/>
-		<t r="242" g="244" b="245" a="255"/>
-		<d r="120" g="128" b="136" a="255"/>
-		<h r="166" g="175" b="183" a="255"/>
+		<e color="hd_text"/>
+		<t color="hd_accent"/>
+		<d color="hd_muted"/>
+		<h color="hd_sand"/>
 		</text_color>
 	</button_cancel>
 
@@ -88,10 +88,10 @@
 		<text font="hd_title_22">st_split_item_accept</text>
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
-		<e r="206" g="211" b="214" a="255"/>
-		<t r="242" g="244" b="245" a="255"/>
-		<d r="120" g="128" b="136" a="255"/>
-		<h r="166" g="175" b="183" a="255"/>
+		<e color="hd_text"/>
+		<t color="hd_accent"/>
+		<d color="hd_muted"/>
+		<h color="hd_sand"/>
 		</text_color>
 	</button_accept>
 	</split_item>
