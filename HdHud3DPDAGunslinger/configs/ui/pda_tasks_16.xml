@@ -1,21 +1,21 @@
 <w>
 	<main_wnd x="0" y="0" width="1024" height="768">
 		<window_name>pda_tasks</window_name>
-		<auto_frameline x="180" y="716" width="344" height="25" vertical="0">
+		<auto_frameline x="172" y="714.5" width="344" height="25" vertical="0">
 			<texture a="255">ui_RP2_bottom_back</texture>
 		</auto_frameline>
-		<auto_framewindow x="33" y="61" width="974" height="650">
+		<auto_framewindow x="25" y="59.5" width="974" height="650">
 			<texture>ui_RP2_MidFrame</texture>
 		</auto_framewindow>
-		<auto_frameline x="938" y="716" width="66" height="24" vertical="0">
+		<auto_frameline x="930" y="714.5" width="66" height="24" vertical="0">
 			<texture a="255">ui_RP2_form_2</texture>
 		</auto_frameline>
 	</main_wnd>
 
-	<center_background x="35" y="124" width="955" height="30">
+	<center_background x="27" y="122.5" width="955" height="30">
 	</center_background>
 
-	<btn_second_task x="34" y="716" width="150" height="26" hint="ui_show_second_task_wnd" frame_mode="1">
+	<btn_second_task x="26" y="714.5" width="150" height="26" hint="ui_show_second_task_wnd" frame_mode="1">
 		<window_name>btn_second_task</window_name>
 		<texture_e>ui_RP2_TaskBtn_e</texture_e>
 		<texture_t>ui_RP2_TaskBtn_t</texture_t>
@@ -33,7 +33,7 @@
 	<map_wnd scroll_enable="1" map_move_step="20" map_zoom_step="0.1" map_zoom_min="0.5" map_zoom_max="2">
 		<snd_map_zoom_in>device\pda\pda_open</snd_map_zoom_in>
 		<snd_map_zoom_out>device\pda\pda_open</snd_map_zoom_out>
-		<main_wnd x="36" y="62" width="968" height="646"/>
+		<main_wnd x="28" y="60.5" width="968" height="646"/>
 		<level_frame x="0" y="2" width="960" height="634"/>
 		<main_map_frame x="0" y="2" width="960" height="634" dx="0" dy="0" sx="0" sy="-1"></main_map_frame>
 		<map_hint_item x="0" y="0" width="300" height="200">
@@ -76,7 +76,7 @@
 
 	<snd_filter_toggle>interface\filter_toggle</snd_filter_toggle>
 
-	<filter_primary_objects x="518" y="716" width="110" height="26" frame_mode="1">
+	<filter_primary_objects x="510" y="714.5" width="110" height="26" frame_mode="1">
 			<window_name>filter_primary_objects</window_name>
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_locations_text</text>
@@ -88,7 +88,7 @@
 			</text_color>
 	</filter_primary_objects>
 
-	<filter_quest_npcs x="622.5" y="716" width="110" height="26" frame_mode="1">
+	<filter_quest_npcs x="614.5" y="714.5" width="110" height="26" frame_mode="1">
 			<window_name>filter_quest_npcs</window_name>
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_npcs_text</text>
@@ -100,7 +100,7 @@
 			</text_color>
 	</filter_quest_npcs>
 
-	<filter_personal_spots x="832" y="716" width="110" height="26" frame_mode="1">
+	<filter_personal_spots x="824" y="714.5" width="110" height="26" frame_mode="1">
 			<window_name>filter_personal_spots</window_name>
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_marks_text</text>
@@ -112,7 +112,7 @@
 			</text_color>
 	</filter_personal_spots>
 
-	<filter_treasures x="727.5" y="716" width="110" height="26" frame_mode="1">
+	<filter_treasures x="719.5" y="714.5" width="110" height="26" frame_mode="1">
 			<window_name>filter_treasures</window_name>
 			<texture>ui_RP2_button_filter</texture>
 			<text x="0" y="0" align="c" vert_align="c" font="hd_text_16">filter_hd_hud_stashes_text</text>

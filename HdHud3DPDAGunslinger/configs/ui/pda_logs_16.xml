@@ -1,33 +1,33 @@
 <w>
 	<main_wnd x="0" y="0" width="1024" height="768" update_delay="2500"/>
 
-	<left_frame_window x="33" y="62" width="330" height="648">
+	<left_frame_window x="25" y="60.5" width="330" height="648">
 		<texture>ui_RP2_MidFrame</texture>
 	</left_frame_window>
 
-	<right_frame_window x="365" y="62" width="642" height="648">
+	<right_frame_window x="357" y="60.5" width="642" height="648">
 		<texture>ui_RP2_MidFrame</texture>
 	</right_frame_window>
 
-	<center_caption x="55" y="157" width="650" height="16">
+	<center_caption x="47" y="155.5" width="650" height="16">
 		<text align="l" font="hd_narrow_18" r="120" g="128" b="136" a="0"/>
 	</center_caption>
 
-	<filter_news x="320" y="85" width="14" height="17" frame_mode="1">
+	<filter_news x="312" y="83.5" width="14" height="17" frame_mode="1">
 		<window_name>filter_news</window_name>
 		<texture>ui_RP2_TaskBtn</texture>
 		<text x="18" font="hd_narrow_18" color="hd_secondary">pda_filter_news</text>
 		<options_item entry="pda_filter_news" group="pda_filter_logs"/>
 	</filter_news>
 
-	<filter_talk x="470" y="85" width="14" height="17" frame_mode="1">
+	<filter_talk x="462" y="83.5" width="14" height="17" frame_mode="1">
 		<window_name>filter_talk</window_name>
 		<texture>ui_RP2_TaskBtn</texture>
 		<text x="18" font="hd_narrow_18" color="hd_secondary">pda_filter_talk</text>
 		<options_item entry="pda_filter_talk" group="pda_filter_logs"/>
 	</filter_talk>
 
-	<tab_caption_frame x="35" y="85" width="280" height="30">
+	<tab_caption_frame x="27" y="83.5" width="280" height="30">
 		<auto_frameline x="0" y="0" width="280" height="30" vertical="0">
 			<title x="15" y="4" width="260" height="20">
 				<text font="hd_text_16" color="hd_ink" align="l">pda_tab_journal</text>
@@ -90,16 +90,16 @@
 		</logs_item>
 	</logs_list_dialogs>
 
-	<period x="870" y="65" width="104" height="30" stretch="1">
+	<period x="862" y="63.5" width="104" height="30" stretch="1">
 		<text align="c" vert_align="c" font="hd_text_16" color="hd_muted"/>
 	</period>
 
-	<btn_prev_period x="847" y="70.5" width="21" height="21" stretch="1" hint="pda_date_prev_hint">
+	<btn_prev_period x="839" y="69" width="21" height="21" stretch="1" hint="pda_date_prev_hint">
 		<window_name>btn_prev_period</window_name>
 		<texture>ui_RP2_Btn_Left</texture>
 	</btn_prev_period>
 
-	<btn_next_period x="976" y="70.5" width="21" height="21" stretch="1" hint="pda_date_next_hint">
+	<btn_next_period x="968" y="69" width="21" height="21" stretch="1" hint="pda_date_next_hint">
 		<window_name>btn_next_period</window_name>
 		<texture>ui_RP2_Btn_Right</texture>
 	</btn_next_period>

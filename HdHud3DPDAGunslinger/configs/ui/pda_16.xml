@@ -2,19 +2,19 @@
 	<main x="0" y="0" width="1024" height="768"/>
 	<background_static x="0" y="0" width="1024" height="768" stretch="1">
 		<texture>ui_RP2_back</texture>
-		<auto_frameline x="35" y="32" width="445" height="26" vertical="0">
+		<auto_frameline x="27" y="30.5" width="445" height="26" vertical="0">
 			<texture a="255">ui_RP2_top_back</texture>
 		</auto_frameline>
-		<auto_frameline  x="852" y="32" width="152" height="25" vertical="0">
+		<auto_frameline  x="844" y="30.5" width="152" height="25" vertical="0">
 			<texture a="255">ui_RP2_form_1</texture>
 		</auto_frameline>
-		<auto_frameline x="32.5" y="28.5" width="975" height="32" vertical="0">
+		<auto_frameline x="24.5" y="27" width="975" height="32" vertical="0">
 			<texture a="255">ui_RP2_top_frame</texture>
 		</auto_frameline>
-		<auto_frameline x="32.5" y="712" width="975" height="32" vertical="0">
+		<auto_frameline x="24.5" y="710.5" width="975" height="32" vertical="0">
 			<texture a="255">ui_RP2_bottom_frame</texture>
 		</auto_frameline>
-		<auto_framewindow x="30" y="23" width="980" height="725">
+		<auto_framewindow x="22" y="21.5" width="980" height="725">
 			<texture>ui_RP2_MainFrame</texture>
 		</auto_framewindow>
 	</background_static>
@@ -22,11 +22,11 @@
 	<tab_backgrounds>
 	</tab_backgrounds>
 
-	<caption_location_static x="50" y="25" width="200" height="32">
+	<caption_location_static x="42" y="23.5" width="200" height="32">
 		<text font="hd_text_16" align="l" x="0" y="12" color="hd_muted"/>
 	</caption_location_static>
 
-	<caption_date_static x="880" y="25.000" width="102" height="32">
+	<caption_date_static x="872" y="23.5" width="102" height="32">
 		<text font="hd_text_16" align="r" x="0" y="12" color="hd_muted"/>
 	</caption_date_static>
 
@@ -50,7 +50,7 @@
 	<snd_open>device\pda\pda_open</snd_open>
 	<snd_close>device\pda\pda_close</snd_close>
 
-	<tab x="414" y="31" width="420" height="25">
+	<tab x="406" y="29.5" width="420" height="25">
 		<button x="52" y="0" width="110" height="25" id="eptTasks" hint="pda_tab_planner_hint" frame_mode="1">
 			<texture_e>ui_RP2_BtnTab_e</texture_e>
 			<texture_h>ui_RP2_BtnTab_h</texture_h>
