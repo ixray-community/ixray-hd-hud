@@ -12,9 +12,6 @@
 	<string id="ui_hud_caliber_5.7x28" override="add">
 		<text>5.7FN</text>
 	</string>
-	<string id="ui_hud_caliber_45" override="replace">
-		<text>.45</text>
-	</string>
 	<string id="ui_hud_caliber_gas" override="add">
 		<text>газ</text>
 	</string>

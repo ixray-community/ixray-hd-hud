@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
-	<string id="ui_inv_intoxication" override="add">
-		<text>Интоксикация</text>
-	</string>
 	<string id="st_ui_intoxication_sensor" override="add">
 		<text>Медикаментозная интоксикация. Накапливается от препаратов, химии и энергетиков. Снижает выносливость, а после порога ослабляет лечение и вредит здоровью. Снимается антидотом, водой, медиком или со временем.</text>
 	</string>
