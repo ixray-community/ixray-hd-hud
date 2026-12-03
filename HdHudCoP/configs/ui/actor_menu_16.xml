@@ -317,7 +317,7 @@
 	</belt_list_over>
 
 	<helmet_over x="386" y="8" width="94" height="102" stretch="1">
-		<texture >ui_inGame2_helmet_blocker</texture>
+		<texture >ui_inGame2_helmet_blocker_2</texture>
 	</helmet_over>
 
 	<dragdrop_trash x="0" y="0" width="375" height="768"
