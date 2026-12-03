@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="st_inv_sort_all" override="add">
+		<text>Все предметы</text>
+	</string>
+	<string id="st_inv_sort_all_hint" override="add">
+		<text>Показать все предметы</text>
+	</string>
+	<string id="st_inv_sort_weapons" override="add">
+		<text>Оружие</text>
+	</string>
+	<string id="st_inv_sort_weapons_hint" override="add">
+		<text>Показать только оружие</text>
+	</string>
+	<string id="st_inv_sort_ammo" override="add">
+		<text>Боеприпасы</text>
+	</string>
+	<string id="st_inv_sort_ammo_hint" override="add">
+		<text>Показать только боеприпасы</text>
+	</string>
+	<string id="st_inv_sort_armor" override="add">
+		<text>Броня</text>
+	</string>
+	<string id="st_inv_sort_armor_hint" override="add">
+		<text>Показать только броню</text>
+	</string>
+	<string id="st_inv_sort_devices" override="add">
+		<text>Устройства</text>
+	</string>
+	<string id="st_inv_sort_devices_hint" override="add">
+		<text>Показать только устройства</text>
+	</string>
+	<string id="st_inv_sort_consumables" override="add">
+		<text>Расходники</text>
+	</string>
+	<string id="st_inv_sort_consumables_hint" override="add">
+		<text>Показать расходуемые предметы</text>
+	</string>
+	<string id="st_inv_sort_artefacts" override="add">
+		<text>Артефакты</text>
+	</string>
+	<string id="st_inv_sort_artefacts_hint" override="add">
+		<text>Показать только артефакты</text>
+	</string>
+	<string id="st_inv_sort_attachments" override="add">
+		<text>Обвесы</text>
+	</string>
+	<string id="st_inv_sort_attachments_hint" override="add">
+		<text>Показать только обвесы</text>
+	</string>
+	<string id="st_inv_sort_order_general" override="replace">
+		<text>Общее</text>
+	</string>
+	<string id="st_inv_sort_order_by_type" override="replace">
+		<text>По типу</text>
+	</string>
+	<string id="st_inv_sort_order_by_type_hint" override="replace">
+		<text>Сортировка по типу. Повторный клик или Alt меняет фокус типа</text>
+	</string>
+	<string id="st_inv_sort_order_by_weight" override="replace">
+		<text>По весу</text>
+	</string>
+	<string id="st_inv_sort_order_by_weight_hint" override="replace">
+		<text>Сортировка по весу. Повторный клик или Alt меняет направление</text>
+	</string>
+	<string id="st_inv_sort_order_by_condition" override="replace">
+		<text>Состояние</text>
+	</string>
+	<string id="st_inv_sort_order_by_condition_hint" override="replace">
+		<text>Сортировка по состоянию. Повторный клик или Alt меняет направление</text>
+	</string>
+	<string id="st_inv_sort_order_by_cost" override="replace">
+		<text>По цене</text>
+	</string>
+	<string id="st_inv_sort_order_by_cost_hint" override="replace">
+		<text>Сортировка по цене. Повторный клик или Alt меняет направление</text>
+	</string>
+	<string id="st_inv_sort_order_by_novelty" override="replace">
+		<text>Новое</text>
+	</string>
+	<string id="st_inv_sort_order_by_novelty_hint" override="replace">
+		<text>Сортировка по времени взятия. Повторный клик или Alt меняет направление</text>
+	</string>
+	<string id="st_inv_sort_order_by_importance" override="replace">
+		<text>Важное</text>
+	</string>
+	<string id="st_inv_sort_order_by_importance_hint" override="replace">
+		<text>Квестовые предметы сверху</text>
+	</string>
+</string_table>

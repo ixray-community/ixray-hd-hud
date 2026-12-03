@@ -1,0 +1,5 @@
+name: HdHudMaps
+platform: cop
+depends:
+  - HdHudCoP
+  - ixray-paradox-an4

@@ -1,0 +1,16 @@
+<w>
+	<file name="ui\ui_hd_hud_tooltip">
+		<texture id="ui_hd_hud_tip_frame_lt" x="4" y="4" width="32" height="96" />
+		<texture id="ui_hd_hud_tip_frame_t" x="36" y="4" width="128" height="96" />
+		<texture id="ui_hd_hud_tip_frame_rt" x="164" y="4" width="32" height="96" />
+		<texture id="ui_hd_hud_tip_frame_l" x="4" y="100" width="32" height="128" />
+		<texture id="ui_hd_hud_tip_frame_back" x="36" y="100" width="128" height="128" />
+		<texture id="ui_hd_hud_tip_frame_r" x="164" y="100" width="32" height="128" />
+		<texture id="ui_hd_hud_tip_frame_lb" x="4" y="228" width="32" height="32" />
+		<texture id="ui_hd_hud_tip_frame_b" x="36" y="228" width="128" height="32" />
+		<texture id="ui_hd_hud_tip_frame_rb" x="164" y="228" width="32" height="32" />
+		<texture id="ui_hd_hud_tip_white" x="212" y="8" width="8" height="8" />
+		<texture id="ui_hd_hud_tip_fade" x="233" y="6" width="254" height="4" />
+		<texture id="ui_hd_hud_tip_bar" x="232" y="24" width="256" height="16" />
+	</file>
+</w>

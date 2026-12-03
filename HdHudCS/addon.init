@@ -1,0 +1,3 @@
+name: HdHudCs
+platform: cs
+depends: HdHudBase

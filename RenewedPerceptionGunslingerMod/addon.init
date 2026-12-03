@@ -1,5 +1,0 @@
-name: RenewedPerceptionGunslingerMod
-platform: cop
-depends:
-  - RenewedPerceptionCoP
-  - GunslingerModCop

@@ -1,0 +1,20 @@
+root = true
+
+[*]
+end_of_line = crlf
+insert_final_newline = true
+trim_trailing_whitespace = false
+indent_style = tab
+
+[*.{script,lua,hlsl,hlsli,md}]
+charset = utf-8
+
+[*.{yml,yaml}]
+end_of_line = lf
+indent_style = space
+indent_size = 4
+charset = utf-8
+
+[*.{dds,thm,ttf,ogg,svg}]
+end_of_line = unset
+insert_final_newline = unset

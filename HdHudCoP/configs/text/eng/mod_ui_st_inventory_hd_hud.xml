@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="st_ui_inv_weight_bar_hint" override="add">
+		<text>%.1f %s / %.1f %s</text>
+	</string>
+	<string id="st_ui_inv_weight_bar_hint_volume" override="add">
+		<text>%.1f %s / %.1f %s\n%.1f / %.1f (x%.2f)</text>
+	</string>
+	<string id="st_no_trade_tip_1" override="replace">
+		<text>The trader isn't interested in items like this.</text>
+	</string>
+	<string id="st_put_in_quick_slot_1" override="add">
+		<text>Assign to quick slot 1</text>
+	</string>
+	<string id="st_put_in_quick_slot_2" override="add">
+		<text>Assign to quick slot 2</text>
+	</string>
+	<string id="st_put_in_quick_slot_3" override="add">
+		<text>Assign to quick slot 3</text>
+	</string>
+	<string id="st_put_in_quick_slot_4" override="add">
+		<text>Assign to quick slot 4</text>
+	</string>
+	<string id="ui_inv_thirst" override="add">
+		<text>Quenching thirst</text>
+	</string>
+</string_table>

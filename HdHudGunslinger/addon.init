@@ -1,0 +1,5 @@
+name: HdHudGunslinger
+platform: cop
+depends:
+  - HdHudCoP
+  - GunslingerModCop

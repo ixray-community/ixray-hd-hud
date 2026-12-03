@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="ui_hud_caliber_9x39" override="replace">
+		<text>СП-6</text>
+	</string>
+	<string id="ui_hud_caliber_45" override="replace">
+		<text>0.45</text>
+	</string>
+	<string id="ui_hud_caliber_1270" override="replace">
+		<text>Дробь</text>
+	</string>
+	<string id="ui_hud_caliber_1276" override="add">
+		<text>Жекан</text>
+	</string>
+	<string id="ui_hud_caliber_gauss" override="replace">
+		<text>Батарея</text>
+	</string>
+	<string id="st_knife_name" override="add">
+		<text>Нож</text>
+	</string>
+	<string id="ui_hud_caliber_gl" override="replace">
+		<text>ПГ</text>
+	</string>
+	<string id="ui_hud_caliber_9x18_ap" override="replace">
+		<text>9x18 ПММ</text>
+	</string>
+	<string id="ui_hud_caliber_9x19_ap" override="replace">
+		<text>9x19 JHP</text>
+	</string>
+	<string id="ui_hud_caliber_545_ap" override="replace">
+		<text>5.45 БП</text>
+	</string>
+	<string id="ui_hud_caliber_556_ap" override="replace">
+		<text>5.56 AP</text>
+	</string>
+	<string id="ui_hud_caliber_9x39_ap" override="replace">
+		<text>СП-5</text>
+	</string>
+</string_table>

@@ -1,0 +1,687 @@
+<w>
+	<properties_box>
+		<texture>ui_inGame2_demo_player_info_window</texture>
+		<list x="0" y="0" width="10" height="10" item_height="18" always_show_scroll="0" can_select="1"
+			bottom_indent="10" right_ident="10" left_ident="20">
+			<font_s r="222" g="226" b="228"/>
+			<font color="hd_secondary" font="hd_narrow_18"/>
+		</list>
+	</properties_box>
+
+	<main x="0" y="0" width="1280" height="768">
+		<auto_static x="375" y="0" width="546" height="768" stretch="1">
+			<texture>ui_inGame2_inventory_back</texture>
+		</auto_static>
+		<auto_static x="648" y="0" width="377" height="768" stretch="1">
+			<texture>ui_invaddon_backpack_16</texture>
+		</auto_static>
+	</main>
+
+	<left_background x="0" y="0" width="375" height="768" stretch="1">
+		<texture>ui_invaddon_backpack_16</texture>
+		<auto_static x="0" y="0" width="104" height="768" stretch="1">
+			<texture></texture>
+		</auto_static>
+	</left_background>
+
+	<!-- Player Information -->
+	<!-- Start -->
+	<actor_ch_info x="657" y="12" width="257" height="89">
+		<name_static x="110" y="4" width="145" height="24">
+			<text align="r" font="hd_light_16" color="hd_accent"/>
+		</name_static>
+
+		<community_caption x="5" y="19" width="145" height="14">
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_st_community</text>
+		</community_caption>
+		<community_static x="110" y="19" width="145" height="14">
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
+		</community_static>
+
+		<rank_caption x="5" y="32" width="145" height="14">
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_st_rank</text>
+		</rank_caption>
+		<rank_static x="110" y="32" width="145" height="14">
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
+		</rank_static>
+
+		<reputation_caption x="5" y="44" width="145" height="14">
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_st_reputation</text>
+		</reputation_caption>
+		<reputation_static x="110" y="44" width="145" height="14">
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
+		</reputation_static>
+
+		<game_time_caption x="5" y="4" width="25" height="14">
+			<text align="l" vert_align="c" font="hd_light_16" r="242" g="244" b="245" a="128">ui_inv_time</text>
+		</game_time_caption>
+		<game_time_static x="28" y="4" width="25" height="14">
+			<text align="r" vert_align="c" font="hd_light_16" color="hd_title"/>
+		</game_time_static>
+
+		<icon x="260.5" y="1" width="99" height="87" stretch="1">
+			<deadbody r="255" g="160" b="160" a="205"/>
+		</icon>
+	</actor_ch_info>
+	<!-- Finish -->
+
+	<!-- NPC Information -->
+	<!-- Start -->
+	<partner_ch_info x="110" y="10" width="257" height="89">
+		<name_static align="r" x="4" y="0" width="145" height="24">
+			<text align="r" font="hd_title_24" color="hd_text"/>
+		</name_static>
+		<icon x="158" y="1" width="99" height="87" stretch="1">
+			<deadbody r="255" g="160" b="160" a="205"/>
+		</icon>
+		<community_caption x="-97" y="14" width="145" height="14">
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_community</text>
+		</community_caption>
+		<community_static x="5" y="14" width="145" height="14">
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
+		</community_static>
+		<rank_caption x="-97" y="25" width="145" height="14">
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_rank</text>
+		</rank_caption>
+		<rank_static x="5" y="25" width="145" height="14">
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
+		</rank_static>
+		<reputation_caption x="-97" y="36" width="145" height="14">
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_reputation</text>
+		</reputation_caption>
+		<reputation_static x="5" y="36" width="145" height="14">
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
+		</reputation_static>
+		<relation_caption x="-97" y="47" width="145" height="14">
+			<text align="l" vert_align="c" font="hd_text_14" color="hd_muted">ui_st_relation</text>
+		</relation_caption>
+		<relation_static x="5" y="47" width="145" height="14">
+			<text align="r" vert_align="c" font="hd_text_14" color="hd_muted"/>
+		</relation_static>
+	</partner_ch_info>
+	<!-- Finish -->
+
+	<actor_money_static x="804" y="78" width="104" height="22">
+		<text align="r" font="hd_title_22" color="hd_title"/>
+	</actor_money_static>
+
+	<partner_money_static x="155" y="78" width="104" height="22">
+		<text align="r" font="hd_title_22" color="hd_title"/>
+	</partner_money_static>
+
+	<inventory_slot_wnd>
+		<slot> <!-- Knife -->
+		</slot>
+		<slot> <!-- INV_SLOT_2 -->
+			<slot_highlight x="384" y="510" width="255" height="98" stretch="1">
+				<texture>ui_inGame2_weapon_highlighter</texture>
+			</slot_highlight>
+			<slot_dragdrop x="384" y="615" width="255" height="100"
+				cell_width="33" cell_height="41" rows_num="2" cols_num="6"
+				custom_placement="0" vertical_placement="0" a="0"
+				virtual_cells="1" vc_vert_align="c" vc_horiz_align="c"/>
+			<slot_progress_percent x="625.75" y="698" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
+				<indicator_display show_below="0.75">
+					<icon x="0" y="0" width="14.25" height="19" stretch="1">
+						<texture>ui_hd_hud_tip_white</texture>
+						<svg>ui_item_condition.svg</svg>
+					</icon>
+				</indicator_display>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
+					<max_color r="255" g="255" b="255"/>
+			</slot_progress_percent>
+		</slot>
+		<slot> <!-- INV_SLOT_3 -->
+			<slot_highlight x="384" y="618" width="255" height="98" stretch="1">
+				<texture>ui_inGame2_weapon_highlighter</texture>
+			</slot_highlight>
+			<slot_dragdrop x="384" y="510" width="255" height="100"
+				cell_width="33" cell_height="41" rows_num="2" cols_num="6"
+				custom_placement="0" vertical_placement="0" a="0"
+				virtual_cells="1" vc_vert_align="c" vc_horiz_align="c"/>
+			<slot_progress_percent x="624.75" y="589" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
+				<indicator_display show_below="0.75">
+					<icon x="0" y="0" width="14.25" height="19" stretch="1">
+						<texture>ui_hd_hud_tip_white</texture>
+						<svg>ui_item_condition.svg</svg>
+					</icon>
+				</indicator_display>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
+					<max_color r="255" g="255" b="255"/>
+			</slot_progress_percent>
+		</slot>
+		<slot> <!-- Grenade -->
+		</slot>
+		<slot> <!-- Binoc -->
+		</slot>
+		<slot> <!-- Bolt -->
+		</slot>
+		<slot> <!-- Outfit -->
+			<slot_dragdrop x="386" y="117" width="95" height="171"
+				cell_width="33" cell_height="41" rows_num="3" cols_num="2"
+				custom_placement="0" a="0" virtual_cells="1" vc_vert_align="c"
+				vc_horiz_align="c"/>
+			<slot_progress_percent x="464.75" y="263" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
+				<indicator_display show_below="0.75">
+					<icon x="0" y="0" width="14.25" height="19" stretch="1">
+						<texture>ui_hd_hud_tip_white</texture>
+						<svg>ui_item_condition.svg</svg>
+					</icon>
+				</indicator_display>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
+					<max_color r="255" g="255" b="255"/>
+			</slot_progress_percent>
+			<slot_highlight x="385.5" y="111" width="96" height="174" stretch="1">
+				<texture>ui_inGame2_armor_highlighter</texture>
+			</slot_highlight>
+		</slot>
+		<slot> <!-- PDA -->
+		</slot>
+		<slot> <!-- Detector -->
+			<slot_dragdrop x="384" y="435" width="126" height="66"
+				cell_width="33" cell_height="41" rows_num="1" cols_num="2"
+				custom_placement="0" a="0" virtual_cells="1" vc_vert_align="c"
+				vc_horiz_align="c"/>
+			<slot_highlight x="384" y="435" width="124" height="66" stretch="1">
+				<texture>ui_inGame2_detector_highlighter</texture>
+			</slot_highlight>
+		</slot>
+		<slot> <!-- Torch -->
+		</slot>
+		<slot> <!-- Artfake -->
+		</slot>
+		<slot> <!-- Helmet -->
+			<slot_highlight x="386" y="7" width="96" height="103" stretch="1">
+				<texture>ui_inGame2_helmet_highlighter</texture>
+			</slot_highlight>
+			<slot_progress_percent x="464.75" y="89" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
+				<indicator_display show_below="0.75">
+					<icon x="0" y="0" width="14.25" height="19" stretch="1">
+						<texture>ui_hd_hud_tip_white</texture>
+						<svg>ui_item_condition.svg</svg>
+					</icon>
+				</indicator_display>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
+					<max_color r="255" g="255" b="255"/>
+			</slot_progress_percent>
+			<slot_dragdrop x="386" y="8" width="95" height="107"
+				cell_width="33" cell_height="41" rows_num="2" cols_num="2"
+				custom_placement="0" a="0" virtual_cells="1"
+				vc_vert_align="c" vc_horiz_align="c" />
+		</slot>
+		<slot> <!-- Backpack -->
+		</slot>
+		<slot> <!-- POWER_BANK_SLOT -->
+			<slot_highlight x="518" y="300" width="120" height="52" stretch="1">
+				<texture>ui_inGame2_detector_highlighter</texture>
+			</slot_highlight>
+			<slot_dragdrop x="520" y="302" width="116" height="48"
+				cell_width="33" cell_height="41" rows_num="1" cols_num="2"
+				custom_placement="0" a="0" virtual_cells="1" vc_vert_align="c" vc_horiz_align="c"/>
+		</slot>
+		<slot> <!-- NVG_SLOT -->
+			<slot_highlight x="518" y="365" width="120" height="52" stretch="1">
+				<texture>ui_inGame2_detector_highlighter</texture>
+			</slot_highlight>
+			<slot_dragdrop x="520" y="367" width="116" height="48"
+				cell_width="33" cell_height="41" rows_num="1" cols_num="2"
+				custom_placement="0" a="0" virtual_cells="1" vc_vert_align="c" vc_horiz_align="c"/>
+		</slot>
+		<slot> <!-- PISTOL_SLOT_NEW -->
+			<slot_highlight x="516" y="436" width="124" height="65" stretch="1">
+				<texture>ui_inGame2_pistol_highlighter</texture>
+			</slot_highlight>
+			<slot_dragdrop x="518" y="428" width="120" height="82"
+				cell_width="33" cell_height="41" rows_num="2" cols_num="2"
+				custom_placement="0" vertical_placement="0" a="0"
+				virtual_cells="1" vc_vert_align="c" vc_horiz_align="c"/>
+			<slot_progress_percent x="624.75" y="482" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
+				<indicator_display show_below="0.75">
+					<icon x="0" y="0" width="14.25" height="19" stretch="1">
+						<texture>ui_hd_hud_tip_white</texture>
+						<svg>ui_item_condition.svg</svg>
+					</icon>
+				</indicator_display>
+					<min_color r="226" g="86" b="72"/>
+					<middle_color r="232" g="196" b="84"/>
+					<max_color r="255" g="255" b="255"/>
+			</slot_progress_percent>
+		</slot>
+	</inventory_slot_wnd>
+
+	<quick_slot_highlight x="384" y="364" width="63" height="65" dx="64" stretch="1">
+		<texture>ui_inGame2_quick_item_highlighter</texture>
+	</quick_slot_highlight>
+
+	<artefact_slot_highlight x="384" y="295" width="48" height="56" dx="52" stretch="1">
+		<texture>ui_inGame2_artefakt_highlighter</texture>
+	</artefact_slot_highlight>
+
+	<quick_slot1_text x="429" y="414" width="14" height="13">
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_1</text>
+	</quick_slot1_text>
+	<quick_slot2_text x="494" y="414" width="14" height="13">
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_2</text>
+	</quick_slot2_text>
+	<quick_slot3_text x="559" y="414" width="14" height="13">
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_3</text>
+	</quick_slot3_text>
+	<quick_slot4_text x="623" y="414" width="14" height="13">
+		<text align="c" color="hd_muted" font="hd_text_16">quick_use_str_4</text>
+	</quick_slot4_text>
+
+	<actor_weight_caption x="820" y="735" width="57" height="16">
+		<text align="r" font="hd_title_22" r="242" g="244" b="245" a="128">ui_total_weight</text>
+	</actor_weight_caption>
+	<actor_weight x="908" y="735" width="35" height="16">
+		<text align="c" font="hd_title_22" color="hd_title"/>
+	</actor_weight>
+	<actor_weight_max x="955" y="735" width="68" height="16">
+		<text align="l" font="hd_title_22" r="242" g="244" b="245" a="128"/>
+	</actor_weight_max>
+
+	<partner_weight_caption x="265" y="735" width="68" height="14">
+		<text align="r" font="hd_title_22" color="hd_title">ui_total_weight</text>
+	</partner_weight_caption>
+	<partner_weight x="360" y="735" width="36" height="14">
+		<text align="l" font="hd_title_22" color="hd_title"/>
+	</partner_weight>
+
+	<!-- partner  -->
+	<left_delimiter x="0" y="226" width="375" height="162" stretch="1">
+		<texture>ui_invaddon_trade_16</texture>
+		<trade_price x="260" y="70" width="40" height="16">
+			<text align="l" font="hd_title_24" color="hd_secondary"/>
+		</trade_price>
+		<trade_weight_max x="320" y="70" width="40" height="16">
+			<text align="l" font="hd_title_24" color="hd_muted"/>
+		</trade_weight_max>
+	</left_delimiter>
+	<!-- actor -->
+	<right_delimiter x="649" y="226" width="376.5" height="163" stretch="1">
+		<texture>ui_invaddon_trade_16</texture>
+		<trade_price x="260" y="70" width="40" height="16">
+			<text align="c" font="hd_title_24" color="hd_secondary"/>
+		</trade_price>
+		<trade_weight_max x="325" y="70" width="40" height="16">
+			<text align="l" font="hd_title_24" color="hd_muted"/>
+		</trade_weight_max>
+	</right_delimiter>
+
+	<belt_list_over x="384" y="290" width="49" height="61" dx="51.5" stretch="1">
+		<texture >ui_inGame2_artefact_blocker</texture>
+	</belt_list_over>
+
+	<helmet_over x="386" y="8" width="94" height="102" stretch="1">
+		<texture >ui_inGame2_helmet_blocker</texture>
+	</helmet_over>
+
+	<dragdrop_trash x="0" y="0" width="375" height="768"
+    	cell_width="375" cell_height="768" rows_num="1" cols_num="1" a="0"/>
+
+	<dragdrop_bag x="665" y="146" width="347" height="545"
+    	cell_width="33" cell_height="43" rows_num="13" cols_num="10"
+		unlimited="1" group_similar="1" always_show_scroll="0" condition_progress_bar="1"/>
+
+	<dragdrop_belt x="391" y="302" width="240" height="42"
+		cell_width="33" cell_height="41" rows_num="1" cols_num="5"
+		cell_sp_x="19" cell_sp_y="0" a="0"/>
+
+	<dragdrop_actor_trade x="662" y="114" width="346" height="164"
+		cell_width="33" cell_height="43" rows_num="4" cols_num="10"
+		unlimited="1" group_similar="1" always_show_scroll="0" condition_progress_bar="1"/>
+
+	<dragdrop_actor_trade_bag x="662" y="370" width="346" height="340"
+		cell_width="33" cell_height="43" rows_num="8" cols_num="10"
+		unlimited="1" group_similar="1" always_show_scroll="0" condition_progress_bar="1"/>
+
+	<dragdrop_partner_trade x="16" y="114" width="346" height="164"
+	    cell_width="33" cell_height="43" rows_num="4" cols_num="10"
+	    unlimited="1" group_similar="1" always_show_scroll="0" condition_progress_bar="1"/>
+
+	<dragdrop_partner_bag x="16" y="370" width="346" height="340"
+	    cell_width="33" cell_height="43" rows_num="8" cols_num="10"
+	    unlimited="1" group_similar="1" always_show_scroll="0" condition_progress_bar="1"/>
+
+	<dragdrop_deadbody_bag x="16" y="146" width="347" height="545"
+	    cell_width="33" cell_height="43" rows_num="14" cols_num="10"
+	    unlimited="1" group_similar="1" always_show_scroll="0" condition_progress_bar="1"/>
+
+	<dragdrop_quick_slots x="396" y="375" width="227" height="41"
+	    cell_width="33" cell_height="41" a="0" rows_num="1"	cols_num="4"
+		cell_sp_x="32" cell_sp_y="0" custom_placement="1"/>
+
+	<trade_buy_button x="14" y="295" width="105" height="24" stretch="1" hint="ui_st_buy_hint">
+		<window_name>trade_buy_button</window_name>
+		<texture>ui_inGame2_inventory_button</texture>
+		<text font="hd_title_30" align="c">ui_st_buy</text>
+		<text_color>
+			<e color ="hd_sand"/>
+			<t color ="ui_black"/>
+			<d color ="ui_5"/>
+			<h color ="ui_black"/>
+		</text_color>
+	</trade_buy_button>
+
+	<trade_sell_button x="662" y="295" width="105" height="24" stretch="1" hint="ui_st_sell_hint">
+		<window_name>trade_sell_button</window_name>
+		<texture>ui_inGame2_inventory_button</texture>
+		<text font="hd_title_30" align="c">ui_st_sell</text>
+		<text_color>
+			<e color ="hd_sand"/>
+			<t color ="ui_black"/>
+			<d color ="ui_5"/>
+			<h color ="ui_black"/>
+		</text_color>
+	</trade_sell_button>
+
+	<takeall_button x="16" y="694" width="346" height="24" stretch="1" hint="ui_st_take_all_hint">
+		<window_name>takeall_button</window_name>
+		<texture>ui_invaddon_bigbutton_16</texture>
+		<text font="hd_title_30" align="c">ui_st_take_all</text>
+		<text_color>
+			<e color ="hd_sand"/>
+			<t color ="ui_black"/>
+			<d color ="ui_5"/>
+			<h color ="ui_black"/>
+		</text_color>
+	</takeall_button>
+
+	<putall_button x="662" y="694" width="346" height="24" stretch="1" hint="ui_st_put_all_hint">
+		<window_name>putall_button</window_name>
+		<texture>ui_invaddon_bigbutton_16</texture>
+		<text font="hd_title_30" align="c">ui_st_put_all</text>
+		<text_color>
+			<e color ="hd_sand"/>
+			<t color ="ui_black"/>
+			<d color ="ui_5"/>
+			<h color ="ui_black"/>
+		</text_color>
+	</putall_button>
+
+	<exit_button x="420" y="730" width="200" height="26" stretch="1" hint="ui_st_exit_hint">
+		<window_name>exit_button</window_name>
+		<texture>ui_inGame2_big_inventory_button</texture>
+		<text font="hd_title_22" align="c">ui_inv_exit</text>
+		<text_color>
+			<e color ="hd_sand"/>
+			<t color ="ui_black"/>
+			<d color ="ui_5"/>
+			<h color ="ui_black"/>
+		</text_color>
+	</exit_button>
+
+	<action_sounds>
+		<snd_open>interface\inv_open</snd_open>
+		<snd_close>interface\inv_close</snd_close>
+		<snd_item_to_slot>interface\inv_slot</snd_item_to_slot>
+		<snd_item_to_belt>interface\inv_belt</snd_item_to_belt>
+		<snd_item_to_ruck>interface\inv_ruck</snd_item_to_ruck>
+		<snd_properties>interface\inv_properties</snd_properties>
+		<snd_drop_item>interface\inv_drop</snd_drop_item>
+		<snd_attach_addon>interface\inv_attach_addon</snd_attach_addon>
+		<snd_detach_addon>interface\inv_detach_addon</snd_detach_addon>
+		<snd_item_use>interface\inv_slot</snd_item_use>
+		<snd_unload_magazine>interface\inv_unload</snd_unload_magazine>
+	</action_sounds>
+
+	<hint_wnd x="0" y="0" width="210" height="100">
+		<background x="0" y="0" width="210" height="100">
+			<texture>ui_inGame2_hint_wnd_main_window</texture>
+		</background>
+		<text x="20" y="20" width="190" height="100">
+			<text font="hd_text_16" color="hd_sand" complex_mode="1" align="l" vert_align="t"/>
+		</text>
+	</hint_wnd>
+
+	<actor_state_info x="486" y="9" width="154" height="274">
+		<hint_wnd x="0" y="0" width="250" height="100">
+			<background x="0" y="0" width="250" height="100">
+				<texture>ui_inGame2_hint_wnd_main_window</texture>
+			</background>
+			<text x="16" y="14" width="218" height="100">
+				<text font="hd_text_16" color="hd_secondary" align="l" vert_align="t" complex_mode="1"/>
+			</text>
+		</hint_wnd>
+
+		<auto_static x="0" y="0" width="154" height="17" stretch="1">
+			<texture a="50">ui_RP2_Header_Template</texture>
+		</auto_static>
+
+		<auto_static x="0" y="97" width="154" height="17" stretch="1">
+			<texture a="50">ui_RP2_Header_Template</texture>
+		</auto_static>
+
+		<state_list x="0" y="0" width="154" height="274" sp_align="top" spacing="0"
+			row_height="18"
+			icon_size="12,16"
+			icon_color="147,154,159,255"
+			caption_color="170,170,170,255"
+			value_color="235,235,235,255"
+			value_format="%d%%"
+			value_magnitude="100"
+			font="hd_text_16"
+			layout="icon,caption,value"
+			value_align="right"
+			caption_align="left"
+			icon_x="6"
+			caption_x="24"
+			value_x="108">
+
+			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="205,205,205,255" caption_x="6"
+				caption="st_hd_actor_state_header_status" hint_text="st_hd_actor_state_header_status_hint"/>
+			<separator height="3" color="0,0,0,0"/>
+			<item type="health" caption="st_hd_actor_state_health" hint_text="st_hd_actor_state_health_hint"
+				icon="ui_hd_actor_state_health" icon_color="84,166,213,255"/>
+			<item type="radiation" caption="st_hd_actor_state_radiation" hint_text="st_hd_actor_state_radiation_hint"
+				icon="ui_hd_actor_state_radiation" icon_color="214,160,70,255"/>
+			<item type="thirst" caption="st_hd_actor_state_thirst" hint_text="st_hd_actor_state_thirst_hint"
+				icon="ui_hd_actor_state_thirst" icon_color="84,166,213,255"/>
+			<item type="intoxication" caption="st_hd_actor_state_intoxication" hint_text="st_ui_intoxication_sensor"
+				icon="ui_hd_actor_state_intoxication" icon_color="214,160,70,255"/>
+
+			<separator height="5" color="0,0,0,0"/>
+
+			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="205,205,205,255" caption_x="6"
+				caption="st_hd_actor_state_header_protection" hint_text="st_hd_actor_state_header_protection_hint"/>
+			<separator height="3" color="0,0,0,0"/>
+			<item type="fire_wound" caption="st_hd_actor_state_fire_wound" hint_text="st_hd_actor_state_fire_wound_hint"
+				icon="ui_hd_actor_state_fire_wound"/>
+			<item type="wound" caption="st_hd_actor_state_wound" hint_text="st_hd_actor_state_wound_hint"
+				icon="ui_hd_actor_state_wound"/>
+			<separator height="2" color="0,0,0,0"/>
+			<separator height="1" color="255,255,255,25"/>
+			<separator height="2" color="0,0,0,0"/>
+			<item type="radia" caption="st_hd_actor_state_radia" hint_text="st_hd_actor_state_radia_hint"
+				icon="ui_hd_actor_state_radia"/>
+			<item type="acid" caption="st_hd_actor_state_acid" hint_text="st_hd_actor_state_acid_hint"
+				icon="ui_hd_actor_state_acid"/>
+			<item type="fire" caption="st_hd_actor_state_fire" hint_text="st_hd_actor_state_fire_hint"
+				icon="ui_hd_actor_state_fire"/>
+			<item type="shock" caption="st_hd_actor_state_shock" hint_text="st_hd_actor_state_shock_hint"
+				icon="ui_hd_actor_state_shock"/>
+			<item type="psi" caption="st_hd_actor_state_psi" hint_text="st_hd_actor_state_psi_hint"
+				icon="ui_hd_actor_state_psi"/>
+			<separator height="2" color="0,0,0,0"/>
+			<separator height="1" color="255,255,255,25"/>
+			<separator height="2" color="0,0,0,0"/>
+			<item type="power" caption="st_hd_actor_state_power" hint_text="st_hd_actor_state_power_hint"
+				icon="ui_hd_actor_state_power"/>
+		</state_list>
+	</actor_state_info>
+
+	<inventory_sort_tabs_container_upgrade 				x="662" y="110" width="352" height="40"/>
+	<inventory_sort_tabs_container_trade_actor_bag 		x="662" y="333" width="352" height="40"/>
+	<inventory_sort_tabs_container_trade_partner_bag 	x="14" 	y="333" width="352" height="40"/>
+	<inventory_sort_tabs_container_deadbody_bag 		x="14" 	y="110" width="352" height="40"/>
+
+	<inventory_sort_tabs x="662" y="110" width="352" height="40">
+		<button x="0" y="0" width="44" height="33" stretch="1" id="all" hint="st_inv_sort_all_hint">
+			<texture_e>ui_inv_sort_all_e</texture_e>
+			<texture_h>ui_inv_sort_all_h</texture_h>
+			<texture_t>ui_inv_sort_all_t</texture_t>
+			<texture_d>ui_inv_sort_all_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="44" y="0" width="44" height="33" stretch="1" id="weapons" hint="st_inv_sort_weapons_hint">
+			<texture_e>ui_inv_sort_weapons_e</texture_e>
+			<texture_h>ui_inv_sort_weapons_h</texture_h>
+			<texture_t>ui_inv_sort_weapons_t</texture_t>
+			<texture_d>ui_inv_sort_weapons_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="88" y="0" width="44" height="33" stretch="1" id="ammo" hint="st_inv_sort_ammo_hint">
+			<texture_e>ui_inv_sort_ammo_e</texture_e>
+			<texture_h>ui_inv_sort_ammo_h</texture_h>
+			<texture_t>ui_inv_sort_ammo_t</texture_t>
+			<texture_d>ui_inv_sort_ammo_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="132" y="0" width="44" height="33" stretch="1" id="armor" hint="st_inv_sort_armor_hint">
+			<texture_e>ui_inv_sort_armor_e</texture_e>
+			<texture_h>ui_inv_sort_armor_h</texture_h>
+			<texture_t>ui_inv_sort_armor_t</texture_t>
+			<texture_d>ui_inv_sort_armor_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="176" y="0" width="44" height="33" stretch="1" id="devices" hint="st_inv_sort_devices_hint">
+			<texture_e>ui_inv_sort_devices_e</texture_e>
+			<texture_h>ui_inv_sort_devices_h</texture_h>
+			<texture_t>ui_inv_sort_devices_t</texture_t>
+			<texture_d>ui_inv_sort_devices_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="220" y="0" width="44" height="33" stretch="1" id="consumables" hint="st_inv_sort_consumables_hint">
+			<texture_e>ui_inv_sort_consumables_e</texture_e>
+			<texture_h>ui_inv_sort_consumables_h</texture_h>
+			<texture_t>ui_inv_sort_consumables_t</texture_t>
+			<texture_d>ui_inv_sort_consumables_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="264" y="0" width="44" height="33" stretch="1" id="artefacts" hint="st_inv_sort_artefacts_hint">
+			<texture_e>ui_inv_sort_artefacts_e</texture_e>
+			<texture_h>ui_inv_sort_artefacts_h</texture_h>
+			<texture_t>ui_inv_sort_artefacts_t</texture_t>
+			<texture_d>ui_inv_sort_artefacts_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="308" y="0" width="44" height="33" stretch="1" id="attachments" hint="st_inv_sort_attachments_hint">
+			<texture_e>ui_inv_sort_attachments_e</texture_e>
+			<texture_h>ui_inv_sort_attachments_h</texture_h>
+			<texture_t>ui_inv_sort_attachments_t</texture_t>
+			<texture_d>ui_inv_sort_attachments_e</texture_d>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+	</inventory_sort_tabs>
+
+	<!-- ordering -->
+<inventory_sort_order_tabs_container_upgrade 			x="662" y="110" width="352" height="40"/>
+	<inventory_sort_order_tabs_container_trade_actor_bag 	x="662" y="333" width="352" height="40"/>
+	<inventory_sort_order_tabs_container_trade_partner_bag 	x="14" 	y="333" width="352" height="40"/>
+	<inventory_sort_order_tabs_container_deadbody_bag 		x="14" 	y="110" width="352" height="40"/>
+
+	<inventory_sort_order_tabs x="662" y="110" width="352" height="40">
+		<button x="0" y="0" width="50" height="33" stretch="1" id="general" hint="st_inv_sort_order_general_hint">
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_general</text>
+			<texture_e>ui_inv_sort_order_general_e</texture_e>
+			<texture_h>ui_inv_sort_order_general_h</texture_h>
+			<texture_t>ui_inv_sort_order_general_t</texture_t>
+			<texture_d>ui_inv_sort_order_general_d</texture_d>
+			<text_color>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
+			</text_color>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="50" y="0" width="50" height="33" stretch="1" id="by_type" hint="st_inv_sort_order_by_type_hint">
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_type</text>
+			<texture_e>ui_inv_sort_order_by_type_e</texture_e>
+			<texture_h>ui_inv_sort_order_by_type_h</texture_h>
+			<texture_t>ui_inv_sort_order_by_type_t</texture_t>
+			<texture_d>ui_inv_sort_order_by_type_d</texture_d>
+			<text_color>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
+			</text_color>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="100" y="0" width="50" height="33" stretch="1" id="by_weight" hint="st_inv_sort_order_by_weight_hint">
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_weight</text>
+			<texture_e>ui_inv_sort_order_by_weight_e</texture_e>
+			<texture_h>ui_inv_sort_order_by_weight_h</texture_h>
+			<texture_t>ui_inv_sort_order_by_weight_t</texture_t>
+			<texture_d>ui_inv_sort_order_by_weight_d</texture_d>
+			<text_color>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
+			</text_color>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="150" y="0" width="50" height="33" stretch="1" id="by_condition" hint="st_inv_sort_order_by_condition_hint">
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_condition</text>
+			<texture_e>ui_inv_sort_order_by_condition_e</texture_e>
+			<texture_h>ui_inv_sort_order_by_condition_h</texture_h>
+			<texture_t>ui_inv_sort_order_by_condition_t</texture_t>
+			<texture_d>ui_inv_sort_order_by_condition_d</texture_d>
+			<text_color>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
+			</text_color>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="200" y="0" width="50" height="33" stretch="1" id="by_cost" hint="st_inv_sort_order_by_cost_hint">
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_cost</text>
+			<texture_e>ui_inv_sort_order_by_cost_e</texture_e>
+			<texture_h>ui_inv_sort_order_by_cost_h</texture_h>
+			<texture_t>ui_inv_sort_order_by_cost_t</texture_t>
+			<texture_d>ui_inv_sort_order_by_cost_d</texture_d>
+			<text_color>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
+			</text_color>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="250" y="0" width="50" height="33" stretch="1" id="by_novelty" hint="st_inv_sort_order_by_novelty_hint">
+			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_novelty</text>
+			<texture_e>ui_inv_sort_order_by_novelty_e</texture_e>
+			<texture_h>ui_inv_sort_order_by_novelty_h</texture_h>
+			<texture_t>ui_inv_sort_order_by_novelty_t</texture_t>
+			<texture_d>ui_inv_sort_order_by_novelty_d</texture_d>
+			<text_color>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
+			</text_color>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+		<button x="300" y="0" width="52" height="33" stretch="1" id="by_importance" hint="st_inv_sort_order_by_importance_hint">
+			<text align="c" vert_align="c" x="0" y="0" width="52" height="33" font="hd_title_16">st_inv_sort_order_by_importance</text>
+			<texture_e>ui_inv_sort_order_by_importance_e</texture_e>
+			<texture_h>ui_inv_sort_order_by_importance_h</texture_h>
+			<texture_t>ui_inv_sort_order_by_importance_t</texture_t>
+			<texture_d>ui_inv_sort_order_by_importance_d</texture_d>
+			<text_color>
+				<e r="150" g="138" b="122"/>
+				<h r="222" g="196" b="150"/>
+				<t r="244" g="228" b="200"/>
+				<d r="112" g="106" b="98"/>
+			</text_color>
+			<sound_t>interface\inv_open</sound_t>
+		</button>
+	</inventory_sort_order_tabs>
+</w>

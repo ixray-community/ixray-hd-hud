@@ -1,0 +1,4 @@
+name: HdHudCoP
+platform: cop
+script: hd_hud_settings.script
+depends: HdHudBase

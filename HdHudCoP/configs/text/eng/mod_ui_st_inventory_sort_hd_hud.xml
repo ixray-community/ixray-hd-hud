@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="st_inv_sort_all" override="add">
+		<text>All</text>
+	</string>
+	<string id="st_inv_sort_all_hint" override="add">
+		<text>Show all items</text>
+	</string>
+	<string id="st_inv_sort_weapons" override="add">
+		<text>Weapons</text>
+	</string>
+	<string id="st_inv_sort_weapons_hint" override="add">
+		<text>Show weapons only</text>
+	</string>
+	<string id="st_inv_sort_ammo" override="add">
+		<text>Ammo</text>
+	</string>
+	<string id="st_inv_sort_ammo_hint" override="add">
+		<text>Show ammo only</text>
+	</string>
+	<string id="st_inv_sort_armor" override="add">
+		<text>Armor</text>
+	</string>
+	<string id="st_inv_sort_armor_hint" override="add">
+		<text>Show armor only</text>
+	</string>
+	<string id="st_inv_sort_devices" override="add">
+		<text>Devices</text>
+	</string>
+	<string id="st_inv_sort_devices_hint" override="add">
+		<text>Show devices only</text>
+	</string>
+	<string id="st_inv_sort_consumables" override="add">
+		<text>Consumables</text>
+	</string>
+	<string id="st_inv_sort_consumables_hint" override="add">
+		<text>Show consumables only</text>
+	</string>
+	<string id="st_inv_sort_artefacts" override="add">
+		<text>Trophies</text>
+	</string>
+	<string id="st_inv_sort_artefacts_hint" override="add">
+		<text>Show only artifacts</text>
+	</string>
+	<string id="st_inv_sort_attachments" override="add">
+		<text>Attachments</text>
+	</string>
+	<string id="st_inv_sort_attachments_hint" override="add">
+		<text>Show attachments only</text>
+	</string>
+	<string id="st_inv_sort_order_general" override="replace">
+		<text>General</text>
+	</string>
+	<string id="st_inv_sort_order_by_type" override="replace">
+		<text>By type</text>
+	</string>
+	<string id="st_inv_sort_order_by_type_hint" override="replace">
+		<text>Sort by type. Click again or press Alt to cycle type focus</text>
+	</string>
+	<string id="st_inv_sort_order_by_weight" override="replace">
+		<text>By weight</text>
+	</string>
+	<string id="st_inv_sort_order_by_weight_hint" override="replace">
+		<text>Sort by weight. Click again or press Alt to invert direction</text>
+	</string>
+	<string id="st_inv_sort_order_by_condition" override="replace">
+		<text>Condition</text>
+	</string>
+	<string id="st_inv_sort_order_by_condition_hint" override="replace">
+		<text>Sort by condition. Click again or press Alt to invert direction</text>
+	</string>
+	<string id="st_inv_sort_order_by_cost" override="replace">
+		<text>By cost</text>
+	</string>
+	<string id="st_inv_sort_order_by_cost_hint" override="replace">
+		<text>Sort by cost. Click again or press Alt to invert direction</text>
+	</string>
+	<string id="st_inv_sort_order_by_novelty_hint" override="replace">
+		<text>Sort by take time. Click again or press Alt to invert direction</text>
+	</string>
+	<string id="st_inv_sort_order_by_importance" override="replace">
+		<text>Important</text>
+	</string>
+	<string id="st_inv_sort_order_by_importance_hint" override="replace">
+		<text>Quest items first</text>
+	</string>
+</string_table>

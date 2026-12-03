@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="st_attach_gl_to_rifle" override="replace">
+		<text>прикрепить гранатомет к</text>
+	</string>
+	<string id="st_detach_gl" override="replace">
+		<text>отсоединить гранатомет</text>
+	</string>
+	<string id="st_drop_all" override="replace">
+		<text>выбросить все</text>
+	</string>
+	<string id="st_ui_inv_weight_bar_hint" override="add">
+		<text>%.1f %s / %.1f %s</text>
+	</string>
+	<string id="st_ui_inv_weight_bar_hint_volume" override="add">
+		<text>%.1f %s / %.1f %s\n%.1f / %.1f (x%.2f)</text>
+	</string>
+	<string id="ui_ammo_count" override="replace">
+		<text>Емк. магазина</text>
+	</string>
+	<string id="ui_inv_heavy_weapons" override="replace">
+		<text>Тяжелое</text>
+	</string>
+	<string id="ui_inv_last_buy" override="replace">
+		<text>Купить последний приобретенный набор</text>
+	</string>
+	<string id="ui_inv_thirst" override="add">
+		<text>Жажда</text>
+	</string>
+	<string id="ui_st_preset_stored_to" override="replace">
+		<text>Приобретенный набор сохранен как</text>
+	</string>
+	<string id="st_put_in_quick_slot_1" override="add">
+		<text>положить в слот 1</text>
+	</string>
+	<string id="st_put_in_quick_slot_2" override="add">
+		<text>положить в слот 2</text>
+	</string>
+	<string id="st_put_in_quick_slot_3" override="add">
+		<text>положить в слот 3</text>
+	</string>
+	<string id="st_put_in_quick_slot_4" override="add">
+		<text>положить в слот 4</text>
+	</string>
+</string_table>
