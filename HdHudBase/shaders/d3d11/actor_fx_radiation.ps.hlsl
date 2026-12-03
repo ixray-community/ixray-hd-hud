@@ -6,7 +6,6 @@ uniform float4 actor_fx_params[6];
 
 static const float RadiationBaseHeight = 1080.0f;
 static const float RadiationDotCell = 4.0f;
-static const float RadiationStreakHeight = 6.0f;
 
 float RadiationHash21(float2 Value)
 {
@@ -44,30 +43,6 @@ float RadiationDot(float2 Pixel, float Frame, float Probability)
     return saturate(1.0f - length(Pixel - Center) / Radius) * Brightness;
 }
 
-float RadiationStreak(float2 Pixel, float Frame, float Probability, float Length)
-{
-    float2 CellSize = float2(Length, RadiationStreakHeight);
-    float2 Cell = floor(Pixel / CellSize);
-    float4 Seed = RadiationHash42(Cell * float2(1.7f, 2.3f) + Frame * float2(7.31f, 13.9f) + 101.0f);
-
-    [branch]
-    if (Seed.x >= Probability)
-    {
-        return 0.0f;
-    }
-
-    float2 Local = Pixel - Cell * CellSize;
-    float StartX = Seed.y * 0.3f * Length;
-    float EndX = Length * lerp(0.6f, 1.0f, Seed.z);
-    float Slope = (Seed.w - 0.5f) * 4.0f / Length;
-    float LineY = RadiationStreakHeight * 0.5f + Slope * (Local.x - Length * 0.5f);
-    float Along = saturate((Local.x - StartX) / max(EndX - StartX, 1.0f));
-    float Inside = step(StartX, Local.x) * step(Local.x, EndX);
-    float Taper = 0.5f + 0.5f * sin(Along * 3.14159265f);
-    float Brightness = lerp(0.55f, 1.0f, frac(Seed.x / max(Probability, 0.00001f)));
-    return saturate(1.0f - abs(Local.y - LineY) / 0.9f) * Inside * Taper * Brightness;
-}
-
 float4 main(PSInputFullscreen I) : SV_Target
 {
     float Intensity = saturate(actor_fx.x);
@@ -94,7 +69,7 @@ float4 main(PSInputFullscreen I) : SV_Target
     Uv += Wave * Nausea.y * NauseaWeight * Radial * screen_res.zw;
 
     float2 Kick = RadiationHash42(float2(Frame, 3.7f)).xy - 0.5f;
-    Uv += Kick * Extra.z * 40.0f * Flash * screen_res.zw;
+    Uv += Kick * Extra.z * 40.0f * Flash * Radial * screen_res.zw;
 
     float EdgeMask = smoothstep(Edges.z, Edges.z + max(Edges.w, 0.01f), EdgeShape) * Intensity;
 
@@ -131,10 +106,8 @@ float4 main(PSInputFullscreen I) : SV_Target
     [branch]
     if (Density > 0.0f)
     {
-        float StreakChance = Density * Sparks.z;
         float SparkValue = RadiationDot(Pixel, Frame, Density);
-        SparkValue = max(SparkValue, RadiationStreak(Pixel, Frame, StreakChance, Sparks.w));
-        SparkValue = max(SparkValue, RadiationStreak(Pixel.yx, Frame + 0.5f, StreakChance, Sparks.w));
+        SparkValue = max(SparkValue, RadiationDot(Pixel + 2.0f, Frame + 0.5f, Density * Sparks.z));
 
         float3 SparkColor = lerp(Spark.rgb, 1.0f, SparkValue * SparkValue);
         Color += SparkColor * SparkValue * Spark.a * (1.0f + 0.6f * Flash);
