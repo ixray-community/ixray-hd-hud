@@ -1,0 +1,41 @@
+![actor_state_effects]
+>profiles			= actor_fx_thirst, actor_fx_intoxication
+
+[actor_fx_thirst]
+source				= thirst
+start				= 0.40
+full				= 0.0
+smooth				= true
+attack				= 0.5
+release				= 0.8
+shaders				= actor_fx_thirst_dryness
+replaces			= thirst_pp
+
+[actor_fx_thirst_dryness]
+shader				= actor_fx_thirst
+order				= 95
+param0				= 0.55, 0.90, 0.25, 0.00
+param1				= 1.10, 0.98, 0.80, 0.45
+param2				= 0.12, 0.10, 0.92, 0.35
+param3				= 2.50, 1.60, 0.18, 0.75
+
+[actor_fx_intoxication]
+source				= intoxication
+start				= 0.10
+full				= 1.00
+attack				= 0.6
+release				= 0.4
+shaders				= actor_fx_intoxication_nausea
+flash				= rise
+flash_threshold		= 0.05
+flash_gain			= 3.0
+flash_decay			= 1.2
+replaces			= intoxication_pp
+
+[actor_fx_intoxication_nausea]
+shader				= actor_fx_intoxication
+order				= 115
+param0				= 3.00, 9.00, 0.45, 0.35
+param1				= 1.06, 1.00, 0.62, 0.55
+param2				= 0.09, 0.62, 0.22, 7.00
+param3				= 0.25, 0.65, 0.55, 0.25
