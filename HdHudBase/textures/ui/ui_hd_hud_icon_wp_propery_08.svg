@@ -1,0 +1,8 @@
+<svg width="190" height="190" viewBox="0 0 190 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5">
+<rect x="10" y="10" width="170" height="170" rx="4" fill="#DADADA" fill-opacity="0.2" stroke="#DADADA" stroke-width="10"/>
+</g>
+<rect x="28" y="52" width="134" height="32" rx="6" stroke="#DADADA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="95" cy="124" r="26" stroke="#DADADA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 84V98" stroke="#DADADA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

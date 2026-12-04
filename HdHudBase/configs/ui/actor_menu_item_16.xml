@@ -33,6 +33,7 @@
 
 	<cell_item_top_static x="0" y="0" width="10" height="10">
 		<texture>ui\ui_magnifier</texture>
+		<svg>ui_hd_hud_icon_magnifier.svg</svg>
 	</cell_item_top_static>
 
 	<condition_params x="0" y="0" width="318" height="22">
@@ -318,7 +319,7 @@
 		<main_frame x="0" y="0" width="350" height="100"/>
 
 		<background_frame x="0" y="0" width="350" height="100">
-			<texture>ui_hd_hud_tip_frame</texture>
+			<texture>ui_inGame2_hint_wnd_main_window</texture>
 		</background_frame>
 
 		<info_name x="16" y="14" width="318" height="20" complex_mode="1">
@@ -353,6 +354,7 @@
 
 	<cell_item_text x="0" y="0" width="17" height="16" stretch="1" anchor="bottom_right" override="replace">
 		<texture a="255">ui_item_count_back_2</texture>
+		<svg>ui_hd_hud_icon_item_count_back_2.svg</svg>
 		<text x="0" y="0" width="17" height="16" font="hd_text_16" color="hd_text" align="c" vert_align="c">
 			<shadows thickness="0.75" r="0" g="0" b="0" a="255"/>
 		</text>
@@ -360,14 +362,17 @@
 
 	<cell_item_mark x="1" y="1" width="12" height="15" stretch="1">
 		<texture a="130">ui_icons_newPDA_perssign_h</texture>
+		<svg>ui_hd_hud_icon_cell_mark.svg</svg>
 	</cell_item_mark>
 
 	<cell_item_upgrade x="1" y="1" width="13" height="16" stretch="1">
 		<texture a="180">ui_upgrade_arrow2</texture>
+		<svg>ui_hd_hud_icon_upgrade_arrow2.svg</svg>
 	</cell_item_upgrade>
 
 	<cell_item_custom_mark x="1" y="1" width="13" height="16" stretch="1">
 		<texture>ui\ui_ix-ray_team_logo</texture>
+		<svg>ui_hd_hud_icon_ix_ray_team_logo.svg</svg>
 	</cell_item_custom_mark>
 
 	<cell_item_custom_text x="1" y="1" width="24" height="16" stretch="1">
@@ -390,6 +395,7 @@
 		<percent_display>
 			<background width="24" height="16" stretch="1">
 				<texture a="255">ui_inGame2_inventory_percent_status</texture>
+				<svg>ui_hd_hud_icon_inventory_percent_status.svg</svg>
 			</background>
 			<text x="0" y="0" width="24" height="16" font="hd_text_16" format="portion" portion_gradient="1" align="c" vert_align="c">
 				<shadows thickness="0.75" r="0" g="0" b="0" a="255"/>
