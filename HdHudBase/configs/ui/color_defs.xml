@@ -1,4 +1,5 @@
 <colors>
+	<shadow name="hd_drop_soft" dy="1.2" thickness="0" r="0" g="0" b="0" a="80"/>
 	<color name="hd_title" r="242" g="244" b="245"/>
 	<color name="hd_text" r="222" g="226" b="228"/>
 	<color name="hd_secondary" r="166" g="175" b="183"/>

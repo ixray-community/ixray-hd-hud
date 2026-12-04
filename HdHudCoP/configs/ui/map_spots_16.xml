@@ -5,17 +5,17 @@
 #include "ui\map_spots_complex.xml"
 
 		<quest_pointer x="0" y="0" width="11" height="24" heading="1" alignment="c">
-				<texture a="255" r="255" g="255" b="255">ui_hud_map_arrow<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture a="255" r="255" g="255" b="255">ui_hud_map_arrow<shadows style="hd_drop_soft"/></texture>
 		</quest_pointer>
 		<quest_pointer2 x="0" y="0" width="11" height="24" heading="1" alignment="c">
-				<texture a="255" r="242" g="231" b="11">ui_hud_map_arrow<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture a="255" r="242" g="231" b="11">ui_hud_map_arrow<shadows style="hd_drop_soft"/></texture>
 		</quest_pointer2>
 
 		<quest_pointer_small x="0" y="0" width="5" height="12" heading="1" alignment="c">
-				<texture a="255" >ui_hud_map_arrow<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture a="255" >ui_hud_map_arrow<shadows style="hd_drop_soft"/></texture>
 		</quest_pointer_small>
 		<combat_pointer x="0" y="0" width="11" height="24" heading="1" alignment="c">
-				<texture a="255" color="red">ui_hud_map_arrow<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture a="255" color="red">ui_hud_map_arrow<shadows style="hd_drop_soft"/></texture>
 		</combat_pointer>
 
 		<crlc_big>
@@ -44,10 +44,10 @@
 				<mini_map spot="blue_mini_spot" pointer="quest_pointer"/>
 		</blue_location>
 		<blue_spot  x="0" y="0" width="32" height="32" stretch="1" alignment="c" xform_anim="map_spot_new_xform" xform_anim_cyclic="0">
-				<texture>ui_icons_mapPDA_persBig_e<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_icons_mapPDA_persBig_e<shadows style="hd_drop_soft"/></texture>
 		</blue_spot>
 		<blue_mini_spot  x="0" y="0" width="11" height="11" stretch="1" alignment="c" xform_anim="map_spot_new_xform" xform_anim_cyclic="0">
-				<texture>ui_icons_newPDA_SmallBlue<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_icons_newPDA_SmallBlue<shadows style="hd_drop_soft"/></texture>
 				<texture_below r="255" g="255" b="255">ui_mini_sn_spot_below</texture_below>
 				<texture_above r="255" g="255" b="255">ui_mini_sn_spot_above</texture_above>
 		</blue_mini_spot>
@@ -57,10 +57,10 @@
 				<mini_map spot="green_mini_spot" pointer="quest_pointer"/>
 		</green_location>
 		<green_spot  x="0" y="0" width="32" height="32" stretch="1" alignment="c" xform_anim="map_spot_new_xform" xform_anim_cyclic="0">
-				<texture>ui_icons_mapPDA_persBig_h<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_icons_mapPDA_persBig_h<shadows style="hd_drop_soft"/></texture>
 		</green_spot>
 		<green_mini_spot  x="0" y="0" width="11" height="11" stretch="1" alignment="c" xform_anim="map_spot_new_xform" xform_anim_cyclic="0">
-				<texture>ui_icons_newPDA_SmallGreen<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_icons_newPDA_SmallGreen<shadows style="hd_drop_soft"/></texture>
 				<texture_below r="0" g="255" b="0">ui_mini_sn_spot_below</texture_below>
 				<texture_above r="0" g="255" b="0">ui_mini_sn_spot_above</texture_above>
 		</green_mini_spot>
@@ -70,25 +70,25 @@
 				<mini_map spot="red_mini_spot" pointer="quest_pointer"/>
 		</red_location>
 		<red_spot  x="0" y="0" width="32" height="32" stretch="1" alignment="c" xform_anim="map_spot_new_xform" xform_anim_cyclic="0">
-				<texture>ui_icons_mapPDA_mark_t<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_icons_mapPDA_mark_t<shadows style="hd_drop_soft"/></texture>
 		</red_spot>
 		<red_mini_spot  x="0" y="0" width="11" height="11" stretch="1" alignment="c" xform_anim="map_spot_new_xform" xform_anim_cyclic="0">
-				<texture>ui_icons_newPDA_SmallRed<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_icons_newPDA_SmallRed<shadows style="hd_drop_soft"/></texture>
 				<texture_below r="255" g="0" b="0">ui_mini_sn_spot_below</texture_below>
 				<texture_above r="255" g="0" b="0">ui_mini_sn_spot_above</texture_above>
 		</red_mini_spot>
 
 
 		<level_map_spot_border x="0" y="0" width="37" height="37" alignment="c" stretch="1" xform_anim="map_spot_border_xform" xform_anim_cyclic="1">
-			<texture a="0">ui_pda2_hl_quest_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture a="0">ui_pda2_hl_quest_base<shadows style="hd_drop_soft"/></texture>
 		</level_map_spot_border>
 
 		<mini_map_spot_border x="0" y="0" width="18" height="18" alignment="c" stretch="1" xform_anim="map_spot_border_xform" xform_anim_cyclic="1">
-			<texture a="0">ui_pda2_hl_quest_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture a="0">ui_pda2_hl_quest_base<shadows style="hd_drop_soft"/></texture>
 		</mini_map_spot_border>
 
 		<complex_map_spot_border x="0" y="0" width="37" height="37" alignment="c" stretch="1" xform_anim="map_spot_border_xform" xform_anim_cyclic="1">
-			<texture a="0">ui_pda2_hl_quest_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture a="0">ui_pda2_hl_quest_base<shadows style="hd_drop_soft"/></texture>
 		</complex_map_spot_border>
 
 
@@ -110,56 +110,56 @@
 				<level_map spot="level_changer_up_spot" pointer="quest_pointer"/>
 		</level_changer_up>
 		<level_changer_up_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="1">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_up_spot>
 
 		<level_changer_up_right>
 				<level_map spot="level_changer_up_right_spot" pointer="quest_pointer"/>
 		</level_changer_up_right>
 		<level_changer_up_right_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="-45">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_up_right_spot>
 
 		<level_changer_right>
 				<level_map spot="level_changer_right_spot" pointer="quest_pointer"/>
 		</level_changer_right>
 		<level_changer_right_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="-90">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_right_spot>
 
 		<level_changer_right_down>
 				<level_map spot="level_changer_right_down_spot" pointer="quest_pointer"/>
 		</level_changer_right_down>
 		<level_changer_right_down_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="-135">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_right_down_spot>
 
 		<level_changer_down>
 				<level_map spot="level_changer_down_spot" pointer="quest_pointer"/>
 		</level_changer_down>
 		<level_changer_down_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="180">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_down_spot>
 
 		<level_changer_down_left>
 				<level_map spot="level_changer_down_left_spot" pointer="quest_pointer"/>
 		</level_changer_down_left>
 		<level_changer_down_left_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="135">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_down_left_spot>
 
 		<level_changer_left>
 				<level_map spot="level_changer_left_spot" pointer="quest_pointer"/>
 		</level_changer_left>
 		<level_changer_left_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="90">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_left_spot>
 
 		<level_changer_left_up>
 				<level_map spot="level_changer_left_up_spot" pointer="quest_pointer"/>
 		</level_changer_left_up>
 		<level_changer_left_up_spot x="0" y="0" width="19" height="21" alignment="c" location_level="1" heading_angle="45">
-				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="10" g="250" b="250">ui_pda2_exit_point<shadows style="hd_drop_soft"/></texture>
 		</level_changer_left_up_spot>
 
 
@@ -168,14 +168,14 @@
 				<mini_map spot="treasure_spot_mini"/>
 		</treasure>
 		<treasure_spot width="31.2" height="31.2" alignment="c" stretch="1">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass><!-- scale="1" scale_min="1.1" scale_max="3.1" light_anim="map_spot_secrets" la_cyclic="0" la_texture="1" la_text="0" la_alpha="1"-->
+				<compass><shadows style="hd_drop_soft"/></compass><!-- scale="1" scale_min="1.1" scale_max="3.1" light_anim="map_spot_secrets" la_cyclic="0" la_texture="1" la_text="0" la_alpha="1"-->
 				<svg>ui_RP2_Stash.svg</svg>
-				<texture>ui_inGame2_PDA_icon_secret<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture>ui_inGame2_PDA_icon_secret<shadows style="hd_drop_soft"/></texture>
 		</treasure_spot>
 		<treasure_spot_mini width="28.8" height="31.2" alignment="c" stretch="1">
 				<svg>ui_RP2_Stash.svg</svg>
-				<texture>ui_inGame2_PDA_icon_secret<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Stash.svg">ui_inGame2_PDA_icon_secret<shadows thickness="0.56" r="0" g="0" b="0" a="110"/>
+				<texture>ui_inGame2_PDA_icon_secret<shadows style="hd_drop_soft"/></texture>
+				<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Stash.svg">ui_inGame2_PDA_icon_secret<shadows style="hd_drop_soft"/>
 				</compass>
 		</treasure_spot_mini>
 
@@ -184,20 +184,20 @@
 				<mini_map spot="personal_spot_mini"/>
 		</personal_spot>
 		<personal_spot_main width="28.8" height="31.2" alignment="c" stretch="1">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_RP2_personal_spot.svg</svg>
-				<texture>ui_inGame2_PDA_personal_spot<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture>ui_inGame2_PDA_personal_spot<shadows style="hd_drop_soft"/></texture>
 				<static_border x="-13.7" y="-12.5" width="56.2" height="56.2" stretch="1" location_level="-1">
 						<texture r="0" g="229" b="255" shader="ui_spot_sonar">ui\ui_actor_wave_mask</texture>
 				</static_border>
 		</personal_spot_main>
 		<personal_spot_mini width="31.2" height="31.2" alignment="c" stretch="1">
 				<svg>ui_RP2_personal_spot.svg</svg>
-				<texture>ui_inGame2_PDA_personal_spot<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture>ui_inGame2_PDA_personal_spot<shadows style="hd_drop_soft"/></texture>
 				<static_border x="-12.5" y="-12.5" width="56.2" height="56.2" stretch="1" location_level="-1">
 						<texture r="0" g="229" b="255" shader="ui_spot_sonar">ui\ui_actor_wave_mask</texture>
 				</static_border>
-				<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_personal_spot.svg">ui_inGame2_PDA_personal_spot<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_personal_spot.svg">ui_inGame2_PDA_personal_spot<shadows style="hd_drop_soft"/></compass>
 		</personal_spot_mini>
 
 		<alife_combat_fight>
@@ -205,10 +205,10 @@
 				<mini_map spot="alife_combat_fight_spot_mini"/>
 		</alife_combat_fight>
 		<alife_combat_fight_spot  x="0" y="0" width="5" height="5" alignment="c" stretch="1" scale="1" scale_min="1" scale_max="3">
-				<texture>ui_mapQuest_gold<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_mapQuest_gold<shadows style="hd_drop_soft"/></texture>
 		</alife_combat_fight_spot>
 		<alife_combat_fight_spot_mini  x="0" y="0" width="15" height="15" alignment="c" stretch="1" scale="1" scale_min="1" scale_max="3">
-				<texture>ui_sm_mapQuest_gold<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_sm_mapQuest_gold<shadows style="hd_drop_soft"/></texture>
 				<compass max_dist="150" vert_align="center"></compass>
 		</alife_combat_fight_spot_mini>
 
@@ -217,10 +217,10 @@
 				<mini_map spot="alife_combat_help_spot_mini"/>
 		</alife_combat_help>
 		<alife_combat_help_spot  x="0" y="0" width="5" height="5" alignment="c" stretch="1" scale="1" scale_min="1" scale_max="3">
-				<texture>ui_mapQuest_gold<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_mapQuest_gold<shadows style="hd_drop_soft"/></texture>
 		</alife_combat_help_spot>
 		<alife_combat_help_spot_mini  x="0" y="0" width="15" height="15" alignment="c" stretch="1" scale="1" scale_min="1" scale_max="3">
-				<texture>ui_sm_mapQuest_gold<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_sm_mapQuest_gold<shadows style="hd_drop_soft"/></texture>
 				<compass max_dist="150" vert_align="center"></compass>
 		</alife_combat_help_spot_mini>
 
@@ -229,10 +229,10 @@
 				<mini_map spot="alife_combat_attack_spot_mini"/>
 		</alife_combat_attack>
 		<alife_combat_attack_spot  x="0" y="0" width="5" height="5" alignment="c" stretch="1" scale="1" scale_min="1" scale_max="3">
-				<texture>ui_mapQuest_gold<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_mapQuest_gold<shadows style="hd_drop_soft"/></texture>
 		</alife_combat_attack_spot>
 		<alife_combat_attack_spot_mini  x="0" y="0" width="15" height="15" alignment="c" stretch="1" scale="1" scale_min="1" scale_max="3">
-				<texture>ui_sm_mapQuest_gold<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_sm_mapQuest_gold<shadows style="hd_drop_soft"/></texture>
 				<compass max_dist="150" vert_align="center"></compass>
 		</alife_combat_attack_spot_mini>
 
@@ -240,7 +240,7 @@
 				<level_map spot="alife_combat_spot"/>
 		</alife_combat>
 		<alife_combat_spot x="0" y="0" width="32" height="32" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-				<texture>ui_alife_combat<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture>ui_alife_combat<shadows style="hd_drop_soft"/></texture>
 		</alife_combat_spot>
 
 		<debug_stalker hint="invalid hint">
@@ -249,70 +249,70 @@
 
 
 		<debug_stalker_spot width="3" height="3" alignment="c">
-				<texture r="50" g="255" b="0">ui_minimap_point<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="50" g="255" b="0">ui_minimap_point<shadows style="hd_drop_soft"/></texture>
 		</debug_stalker_spot>
 
 			<alife_presentation_faction_duty>
 			<level_map spot="alife_presentation_faction_duty_spot"/>
 			</alife_presentation_faction_duty>
 			<alife_presentation_faction_duty_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="0" g="0" b="255">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="0" g="0" b="255">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_duty_spot>
 
 			<alife_presentation_faction_dolg>
 			<level_map spot="alife_presentation_faction_dolg_spot"/>
 			</alife_presentation_faction_dolg>
 			<alife_presentation_faction_dolg_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="0" g="0" b="255">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="0" g="0" b="255">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_dolg_spot>
 
 			<alife_presentation_faction_freedom>
 			<level_map spot="alife_presentation_faction_freedom_spot"/>
 			</alife_presentation_faction_freedom>
 			<alife_presentation_faction_freedom_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="128" g="255" b="0">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="128" g="255" b="0">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_freedom_spot>
 
 			<alife_presentation_faction_bandit>
 			<level_map spot="alife_presentation_faction_bandit_spot"/>
 			</alife_presentation_faction_bandit>
 			<alife_presentation_faction_bandit_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="255" g="255" b="0">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="255" g="255" b="0">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_bandit_spot>
 
 			<alife_presentation_faction_killer>
 			<level_map spot="alife_presentation_faction_killer_spot"/>
 			</alife_presentation_faction_killer>
 			<alife_presentation_faction_killer_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="0" g="128" b="128">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="0" g="128" b="128">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_killer_spot>
 
 			<alife_presentation_faction_army>
 			<level_map spot="alife_presentation_faction_army_spot"/>
 			</alife_presentation_faction_army>
 			<alife_presentation_faction_army_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="128" g="128" b="0">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="128" g="128" b="0">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_army_spot>
 
 			<alife_presentation_faction_monster>
 			<level_map spot="alife_presentation_faction_monster_spot"/>
 			</alife_presentation_faction_monster>
 			<alife_presentation_faction_monster_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="255" g="0" b="0">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="255" g="0" b="0">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_monster_spot>
 
 			<alife_presentation_faction_zombied>
 			<level_map spot="alife_presentation_faction_zombied_spot"/>
 			</alife_presentation_faction_zombied>
 			<alife_presentation_faction_zombied_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="255" g="128" b="0">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="255" g="128" b="0">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_zombied_spot>
 
 			<alife_presentation_faction_stalker>
 			<level_map spot="alife_presentation_faction_stalker_spot"/>
 			</alife_presentation_faction_stalker>
 			<alife_presentation_faction_stalker_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1">
-			<texture x="720" y="630" width="128" height="128" r="255" g="128" b="255">ui\ui_common<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture x="720" y="630" width="128" height="128" r="255" g="128" b="255">ui\ui_common<shadows style="hd_drop_soft"/></texture>
 			</alife_presentation_faction_stalker_spot>
 
 			<alife_presentation_faction_monolith>
@@ -326,7 +326,7 @@
 	<level_map spot="alife_presentation_smart_spot"/>
 	</alife_presentation_smart>
 	<alife_presentation_smart_spot x="0" y="0" width="64" height="64" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="255" g="255" b="255" a="0">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="255" g="255" b="255" a="0">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_spot>
 
 
@@ -334,24 +334,24 @@
 	<level_map spot="alife_presentation_smart_default_none_spot"/>
 	</alife_presentation_smart_default_none>
 	<alife_presentation_smart_default_none_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="50" g="50" b="50">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="50" g="50" b="50">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_default_none_spot>
 	<alife_presentation_smart_territory_none>
 	<level_map spot="alife_presentation_smart_territory_none_spot"/>
 	</alife_presentation_smart_territory_none>
 
 	<alife_presentation_smart_territory_none_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="50" g="50" b="50">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="50" g="50" b="50">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_territory_none_spot>
 	<alife_presentation_smart_base_none>
 	<level_map spot="alife_presentation_smart_base_none_spot"/>
 	<mini_map spot="alife_presentation_smart_base_none_spot_mini"/>
 	</alife_presentation_smart_base_none>
 	<alife_presentation_smart_base_none_spot x="0" y="0" width="21" height="21" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="0" location_level="0">
-	<texture r="50" g="50" b="50">ui_pda2_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="50" g="50" b="50">ui_pda2_base<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_base_none_spot>
 		<alife_presentation_smart_base_none_spot_mini  x="0" y="0" width="15" height="15" alignment="c" stretch="1" scale="0" scale_min="1" scale_max="3" location_level="0">
-				<texture r="50" g="50" b="50">ui_mmap_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="50" g="50" b="50">ui_mmap_base<shadows style="hd_drop_soft"/></texture>
 				<compass max_dist="5" vert_align="center"></compass>
 		</alife_presentation_smart_base_none_spot_mini>
 
@@ -359,36 +359,36 @@
 	<level_map spot="alife_presentation_smart_science_none_spot"/>
 	</alife_presentation_smart_science_none>
 	<alife_presentation_smart_science_none_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="50" g="50" b="50">ui_pda2_pt_science<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="50" g="50" b="50">ui_pda2_pt_science<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_science_none_spot>
 	<alife_presentation_smart_resource_none>
 	<level_map spot="alife_presentation_smart_none_resource_spot"/>
 	</alife_presentation_smart_resource_none>
 	<alife_presentation_smart_none_resource_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="50" g="50" b="50">ui_pda2_pt_resource<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="50" g="50" b="50">ui_pda2_pt_resource<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_none_resource_spot>
 
 	<alife_presentation_smart_default_friend>
 	<level_map spot="alife_presentation_smart_default_friend_spot"/>
 	</alife_presentation_smart_default_friend>
 	<alife_presentation_smart_default_friend_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="122" g="204" b="102">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="122" g="204" b="102">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_default_friend_spot>
 	<alife_presentation_smart_territory_friend>
 	<level_map spot="alife_presentation_smart_territory_friend_spot"/>
 	</alife_presentation_smart_territory_friend>
 	<alife_presentation_smart_territory_friend_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="122" g="204" b="102">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="122" g="204" b="102">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_territory_friend_spot>
 	<alife_presentation_smart_base_friend>
 	<level_map spot="alife_presentation_smart_base_friend_spot"/>
 	<mini_map spot="alife_presentation_smart_base_friend_spot_mini"/>
 	</alife_presentation_smart_base_friend>
 	<alife_presentation_smart_base_friend_spot x="0" y="0" width="21" height="21" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="0" location_level="0">
-	<texture r="122" g="204" b="102">ui_pda2_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="122" g="204" b="102">ui_pda2_base<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_base_friend_spot>
 		<alife_presentation_smart_base_friend_spot_mini  x="0" y="0" width="15" height="15" alignment="c" stretch="1" scale="0" scale_min="1" scale_max="3" location_level="0">
-				<texture r="122" g="204" b="102">ui_mmap_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="122" g="204" b="102">ui_mmap_base<shadows style="hd_drop_soft"/></texture>
 				<compass max_dist="5" vert_align="center"></compass>
 		</alife_presentation_smart_base_friend_spot_mini>
 
@@ -396,36 +396,36 @@
 	<level_map spot="alife_presentation_smart_science_friend_spot"/>
 	</alife_presentation_smart_science_friend>
 	<alife_presentation_smart_science_friend_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="122" g="204" b="102">ui_pda2_pt_science<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="122" g="204" b="102">ui_pda2_pt_science<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_science_friend_spot>
 	<alife_presentation_smart_resource_friend>
 	<level_map spot="alife_presentation_smart_resource_friend_spot"/>
 	</alife_presentation_smart_resource_friend>
 	<alife_presentation_smart_resource_friend_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="122" g="204" b="102">ui_pda2_pt_resource<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="122" g="204" b="102">ui_pda2_pt_resource<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_resource_friend_spot>
 
 	<alife_presentation_smart_default_enemy>
 	<level_map spot="alife_presentation_smart_default_enemy_spot"/>
 	</alife_presentation_smart_default_enemy>
 	<alife_presentation_smart_default_enemy_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="230" g="69" b="69">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="230" g="69" b="69">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_default_enemy_spot>
 	<alife_presentation_smart_territory_enemy>
 	<level_map spot="alife_presentation_smart_territory_enemy_spot"/>
 	</alife_presentation_smart_territory_enemy>
 	<alife_presentation_smart_territory_enemy_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="230" g="69" b="69">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="230" g="69" b="69">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_territory_enemy_spot>
 	<alife_presentation_smart_base_enemy>
 	<level_map spot="alife_presentation_smart_base_enemy_spot"/>
 	<mini_map spot="alife_presentation_smart_base_enemy_spot_mini"/>
 	</alife_presentation_smart_base_enemy>
 	<alife_presentation_smart_base_enemy_spot x="0" y="0" width="21" height="21" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="0" location_level="0">
-	<texture r="230" g="69" b="69">ui_pda2_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="230" g="69" b="69">ui_pda2_base<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_base_enemy_spot>
 		<alife_presentation_smart_base_enemy_spot_mini  x="0" y="0" width="15" height="15" alignment="c" stretch="1" scale="0" scale_min="1" scale_max="3" location_level="0">
-				<texture r="230" g="69" b="69">ui_mmap_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="230" g="69" b="69">ui_mmap_base<shadows style="hd_drop_soft"/></texture>
 				<compass max_dist="5" vert_align="center"></compass>
 		</alife_presentation_smart_base_enemy_spot_mini>
 
@@ -434,13 +434,13 @@
 	<level_map spot="alife_presentation_smart_science_enemy_spot"/>
 	</alife_presentation_smart_science_enemy>
 	<alife_presentation_smart_science_enemy_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="230" g="69" b="69">ui_pda2_pt_science<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="230" g="69" b="69">ui_pda2_pt_science<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_science_enemy_spot>
 	<alife_presentation_smart_resource_enemy>
 	<level_map spot="alife_presentation_smart_resource_enemy_spot"/>
 	</alife_presentation_smart_resource_enemy>
 	<alife_presentation_smart_resource_enemy_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="230" g="69" b="69">ui_pda2_pt_resource<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="230" g="69" b="69">ui_pda2_pt_resource<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_resource_enemy_spot>
 
 
@@ -448,23 +448,23 @@
 	<level_map spot="alife_presentation_smart_default_neutral_spot"/>
 	</alife_presentation_smart_default_neutral>
 	<alife_presentation_smart_default_neutral_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="224" g="230" b="235">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="224" g="230" b="235">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_default_neutral_spot>
 	<alife_presentation_smart_territory_neutral>
 	<level_map spot="alife_presentation_smart_territory_neutral_spot"/>
 	</alife_presentation_smart_territory_neutral>
 	<alife_presentation_smart_territory_neutral_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="224" g="230" b="235">ui_pda2_pt_territory<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="224" g="230" b="235">ui_pda2_pt_territory<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_territory_neutral_spot>
 	<alife_presentation_smart_base_neutral>
 	<level_map spot="alife_presentation_smart_base_neutral_spot"/>
 	<mini_map spot="alife_presentation_smart_base_neutral_spot_mini"/>
 	</alife_presentation_smart_base_neutral>
 	<alife_presentation_smart_base_neutral_spot x="0" y="0" width="21" height="21" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="0" location_level="0">
-	<texture r="224" g="230" b="235">ui_pda2_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="224" g="230" b="235">ui_pda2_base<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_base_neutral_spot>
 		<alife_presentation_smart_base_neutral_spot_mini  x="0" y="0" width="15" height="15" alignment="c" stretch="1" scale="0" scale_min="1" scale_max="3" location_level="0">
-				<texture r="224" g="230" b="235">ui_mmap_base<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="224" g="230" b="235">ui_mmap_base<shadows style="hd_drop_soft"/></texture>
 				<compass max_dist="5" vert_align="center"></compass>
 		</alife_presentation_smart_base_neutral_spot_mini>
 
@@ -473,13 +473,13 @@
 	<level_map spot="alife_presentation_smart_science_neutral_spot"/>
 	</alife_presentation_smart_science_neutral>
 	<alife_presentation_smart_science_neutral_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="224" g="230" b="235">ui_pda2_pt_science<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="224" g="230" b="235">ui_pda2_pt_science<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_science_neutral_spot>
 	<alife_presentation_smart_resource_neutral>
 	<level_map spot="alife_presentation_smart_resource_neutral_spot"/>
 	</alife_presentation_smart_resource_neutral>
 	<alife_presentation_smart_resource_neutral_spot x="0" y="0" width="27" height="27" alignment="c" stretch="1" scale_min="1" scale_max="3" scale="1" location_level="0">
-	<texture r="224" g="230" b="235">ui_pda2_pt_resource<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<texture r="224" g="230" b="235">ui_pda2_pt_resource<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_smart_resource_neutral_spot>
 
 
@@ -491,22 +491,26 @@
 	<mini_map spot="alife_presentation_squad_friend_spot_mini"/>
 	</alife_presentation_squad_friend>
 	<alife_presentation_squad_friend_spot x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="122" g="204" b="102">ui_mmap_squad_leader_2</texture>
+	<svg r="100" g="245" b="15">ui_RP2_squad_leader.svg</svg>
+	<texture r="100" g="245" b="15">ui_mmap_squad_leader_2</texture>
 	</alife_presentation_squad_friend_spot>
 	<alife_presentation_squad_friend_spot_mini x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="122" g="204" b="102">ui_mmap_squad_leader_2</texture>
-	<compass x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="122" g="204" b="102">ui_mmap_squad_leader_2<shadows thickness="0"/></compass>
+	<svg r="100" g="245" b="15">ui_RP2_squad_leader.svg</svg>
+	<texture r="100" g="245" b="15">ui_mmap_squad_leader_2</texture>
+	<compass svg="ui_RP2_squad_leader.svg" x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="100" g="245" b="15">ui_mmap_squad_leader_2<shadows style="hd_drop_soft"/></compass>
 	</alife_presentation_squad_friend_spot_mini>
 
 	<alife_presentation_squad_neutral>
 	<mini_map spot="alife_presentation_squad_neutral_spot_mini"/>
 	</alife_presentation_squad_neutral>
 	<alife_presentation_squad_neutral_spot x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="224" g="230" b="235">ui_mmap_squad_leader_2</texture>
+	<svg r="224" g="224" b="244">ui_RP2_squad_leader.svg</svg>
+	<texture r="224" g="224" b="244">ui_mmap_squad_leader_2</texture>
 	</alife_presentation_squad_neutral_spot>
 	<alife_presentation_squad_neutral_spot_mini x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="224" g="230" b="235">ui_mmap_squad_leader_2</texture>
-	<compass x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="224" g="230" b="235">ui_mmap_squad_leader_2<shadows thickness="0"/></compass>
+	<svg r="224" g="224" b="244">ui_RP2_squad_leader.svg</svg>
+	<texture r="224" g="224" b="244">ui_mmap_squad_leader_2</texture>
+	<compass svg="ui_RP2_squad_leader.svg" x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="224" g="224" b="244">ui_mmap_squad_leader_2<shadows style="hd_drop_soft"/></compass>
 	</alife_presentation_squad_neutral_spot_mini>
 
 
@@ -514,21 +518,25 @@
 	<mini_map spot="alife_presentation_squad_enemy_spot_mini"/>
 	</alife_presentation_squad_enemy>
 	<alife_presentation_squad_enemy_spot x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="230" g="69" b="69">ui_mmap_squad_leader_2</texture>
+	<svg r="70" g="70" b="100">ui_RP2_squad_leader.svg</svg>
+	<texture r="70" g="70" b="100">ui_mmap_squad_leader_2</texture>
 	</alife_presentation_squad_enemy_spot>
 	<alife_presentation_squad_enemy_spot_mini x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="230" g="69" b="69">ui_mmap_squad_leader_2</texture>
-	<compass x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="230" g="69" b="69">ui_mmap_squad_leader_2<shadows thickness="0"/></compass>
+	<svg r="70" g="70" b="100">ui_RP2_squad_leader.svg</svg>
+	<texture r="70" g="70" b="100">ui_mmap_squad_leader_2</texture>
+	<compass svg="ui_RP2_squad_leader.svg" x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="70" g="70" b="100">ui_mmap_squad_leader_2<shadows style="hd_drop_soft"/></compass>
 	</alife_presentation_squad_enemy_spot_mini>
 
 	<alife_presentation_squad_monster>
 	<mini_map spot="alife_presentation_squad_monster_spot_mini" />
 	</alife_presentation_squad_monster>
 	<alife_presentation_squad_monster_spot x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="230" g="69" b="69">ui_pda2_squad_leader<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<svg r="70" g="70" b="100">ui_RP2_squad_leader.svg</svg>
+	<texture r="70" g="70" b="100">ui_pda2_squad_leader<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_squad_monster_spot>
 	<alife_presentation_squad_monster_spot_mini x="0" y="0" width="11" height="11" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
-	<texture r="230" g="69" b="69">ui_mmap_squad_leader<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+	<svg r="70" g="70" b="100">ui_RP2_squad_leader.svg</svg>
+	<texture r="70" g="70" b="100">ui_mmap_squad_leader<shadows style="hd_drop_soft"/></texture>
 	</alife_presentation_squad_monster_spot_mini>
 
 	<alife_presentation_squad_friend_debug>
@@ -557,9 +565,9 @@
 		<mini_map spot="storyline_task_spot_mini" pointer="quest_pointer2"/>
 	</storyline_task_location>
 	<storyline_task_spot x="0" y="0" width="36" height="36" stretch="1" alignment="c" location_level="5">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 		<svg>ui_RP2_Primary_mission.svg</svg>
-		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></texture>
 		<static_border x="-14.4" y="-14.4" width="64.8" height="64.8" stretch="1" location_level="-1">
 			<texture r="255" g="150" b="0" shader="ui_spot_active">ui\ui_actor_wave_mask</texture>
 		</static_border>
@@ -567,11 +575,11 @@
 
 	<storyline_task_spot_mini x="0" y="0" width="11.4" height="11.4" stretch="1" alignment="c" location_level="5">
 		<svg>ui_RP2_Primary_mission.svg</svg>
-		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></texture>
 		<static_border x="-4.55" y="-4.55" width="20.5" height="20.5" stretch="1" location_level="-1">
 			<texture r="255" g="150" b="0" shader="ui_spot_active">ui\ui_actor_wave_mask</texture>
 		</static_border>
-		<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Primary_mission.svg">ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+		<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Primary_mission.svg">ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></compass>
 		<texture_below>storyline_task_spot_below</texture_below>
 		<texture_above>storyline_task_spot_above</texture_above>
 	</storyline_task_spot_mini>
@@ -582,9 +590,9 @@
 	</secondary_task_location>
 
 	<secondary_task_spot x="0" y="0" width="36" height="36" stretch="1" alignment="c" location_level="5">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 		<svg>ui_RP2_Secondary_mission.svg</svg>
-		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></texture>
 		<static_border x="-14.4" y="-14.4" width="64.8" height="64.8" stretch="1" location_level="-1">
 			<texture r="235" g="235" b="235" shader="ui_spot_active">ui\ui_actor_wave_mask</texture>
 		</static_border>
@@ -592,11 +600,11 @@
 
 	<secondary_task_spot_mini x="0" y="0" width="11.4" height="11.4" stretch="1" alignment="c" location_level="5">
 		<svg>ui_RP2_Secondary_mission.svg</svg>
-		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></texture>
 		<static_border x="-4.55" y="-4.55" width="20.5" height="20.5" stretch="1" location_level="-1">
 			<texture r="235" g="235" b="235" shader="ui_spot_active">ui\ui_actor_wave_mask</texture>
 		</static_border>
-		<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Secondary_mission.svg">ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+		<compass x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Secondary_mission.svg">ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></compass>
 		<texture_below>secondary_task_spot_below</texture_below>
 		<texture_above>secondary_task_spot_above</texture_above>
 	</secondary_task_spot_mini>
@@ -619,14 +627,14 @@
 				<mini_map spot="ui_pda2_mechanic_location_mini_spot"/>
 		</ui_pda2_mechanic_location>
 		<ui_pda2_mechanic_location_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_RP2_Stalker_machanik.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_machanik<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_machanik<shadows style="hd_drop_soft"/></texture>
 		</ui_pda2_mechanic_location_spot>
 		<ui_pda2_mechanic_location_mini_spot x="0" y="0" width="24" height="24" stretch="1" alignment="c" location_level="-1">
 				<svg>ui_RP2_Stalker_machanik.svg</svg>
-				<texture>ui_inGame2_PDA_icon_Stalker_machanik_small<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" a="255" svg="ui_RP2_Stalker_machanik.svg">ui_inGame2_PDA_icon_Stalker_machanik<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<texture>ui_inGame2_PDA_icon_Stalker_machanik_small<shadows style="hd_drop_soft"/></texture>
+				<compass max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" a="255" svg="ui_RP2_Stalker_machanik.svg">ui_inGame2_PDA_icon_Stalker_machanik<shadows style="hd_drop_soft"/></compass>
 		</ui_pda2_mechanic_location_mini_spot>
 
 		<ui_pda2_trader_location hint="st_ui_pda_legend_trader">
@@ -634,14 +642,14 @@
 				<mini_map spot="ui_pda2_trader_location_mini_spot" pointer="quest_pointer"/>
 		</ui_pda2_trader_location>
 		<ui_pda2_trader_location_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_RP2_Stalker_Trader.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_Trader<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_Trader<shadows style="hd_drop_soft"/></texture>
 		</ui_pda2_trader_location_spot>
 		<ui_pda2_trader_location_mini_spot x="0" y="0" width="24" height="24" stretch="1" alignment="c" location_level="-1">
 				<svg>ui_RP2_Stalker_Trader.svg</svg>
-				<texture>ui_inGame2_PDA_icon_Stalker_Trader_small<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" a="255" svg="ui_RP2_Stalker_Trader.svg">ui_inGame2_PDA_icon_Stalker_Trader<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<texture>ui_inGame2_PDA_icon_Stalker_Trader_small<shadows style="hd_drop_soft"/></texture>
+				<compass max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" a="255" svg="ui_RP2_Stalker_Trader.svg">ui_inGame2_PDA_icon_Stalker_Trader<shadows style="hd_drop_soft"/></compass>
 		</ui_pda2_trader_location_mini_spot>
 
 		<ui_pda2_scout_location hint="st_ui_pda_legend_scout">
@@ -649,14 +657,14 @@
 				<mini_map spot="ui_pda2_scout_location_mini_spot"/>
 		</ui_pda2_scout_location>
 		<ui_pda2_scout_location_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_RP2_Stalker_guide.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_guide<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_guide<shadows style="hd_drop_soft"/></texture>
 		</ui_pda2_scout_location_spot>
 		<ui_pda2_scout_location_mini_spot x="0" y="0" width="24" height="24" stretch="1" alignment="c" location_level="-1">
 				<svg>ui_RP2_Stalker_guide.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_guide_small<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" a="255" svg="ui_RP2_Stalker_guide.svg">ui_inGame2_PDA_icon_Stalker_guide<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_guide_small<shadows style="hd_drop_soft"/></texture>
+				<compass max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" a="255" svg="ui_RP2_Stalker_guide.svg">ui_inGame2_PDA_icon_Stalker_guide<shadows style="hd_drop_soft"/></compass>
 		</ui_pda2_scout_location_mini_spot>
 
 		<ui_pda2_quest_npc_location hint="st_ui_pda_legend_vip">
@@ -664,29 +672,37 @@
 				<mini_map spot="ui_pda2_quest_npc_location_mini_spot"/>
 		</ui_pda2_quest_npc_location>
 		<ui_pda2_quest_npc_location_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_RP2_Stalker_VIP.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_VIP<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_VIP<shadows style="hd_drop_soft"/></texture>
 		</ui_pda2_quest_npc_location_spot>
 		<ui_pda2_quest_npc_location_mini_spot x="0" y="0" width="24" height="24" stretch="1" alignment="c" location_level="-1">
 				<svg>ui_RP2_Stalker_VIP.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_VIP_small<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass x="0" y="0" width="9" height="9" max_dist="150" vert_align="center" a="255" svg="ui_RP2_Stalker_VIP.svg">ui_inGame2_PDA_icon_VIP<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_VIP_small<shadows style="hd_drop_soft"/></texture>
+				<compass x="0" y="0" width="9" height="9" max_dist="150" vert_align="center" a="255" svg="ui_RP2_Stalker_VIP.svg">ui_inGame2_PDA_icon_VIP<shadows style="hd_drop_soft"/></compass>
 		</ui_pda2_quest_npc_location_mini_spot>
+
+		<hd_hud_place_known>
+				<level_map spot="hd_hud_place_known_spot"/>
+		</hd_hud_place_known>
+		<hd_hud_place_known_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
+				<svg>ui_RP2_Place.svg</svg>
+				<texture a="255">ui_inGame2_PDA_icon_location<shadows style="hd_drop_soft"/></texture>
+		</hd_hud_place_known_spot>
 
 		<ui_pda2_medic_location hint="st_ui_pda_legend_medic">
 				<level_map spot="ui_pda2_medic_location_spot"/>
 				<mini_map spot="ui_pda2_medic_location_mini_spot"/>
 		</ui_pda2_medic_location>
 		<ui_pda2_medic_location_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_PR2_Stalker_Medic.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_Medic<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_Medic<shadows style="hd_drop_soft"/></texture>
 		</ui_pda2_medic_location_spot>
 		<ui_pda2_medic_location_mini_spot x="0" y="0" width="24" height="24" stretch="1" alignment="c" location_level="-1">
 				<svg>ui_PR2_Stalker_Medic.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_Medic_small<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass a="255" max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" svg="ui_PR2_Stalker_Medic.svg">ui_inGame2_PDA_icon_Stalker_Medic<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<texture a="255">ui_inGame2_PDA_icon_Stalker_Medic_small<shadows style="hd_drop_soft"/></texture>
+				<compass a="255" max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" svg="ui_PR2_Stalker_Medic.svg">ui_inGame2_PDA_icon_Stalker_Medic<shadows style="hd_drop_soft"/></compass>
 		</ui_pda2_medic_location_mini_spot>
 
 		<ui_pda2_actor_box_location hint="st_ui_pda_actor_box">
@@ -694,14 +710,14 @@
 				<mini_map spot="ui_pda2_actor_box_location_mini_spot"/>
 		</ui_pda2_actor_box_location>
 		<ui_pda2_actor_box_location_spot width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_RP2_Actor_Box.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Actor_Box<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture a="255">ui_inGame2_PDA_icon_Actor_Box<shadows style="hd_drop_soft"/></texture>
 		</ui_pda2_actor_box_location_spot>
 		<ui_pda2_actor_box_location_mini_spot width="24" height="24" stretch="1" alignment="c" location_level="-1">
 				<svg>ui_RP2_Actor_Box.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Actor_Box_small<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass a="255" max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Actor_Box.svg">ui_inGame2_PDA_icon_Actor_Box<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<texture a="255">ui_inGame2_PDA_icon_Actor_Box_small<shadows style="hd_drop_soft"/></texture>
+				<compass a="255" max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Actor_Box.svg">ui_inGame2_PDA_icon_Actor_Box<shadows style="hd_drop_soft"/></compass>
 		</ui_pda2_actor_box_location_mini_spot>
 
 		<ui_pda2_actor_sleep_location hint="st_ui_pda_sleep_place">
@@ -709,27 +725,27 @@
 				<mini_map spot="ui_pda2_actor_sleep_location_mini_spot"/>
 		</ui_pda2_actor_sleep_location>
 		<ui_pda2_actor_sleep_location_spot width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows thickness="0.8" r="0" g="0" b="0" a="110"/></compass>
+				<compass><shadows style="hd_drop_soft"/></compass>
 				<svg>ui_RP2_Place_to_rest.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Place_to_rest<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
+				<texture a="255">ui_inGame2_PDA_icon_Place_to_rest<shadows style="hd_drop_soft"/></texture>
 		</ui_pda2_actor_sleep_location_spot>
 		<ui_pda2_actor_sleep_location_mini_spot width="24" height="24" stretch="1" alignment="c" location_level="-1">
 				<svg>ui_RP2_Place_to_rest.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Place_to_rest_small<shadows thickness="0.8" r="0" g="0" b="0" a="110"/></texture>
-				<compass a="255" max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Place_to_rest.svg">ui_inGame2_PDA_icon_Place_to_rest<shadows thickness="0.56" r="0" g="0" b="0" a="110"/></compass>
+				<texture a="255">ui_inGame2_PDA_icon_Place_to_rest_small<shadows style="hd_drop_soft"/></texture>
+				<compass a="255" max_dist="150" x="0" y="0" vert_align="center" width="20" height="20" svg="ui_RP2_Place_to_rest.svg">ui_inGame2_PDA_icon_Place_to_rest<shadows style="hd_drop_soft"/></compass>
 		</ui_pda2_actor_sleep_location_mini_spot>
 
 		<primary_object>
 				<level_map spot="primary_object_spot"/>
 		</primary_object>
 		<primary_object_spot width="20" height="20" stretch="1" alignment="c" location_level="0" scale="1" scale_min="1" scale_max="10">
-				<texture r="240" g="248" b="255" a="255">ui_inGame2_PDA_icon_location_2<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<texture r="240" g="248" b="255" a="255">ui_inGame2_PDA_icon_location_2<shadows style="hd_drop_soft"/></texture>
 		</primary_object_spot>
 		<storyline_task_on_guider>
 			<mini_map spot="storyline_task_on_guider_spot"/>
 		</storyline_task_on_guider>
 		<storyline_task_on_guider_spot x="0" y="0" width="21" height="21" stretch="1" alignment="c" location_level="-1">
-			<texture r="242" g="231" b="11">ui_pda2_stask_last_01<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture r="242" g="231" b="11">ui_pda2_stask_last_01<shadows style="hd_drop_soft"/></texture>
 			<compass x="0" y="0" width="15" height="15" vert_align="center"></compass>
 		</storyline_task_on_guider_spot>
 
@@ -737,7 +753,7 @@
 			<mini_map spot="secondary_task_on_guider_spot"/>
 		</secondary_task_on_guider>
 		<secondary_task_on_guider_spot x="0" y="0" width="21" height="21" stretch="1" alignment="c" location_level="-1">
-			<texture>ui_pda2_stask_last_01<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+			<texture>ui_pda2_stask_last_01<shadows style="hd_drop_soft"/></texture>
 			<compass x="0" y="0" width="15" height="15" vert_align="center"></compass>
 		</secondary_task_on_guider_spot>
 </map_spots>
