@@ -34,84 +34,100 @@
 	<indicator_booster_power override="remove"/>
 	<indicator_booster_rad override="remove"/>
 
-	<indicator_booster_stack_panel x="10" y="680" width="300" height="40" sp_align="left" spacing="-10" override="add"/>
-	<indicator_booster_psy x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_stack_panel x="10" y="677.33" width="330" height="42.67" sp_align="left" spacing="-2" override="add"/>
+	<indicator_booster_psy x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_Psy.svg</svg>
 			<texture>ui_inGame2_shield_Psy</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_psy>
-	<indicator_booster_radia x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_radia x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_Radiation.svg</svg>
 			<texture>ui_inGame2_shield_Radiation</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_radia>
-	<indicator_booster_chem x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_chem x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_biological.svg</svg>
 			<texture>ui_inGame2_shield_biological</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_chem>
-	<indicator_booster_wound x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_wound x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_blood.svg</svg>
 			<texture>ui_inGame2_shield_blood</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_wound>
-	<indicator_booster_weight x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_weight x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_force.svg</svg>
 			<texture>ui_inGame2_shield_force</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_weight>
-	<indicator_booster_health x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_health x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_health.svg</svg>
 			<texture>ui_inGame2_shield_health</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_health>
-	<indicator_booster_power x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_power x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_stamina.svg</svg>
 			<texture>ui_inGame2_shield_stamina</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_power>
-	<indicator_booster_rad x="0" y="0" width="40" height="40" stretch="1"
+	<indicator_booster_rad x="0" y="0" width="32" height="42.67" stretch="1"
 		sector_count="64" clockwise="1" blend="1"
 		begin_angle="0" end_angle="6.28" override="add">
-		<back x="0" y="0" width="26" height="36" stretch="1">
+		<back x="0" y="0" width="32" height="42.67" stretch="1">
+			<svg>ui_inGame2_shield_radiation_cleanup.svg</svg>
 			<texture>ui_inGame2_shield_radiation_cleanup</texture>
 		</back>
-		<front x="0" y="0" width="26" height="36" stretch="1">
+		<front x="4.8" y="5.55" width="22.4" height="29.87" stretch="1">
+			<svg>ui_RP2_radial_progress_bar.svg</svg>
 			<texture r="159" g="207" b="255" a="255">ui_inGame2_radial_progress_bar</texture>
 		</front>
 	</indicator_booster_rad>
@@ -200,7 +216,7 @@
 		<progress_bar_health x="911" y="738" width="95" height="16" stretch="1" horz="1" min="0" max="1" pos="0"
 			expression="floor(fltPlayerHealth * 55.0) / 55.0" override="replace">
 			<progress stretch="1">
-				<texture r="163" g="44" b="44" gradient="h" gradient_r="206" gradient_g="32" gradient_b="32">ui_inGame2_Patroni_HUD_red_bar</texture>
+				<texture r="167" g="46" b="44" gradient="h" gradient_r="247" gradient_g="69" gradient_b="66">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
 		</progress_bar_health>
 
