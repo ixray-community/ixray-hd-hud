@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="st_jup_b6_name" override="replace">
+		<text>Бункер ученых</text>
+	</string>
+	<string id="st_jup_b9_name" override="replace">
+		<text>Вертолетные площадки</text>
+	</string>
+	<string id="st_zat_b53_name" override="replace">
+		<text>Аномалия «Котел»</text>
+	</string>
+</string_table>

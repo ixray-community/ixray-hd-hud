@@ -102,9 +102,6 @@
 	<string id="pda_tab_planner_hint">
 		<text>Zone map and missions</text>
 	</string>
-	<string id="st_jup_b6_name">
-		<text>Scientists’ bunker</text>
-	</string>
 	<string id="st_pda_change_spot_hint">
 		<text>Edit spot label</text>
 	</string>
@@ -140,12 +137,6 @@
 	</string>
 	<string id="ui_pda_all_task">
 		<text>All missions</text>
-	</string>
-	<string id="ui_pda_log_to_end">
-		<text>$$ACTION_PDA_LOG_SCROLL_DOWN$$ To end</text>
-	</string>
-	<string id="ui_pda_log_to_start">
-		<text>$$ACTION_PDA_LOG_SCROLL_UP$$ To start</text>
 	</string>
 	<string id="ui_pda_side_task">
 		<text>Side missions</text>

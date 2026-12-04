@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
-	<string id="ecolog">
-		<text>Ученый</text>
-	</string>
 	<string id="filter_personal_spots_text">
 		<text>Свои метки</text>
 	</string>
@@ -18,12 +15,6 @@
 	<string id="filter_hd_hud_stashes_text">
 		<text>Тайники</text>
 	</string>
-	<string id="killer">
-		<text>Наемник</text>
-	</string>
-	<string id="labx8">
-		<text>Лаборатория X8</text>
-	</string>
 	<string id="pda_btn_missions_list">
 		<text>Перечень задач</text>
 	</string>
@@ -32,12 +23,6 @@
 	</string>
 	<string id="pda_date_prev_hint">
 		<text>Предыдущий день</text>
-	</string>
-	<string id="pda_filter_news">
-		<text>Показывать новости</text>
-	</string>
-	<string id="pda_filter_talk">
-		<text>Показывать диалоги</text>
 	</string>
 	<string id="pda_legend_actor_box">
 		<text>Личный ящик</text>
@@ -120,12 +105,6 @@
 	<string id="pda_tab_planner_hint">
 		<text>Карта Зоны и задания</text>
 	</string>
-	<string id="st_jup_b6_name">
-		<text>Бункер ученых</text>
-	</string>
-	<string id="st_jup_b9_name">
-		<text>Вертолетные площадки</text>
-	</string>
 	<string id="st_pda_change_spot_hint">
 		<text>Редактировать</text>
 	</string>
@@ -149,12 +128,6 @@
 	</string>
 	<string id="st_ui_pda_personal_spot_rmb">
 		<text>Личная метка. ЛКМ: режим метки. ПКМ по метке: контекстное меню.</text>
-	</string>
-	<string id="st_zat_b53_name">
-		<text>Аномалия «Котел»</text>
-	</string>
-	<string id="ui_logs_center_caption">
-		<text>Журнал сообщений</text>
 	</string>
 	<string id="ui_map_btn_personal_spot">
 		<text>Личная метка</text>
@@ -180,20 +153,11 @@
 	<string id="ui_pda_dialog_status_idle">
 		<text>Статус: ожидание</text>
 	</string>
-	<string id="ui_pda_log_to_end">
-		<text>$$ACTION_PDA_LOG_SCROLL_DOWN$$ В конец</text>
-	</string>
-	<string id="ui_pda_log_to_start">
-		<text>$$ACTION_PDA_LOG_SCROLL_UP$$ В начало</text>
-	</string>
 	<string id="ui_pda_side_task">
 		<text>Побочные</text>
 	</string>
 	<string id="ui_pda_story_task">
 		<text>Сюжет</text>
-	</string>
-	<string id="ui_st_exit_hint">
-		<text>Закрыть окно ($$ACTION_USE$$)</text>
 	</string>
 	<string id="pda_tab_contacts">
 		<text>Контакты</text>

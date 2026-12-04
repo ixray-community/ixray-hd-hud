@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
-	<string id="st_inv_sort_artefacts" override="add">
-		<text>Artifacts</text>
-	</string>
-	<string id="st_inv_sort_artefacts_hint" override="add">
-		<text>Show artifacts only</text>
-	</string>
 	<string id="st_inv_sort_order_general" override="replace">
 		<text>General</text>
 	</string>

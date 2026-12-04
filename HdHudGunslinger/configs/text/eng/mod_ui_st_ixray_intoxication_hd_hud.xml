@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
-	<string id="st_ui_intoxication_sensor" override="add">
+	<string id="st_ui_intoxication_sensor" override="replace">
 		<text>Medication intoxication. Stacks from drugs, chemicals and energy drinks. Lowers stamina, and past a threshold weakens healing and damages health. Cleared by antidote, water, a medic, or over time.</text>
 	</string>
 </string_table>

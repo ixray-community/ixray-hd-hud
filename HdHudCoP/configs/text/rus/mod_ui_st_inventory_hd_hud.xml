@@ -30,4 +30,52 @@
 	<string id="ui_st_preset_stored_to" override="replace">
 		<text>Приобретенный набор сохранен как</text>
 	</string>
+	<string id="st_inv_sort_all" override="add">
+		<text>Все предметы</text>
+	</string>
+	<string id="st_inv_sort_all_hint" override="add">
+		<text>Показать все предметы</text>
+	</string>
+	<string id="st_inv_sort_weapons" override="add">
+		<text>Оружие</text>
+	</string>
+	<string id="st_inv_sort_weapons_hint" override="add">
+		<text>Показать только оружие</text>
+	</string>
+	<string id="st_inv_sort_ammo" override="add">
+		<text>Боеприпасы</text>
+	</string>
+	<string id="st_inv_sort_ammo_hint" override="add">
+		<text>Показать только боеприпасы</text>
+	</string>
+	<string id="st_inv_sort_armor" override="add">
+		<text>Броня</text>
+	</string>
+	<string id="st_inv_sort_armor_hint" override="add">
+		<text>Показать только броню</text>
+	</string>
+	<string id="st_inv_sort_devices" override="add">
+		<text>Устройства</text>
+	</string>
+	<string id="st_inv_sort_devices_hint" override="add">
+		<text>Показать только устройства</text>
+	</string>
+	<string id="st_inv_sort_consumables" override="add">
+		<text>Расходники</text>
+	</string>
+	<string id="st_inv_sort_consumables_hint" override="add">
+		<text>Показать расходуемые предметы</text>
+	</string>
+	<string id="st_inv_sort_artefacts" override="add">
+		<text>Артефакты</text>
+	</string>
+	<string id="st_inv_sort_artefacts_hint" override="add">
+		<text>Показать только артефакты</text>
+	</string>
+	<string id="st_inv_sort_attachments" override="add">
+		<text>Обвесы</text>
+	</string>
+	<string id="st_inv_sort_attachments_hint" override="add">
+		<text>Показать только обвесы</text>
+	</string>
 </string_table>

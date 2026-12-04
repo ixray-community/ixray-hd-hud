@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="ui_pda_log_to_end" override="replace">
+		<text>$$ACTION_PDA_LOG_SCROLL_DOWN$$ To end</text>
+	</string>
+	<string id="ui_pda_log_to_start" override="replace">
+		<text>$$ACTION_PDA_LOG_SCROLL_UP$$ To start</text>
+	</string>
+	<string id="st_put_in_quick_slot_1" override="replace">
+		<text>Assign to quick slot 1</text>
+	</string>
+	<string id="st_put_in_quick_slot_2" override="replace">
+		<text>Assign to quick slot 2</text>
+	</string>
+	<string id="st_put_in_quick_slot_3" override="replace">
+		<text>Assign to quick slot 3</text>
+	</string>
+	<string id="st_put_in_quick_slot_4" override="replace">
+		<text>Assign to quick slot 4</text>
+	</string>
+</string_table>
