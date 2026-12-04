@@ -6,7 +6,8 @@ uniform float4 m_affects;
 Texture2D s_vp2;
 Texture2D s_load;
 
-static const float kPdaScreenBrightness = 0.8f;
+static const float kPdaScreenBrightness = 1.0f;
+static const float kPdaBloomCompensation = 1.2f;
 
 float PdaGlitchNoise(float2 co)
 {
@@ -74,5 +75,6 @@ float4 main(p_bumped_new I) : SV_Target
 		lcd = PdaSampleUi(PdaGlitchUv(I.tcdh.xy));
 	}
 
-	return float4(detonemap(PdaShadeScreen(I, lcd) * kPdaScreenBrightness), 1.0f);
+	float Exposure = max(s_tonemap.Load(uint3(0, 0, 0)).x, EPS_S);
+	return float4(detonemap(PdaShadeScreen(I, lcd) * kPdaScreenBrightness) * kPdaBloomCompensation / Exposure, 1.0f);
 }
