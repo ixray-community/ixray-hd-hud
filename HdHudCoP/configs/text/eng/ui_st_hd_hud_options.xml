@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
 	<string id="st_hd_hud_options_title">
-		<text>Renewed Perception</text>
+		<text>Renewed Perception 2</text>
 	</string>
 	<string id="st_hd_hud_options_addon">
-		<text>Renewed Perception</text>
+		<text>Renewed Perception 2</text>
 	</string>
 
 	<string id="st_hd_hud_group_general">

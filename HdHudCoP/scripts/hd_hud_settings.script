@@ -12,7 +12,7 @@ function on_game_start()
 	SetOptionTitle("st_hd_hud_options_title")
 	SetOptionAddonName("st_hd_hud_options_addon")
 	SetOptionScriptVersion("1.2")
-	SetOptionAuthors("Desert Cliff, Drombeys, St4lker0k765")
+	SetOptionAuthors("Desert Cliff, Drombeys")
 	SetOptionIcon("ui\\ixr_options\\icons\\ixr_addon_icon")
 
 	RegisterScriptCallback("main_menu_on_init", on_hud_ready)
