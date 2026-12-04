@@ -10,12 +10,6 @@
 	<string id="st_hd_hud_group_general">
 		<text>Общие</text>
 	</string>
-	<string id="st_hd_hud_show_hud">
-		<text>Отображать HUD</text>
-	</string>
-	<string id="st_hd_hud_show_quick_slots">
-		<text>Панель быстрых слотов</text>
-	</string>
 	<string id="st_hd_hud_contextual_status">
 		<text>Контекстный виджет состояния</text>
 	</string>
@@ -31,9 +25,6 @@
 	</string>
 	<string id="st_hd_hud_nav_minimap">
 		<text>Мини-карта</text>
-	</string>
-	<string id="st_hd_hud_show_navigation">
-		<text>Отображать навигацию</text>
 	</string>
 
 	<string id="st_hd_hud_group_inventory">
@@ -55,13 +46,7 @@
 	<string id="st_hd_hud_group_crosshair">
 		<text>Прицел</text>
 	</string>
-	<string id="st_hd_hud_show_crosshair">
-		<text>Отображать прицел</text>
-	</string>
 	<string id="st_hd_hud_crosshair_dot">
 		<text>Точечный прицел</text>
-	</string>
-	<string id="st_hd_hud_crosshair_distance">
-		<text>Дистанция до цели при прицеливании</text>
 	</string>
 </string_table>

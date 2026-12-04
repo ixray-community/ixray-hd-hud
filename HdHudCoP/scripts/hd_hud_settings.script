@@ -68,12 +68,6 @@ function hud_flag(command)
 	end
 end
 
-function hidden_hud_flag(command)
-	return function (visible)
-		set_hud_flag(command, not visible)
-	end
-end
-
 function get_maingame()
 	if db.actor and ActorMenu and ActorMenu.get_maingame then
 		return ActorMenu.get_maingame()
@@ -132,14 +126,6 @@ function build_options(_ref)
 
 	return {
 		{
-			group = "st_hd_hud_group_general", key = "hud_visible", label = "st_hd_hud_show_hud",
-			control = _ref.check_box(true), apply = hud_flag("hud_draw"),
-		},
-		{
-			group = "st_hd_hud_group_general", key = "quick_slots_visible", label = "st_hd_hud_show_quick_slots",
-			control = _ref.check_box(true), apply = hidden_hud_flag("hud_hide_quick_slots"),
-		},
-		{
 			group = "st_hd_hud_group_general", key = "contextual_status_widget", label = "st_hd_hud_contextual_status",
 			control = _ref.check_box(false), apply = hud_flag("hud_contextual_status"),
 		},
@@ -147,10 +133,6 @@ function build_options(_ref)
 			group = "st_hd_hud_group_navigation", key = "navigation_hud", label = "st_hd_hud_navigation_mode",
 			control = combo_box(_ref, navigation_items, default_navigation_mode()),
 			apply = apply_navigation_mode, deferred = true,
-		},
-		{
-			group = "st_hd_hud_group_navigation", key = "navigation_visible", label = "st_hd_hud_show_navigation",
-			control = _ref.check_box(true), apply = hud_flag("hud_minimap"),
 		},
 		{
 			group = "st_hd_hud_group_inventory", key = "inventory_sort_system", label = "st_hd_hud_inventory_sort_mode",
@@ -162,16 +144,8 @@ function build_options(_ref)
 			control = _ref.check_box(default_inventory_grid_enabled()), apply = apply_inventory_grid,
 		},
 		{
-			group = "st_hd_hud_group_crosshair", key = "crosshair_visible", label = "st_hd_hud_show_crosshair",
-			control = _ref.check_box(true), apply = hud_flag("hud_crosshair"), deferred = true,
-		},
-		{
 			group = "st_hd_hud_group_crosshair", key = "switch_to_crosshair_point_mode", label = "st_hd_hud_crosshair_dot",
 			control = _ref.check_box(false), apply = hud_flag("hud_crosshair_point"),
-		},
-		{
-			group = "st_hd_hud_group_crosshair", key = "show_crosshair_target_distance", label = "st_hd_hud_crosshair_distance",
-			control = _ref.check_box(false), apply = hud_flag("hud_crosshair_dist"),
 		},
 	}
 end

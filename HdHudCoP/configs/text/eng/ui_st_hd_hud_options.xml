@@ -10,12 +10,6 @@
 	<string id="st_hd_hud_group_general">
 		<text>General</text>
 	</string>
-	<string id="st_hd_hud_show_hud">
-		<text>Show HUD</text>
-	</string>
-	<string id="st_hd_hud_show_quick_slots">
-		<text>Show quick slots panel</text>
-	</string>
 	<string id="st_hd_hud_contextual_status">
 		<text>Contextual status widget</text>
 	</string>
@@ -31,9 +25,6 @@
 	</string>
 	<string id="st_hd_hud_nav_minimap">
 		<text>Minimap</text>
-	</string>
-	<string id="st_hd_hud_show_navigation">
-		<text>Show navigation HUD</text>
 	</string>
 
 	<string id="st_hd_hud_group_inventory">
@@ -55,13 +46,7 @@
 	<string id="st_hd_hud_group_crosshair">
 		<text>Crosshair</text>
 	</string>
-	<string id="st_hd_hud_show_crosshair">
-		<text>Show crosshair</text>
-	</string>
 	<string id="st_hd_hud_crosshair_dot">
 		<text>Dot crosshair</text>
-	</string>
-	<string id="st_hd_hud_crosshair_distance">
-		<text>Show target distance while aiming</text>
 	</string>
 </string_table>
