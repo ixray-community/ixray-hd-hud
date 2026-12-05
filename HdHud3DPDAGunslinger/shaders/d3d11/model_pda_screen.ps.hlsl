@@ -7,7 +7,7 @@ Texture2D s_vp2;
 Texture2D s_load;
 
 static const float kPdaScreenBrightness = 1.0f;
-static const float kPdaBloomCompensation = 1.2f;
+static const float kPdaBloomCompensation = 1.6f;
 
 float PdaGlitchNoise(float2 co)
 {

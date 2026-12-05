@@ -4,7 +4,7 @@
 #include "metalic_roughness_light.hlsli"
 #include "metalic_roughness_ambient.hlsli"
 
-static const float kPdaLcdContrast = 1.10f;
+static const float kPdaLcdContrast = 1.0f;
 static const float kPdaLcdVignette = 0.08f;
 
 static const float kPdaGlassCurvature = 0.16f;

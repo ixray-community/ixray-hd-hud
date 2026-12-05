@@ -40,7 +40,7 @@
 		<caption x="0" y="0" width="120" height="22">
 			<text x="18" font="hd_text_16" color="hd_secondary" align="l" vert_align="c">st_condition</text>
 		</caption>
-		<progress_state x="150" y="5" width="168" height="12" horz="1">
+		<progress_state x="198" y="3" width="120" height="16" horz="1">
 			<progress stretch="1">
 				<texture a="255" r="206" g="215" b="224">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
@@ -76,7 +76,7 @@
 		<cap_accuracy x="18" y="26" width="104" height="20">
 			<text font="hd_text_16" color="hd_secondary" align="l" vert_align="c">ui_inv_accuracy</text>
 		</cap_accuracy>
-		<progress_accuracy x="150" y="30" width="168" height="12" horz="1">
+		<progress_accuracy x="198" y="28" width="120" height="16" horz="1">
 			<progress stretch="1">
 				<texture a="255" r="206" g="215" b="224">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
@@ -93,7 +93,7 @@
 		<cap_handling x="18" y="46" width="104" height="20">
 			<text font="hd_text_16" color="hd_secondary" align="l" vert_align="c">ui_inv_handling</text>
 		</cap_handling>
-		<progress_handling x="150" y="50" width="168" height="12" horz="1">
+		<progress_handling x="198" y="48" width="120" height="16" horz="1">
 			<progress stretch="1">
 				<texture a="255" r="206" g="215" b="224">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
@@ -110,7 +110,7 @@
 		<cap_damage x="18" y="66" width="104" height="20">
 			<text font="hd_text_16" color="hd_secondary" align="l" vert_align="c">ui_inv_damage</text>
 		</cap_damage>
-		<progress_damage x="150" y="70" width="168" height="12" horz="1">
+		<progress_damage x="198" y="68" width="120" height="16" horz="1">
 			<progress stretch="1">
 				<texture a="255" r="206" g="215" b="224">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
@@ -127,7 +127,7 @@
 		<cap_rpm x="18" y="86" width="104" height="20">
 			<text font="hd_text_16" color="hd_secondary" align="l" vert_align="c">ui_inv_rate_of_fire</text>
 		</cap_rpm>
-		<progress_rpm x="150" y="90" width="168" height="12" horz="1">
+		<progress_rpm x="198" y="88" width="120" height="16" horz="1">
 			<progress stretch="1">
 				<texture a="255" r="206" g="215" b="224">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
@@ -202,7 +202,7 @@
 		<cap_damage x="18" y="26" width="104" height="20">
 			<text font="hd_text_16" color="hd_secondary" align="l" vert_align="c">ui_inv_damage</text>
 		</cap_damage>
-		<progress_damage x="150" y="30" width="168" height="12" horz="1">
+		<progress_damage x="198" y="28" width="120" height="16" horz="1">
 			<progress stretch="1">
 				<texture a="255" r="206" g="215" b="224">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
@@ -219,7 +219,7 @@
 		<cap_handling x="18" y="46" width="104" height="20">
 			<text font="hd_text_16" color="hd_secondary" align="l" vert_align="c">ui_inv_handling</text>
 		</cap_handling>
-		<progress_handling x="150" y="50" width="168" height="12" horz="1">
+		<progress_handling x="198" y="48" width="120" height="16" horz="1">
 			<progress stretch="1">
 				<texture a="255" r="206" g="215" b="224">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>

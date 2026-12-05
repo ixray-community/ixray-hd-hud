@@ -81,7 +81,7 @@
 				</draw>
 			</marker>
 			<distance_text show="true" x="-0.0361" y="-0.0151" width="0.0781" height="0.0182" align="c" vert_align="c">
-				<text align="c" font="hd_label_13" color="hd_text" vert_align="c">
+				<text align="c" font="hd_text_12" color="hd_text" vert_align="c">
 					<shadows thickness="0.5" r="0" g="0" b="0" a="100"/>
 				</text>
 			</distance_text>
