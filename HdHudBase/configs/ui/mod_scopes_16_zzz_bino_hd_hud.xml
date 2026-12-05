@@ -1,0 +1,7 @@
+<w>
+	<wpn_crosshair_bino x="0" y="0" width="1024" height="768" override="replace">
+		<auto_static x="0" y="0" width="1024" height="768" stretch="1">
+			<texture>hd_hud_crosshair_bino</texture>
+		</auto_static>
+	</wpn_crosshair_bino>
+</w>
