@@ -181,18 +181,14 @@
 			</total_text>
 		</static_ammo_adaptive>
 
-		<static_wpn_icon x="93" y="-12" width="50" height="30" align="l" alignment="c" stretch="1" caliber="1" hud_group_catalog="hud_group_catalog.xml" override="replace">
+		<static_wpn_icon x="93" y="-12" width="50" height="30" align="l" alignment="c" stretch="1" mode="caliber" override="replace">
 			<caliber_text x="22" y="0" width="16" height="30" stretch="1">
 				<text font="hd_title_22" align="l" vert_align="c" color="hd_secondary"/>
 			</caliber_text>
 			<caliber_icon x="45" y="5" width="18" height="21" align="r" stretch="1"/>
 		</static_wpn_icon>
 
-		<static_fire_mode x="17" y="-22" width="15" height="20" stretch="1" use_icon="1">
-			<mode_mapping text="1" icon="ui_inGame2_icon_fmode_single"/>
-			<mode_mapping text="A" icon="ui_inGame2_icon_fmode_auto"/>
-			<mode_mapping text="2" icon="ui_inGame2_icon_fmode_2burst"/>
-			<mode_mapping text="3" icon="ui_inGame2_icon_fmode_3burst"/>
+		<static_fire_mode x="17" y="-22" width="15" height="20" stretch="1" mode="icon">
 			<text font="hd_text_14" align="c" color="hd_text" />
 		</static_fire_mode>
 

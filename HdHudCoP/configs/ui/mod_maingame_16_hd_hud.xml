@@ -240,27 +240,14 @@
 			</total_text>
 		</static_ammo_adaptive>
 
-		<static_wpn_icon x="990.000" y="710" width="45" height="24" align="c" alignment="c" stretch="1" 
-						caliber="1" hud_group_catalog="hud_group_catalog.xml" override="replace">
+		<static_wpn_icon x="990.000" y="710" width="45" height="24" align="c" alignment="c" stretch="1" mode="caliber" override="replace">
 			<caliber_text x="-4" y="9" width="30" height="20" stretch="1">
-				<text font="hd_title_18" align="r" vert_align="l" r="222" g="226" b="228" a="128"/>
+				<text font="hd_title_18" align="r" vert_align="t" r="222" g="226" b="228" a="128"/>
 			</caliber_text>
-			<caliber_icon x="30" y="10" width="10" height="13" align="l" stretch="1">
-				<texture>ui_ammo_caliber_icon_regular</texture>
-				<svg icon="ui_ammo_caliber_icon_regular">ui_ammo_caliber_icon_regular_hud.svg</svg>
-				<svg icon="ui_ammo_caliber_icon_ap">ui_ammo_caliber_icon_ap_hud.svg</svg>
-				<svg icon="ui_ammo_caliber_icon_expansive">ui_ammo_caliber_icon_expansive_hud.svg</svg>
-				<svg icon="ui_ammo_caliber_icon_flat">ui_ammo_caliber_icon_flat.svg</svg>
-			</caliber_icon>
+			<caliber_icon x="30" y="10" width="10" height="13" align="l" stretch="1"/>
 		</static_wpn_icon>
 
-		<static_fire_mode x="899" y="707" width="14" height="17" stretch="1" use_icon="1" override="replace">
-			<mode_mapping text="1" icon="ui_inGame2_icon_fmode_1"/>
-			<mode_mapping text="A" icon="ui_inGame2_icon_fmode_a"/>
-			<mode_mapping text="a" icon="ui_inGame2_icon_fmode_a"/>
-			<mode_mapping text="2" icon="ui_inGame2_icon_fmode_2"/>
-			<mode_mapping text="3" icon="ui_inGame2_icon_fmode_3"/>
-		</static_fire_mode>
+		<static_fire_mode x="899" y="707" width="14" height="17" stretch="1" mode="icon" override="replace"/>
 
 		<contextual_display show_speed="4" hide_speed="3" hide_delay="2.5" health_threshold="0.002" override="add"/>
 	</hud_states>
