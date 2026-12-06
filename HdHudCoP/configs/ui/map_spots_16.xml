@@ -671,24 +671,13 @@
 				<level_map spot="ui_pda2_quest_npc_location_spot"/>
 				<mini_map spot="ui_pda2_quest_npc_location_mini_spot"/>
 		</ui_pda2_quest_npc_location>
-		<ui_pda2_quest_npc_location_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<compass><shadows style="hd_drop_soft"/></compass>
-				<svg>ui_RP2_Stalker_VIP.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_VIP<shadows style="hd_drop_soft"/></texture>
+		<ui_pda2_quest_npc_location_spot x="0" y="0" width="50" height="50" stretch="1" alignment="c" location_level="-1" scale_min="3">
+				<texture r="253" g="252" b="243" a="255">ui_inGame2_PDA_icon_Stalker_VIP<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
 		</ui_pda2_quest_npc_location_spot>
-		<ui_pda2_quest_npc_location_mini_spot x="0" y="0" width="24" height="24" stretch="1" alignment="c" location_level="-1">
-				<svg>ui_RP2_Stalker_VIP.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_Stalker_VIP_small<shadows style="hd_drop_soft"/></texture>
-				<compass x="0" y="0" width="9" height="9" max_dist="150" vert_align="center" a="255" svg="ui_RP2_Stalker_VIP.svg">ui_inGame2_PDA_icon_VIP<shadows style="hd_drop_soft"/></compass>
+		<ui_pda2_quest_npc_location_mini_spot x="0" y="0" width="40" height="40" stretch="1" alignment="c" location_level="-1">
+				<texture r="253" g="252" b="243" a="255">ui_inGame2_PDA_icon_Stalker_VIP_small<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></texture>
+				<compass x="0" y="-8" width="18" height="18" max_dist="150" vert_align="center" r="253" g="252" b="243" a="255">ui_inGame2_PDA_icon_VIP<shadows thickness="0.5" r="0" g="0" b="0" a="100"/></compass>
 		</ui_pda2_quest_npc_location_mini_spot>
-
-		<hd_hud_place_known>
-				<level_map spot="hd_hud_place_known_spot"/>
-		</hd_hud_place_known>
-		<hd_hud_place_known_spot x="0" y="0" width="30" height="30" stretch="1" alignment="c" location_level="-1" scale_min="3">
-				<svg>ui_RP2_Place.svg</svg>
-				<texture a="255">ui_inGame2_PDA_icon_location<shadows style="hd_drop_soft"/></texture>
-		</hd_hud_place_known_spot>
 
 		<ui_pda2_medic_location hint="st_ui_pda_legend_medic">
 				<level_map spot="ui_pda2_medic_location_spot"/>
