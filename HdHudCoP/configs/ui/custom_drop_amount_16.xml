@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w>
+	<split_item x="272" y="242" width="480" height="285" stretch="1">
+	<texture>ui_drop_amount_split_bg</texture>
+
+	<gamepad_legend x="0" y="730" width="1024" height="30" spacing="5">
+		<auto_static x="0" y="0" width="22" height="30">
+			<text font="hd_text_16" color="hd_text" vert_align="c">st_options_save</text>
+		</auto_static>
+		<auto_static x="0" y="0" width="22" height="30">
+			<text font="hd_text_16" color="hd_text" vert_align="c">st_split_item_half_gp</text>
+		</auto_static>
+		<auto_static x="0" y="0" width="22" height="30">
+			<text font="hd_text_16" color="hd_text" vert_align="c">st_split_item_all_gp</text>
+		</auto_static>
+		<auto_static x="0" y="0" width="22" height="30">
+			<text font="hd_text_16" color="hd_text" vert_align="c">ui_mm_back_gp</text>
+		</auto_static>
+	</gamepad_legend>
+
+	<item_title x="119" y="10" width="233" height="29" complex_mode="0">
+		<text font="hd_title_20" color="hd_title" align="c" vert_align="c">st_drop_amount_title</text>
+	</item_title>
+
+	<item_name x="24" y="58" width="432" height="24" complex_mode="0">
+		<text font="hd_title_22" color="hd_text" align="c" vert_align="c"></text>
+	</item_name>
+
+	<weight_text x="24" y="84" width="432" height="20" complex_mode="0">
+		<text font="hd_text_16" color="hd_secondary" align="c" vert_align="c"></text>
+	</weight_text>
+
+	<button_decrement x="40" y="114" width="27" height="36" check_mode="0" stretch="1">
+		<texture>ui_drop_amount_btn_dec</texture>
+	</button_decrement>
+
+	<edit_amount x="70" y="114" width="340" height="36" max_symb_count="8" num_only="1" placeholder_text="st_drop_amount_placeholder" placeholder_blink="1">
+		<text font="hd_text_18" color="hd_title" align="c" vert_align="c"></text>
+		<texture>ui_drop_amount_edit_box</texture>
+	</edit_amount>
+
+	<button_increment x="413" y="114" width="27" height="36" check_mode="0" stretch="1">
+		<texture>ui_drop_amount_btn_inc</texture>
+	</button_increment>
+
+	<trackbar x="40" y="160" width="400" height="20" mode="float" step="1" show_value="1" out_num_of_signs="0"/>
+
+	<value_min x="40" y="182" width="80" height="18" complex_mode="0">
+		<text font="hd_text_14" color="hd_muted" align="l" vert_align="c">1</text>
+	</value_min>
+
+	<value_max x="360" y="182" width="80" height="18" complex_mode="0">
+		<text font="hd_text_14" color="hd_muted" align="r" vert_align="c"></text>
+	</value_max>
+
+	<button_half x="15" y="242" width="108" height="26" check_mode="0" stretch="1">
+		<text font="hd_title_22" align="c">st_split_item_half</text>
+		<texture>ui_drop_amount_btn_common</texture>
+		<text_color>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
+		</text_color>
+	</button_half>
+
+	<button_all x="129" y="242" width="108" height="26" check_mode="0" stretch="1">
+		<text font="hd_title_22" align="c">st_split_item_all</text>
+		<texture>ui_drop_amount_btn_common</texture>
+		<text_color>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
+		</text_color>
+	</button_all>
+
+	<button_cancel x="243" y="242" width="108" height="26" check_mode="0" stretch="1">
+		<text font="hd_title_22" align="c">st_split_item_cancel</text>
+		<texture>ui_drop_amount_btn_common</texture>
+		<text_color>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
+		</text_color>
+	</button_cancel>
+
+	<button_accept x="357" y="242" width="108" height="26" check_mode="0" stretch="1">
+		<text font="hd_title_22" align="c">st_split_item_accept</text>
+		<texture>ui_drop_amount_btn_common</texture>
+		<text_color>
+			<e color="hd_text"/>
+			<t color="hd_accent"/>
+			<d color="hd_muted"/>
+			<h color="hd_sand"/>
+		</text_color>
+	</button_accept>
+	</split_item>
+</w>
