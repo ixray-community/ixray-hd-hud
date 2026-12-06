@@ -27,9 +27,9 @@ function read_ini_value(ini, section, key, method)
 	return nil
 end
 
-function read_config_bool(key, default)
+function read_config_bool(key, default, section)
 	local ok, value = pcall(function ()
-		return read_ini_value(ini_file("engine_external.ltx"), "ui", key, "r_bool")
+		return read_ini_value(ini_file("engine_external.ltx"), section or "ui", key, "r_bool")
 	end)
 	if ok and value ~= nil then
 		return value
@@ -39,6 +39,10 @@ end
 
 function default_navigation_mode()
 	return read_config_bool("UseCompassBar", true) and this.MODE_COMPASS or this.MODE_MINIMAP
+end
+
+function is_3d_pda_available()
+	return read_config_bool("Enable3DPDA", false, "gameplay")
 end
 
 function default_inventory_sort()
@@ -124,7 +128,7 @@ function build_options(_ref)
 		{label = "st_hd_hud_inv_sort_ordering", value = this.SORT_ORDERING},
 	}
 
-	return {
+	local options = {
 		{
 			group = "st_hd_hud_group_general", key = "contextual_status_widget", label = "st_hd_hud_contextual_status",
 			control = _ref.check_box(false), apply = hud_flag("hud_contextual_status"),
@@ -148,6 +152,15 @@ function build_options(_ref)
 			control = _ref.check_box(false), apply = hud_flag("hud_crosshair_point"),
 		},
 	}
+
+	if is_3d_pda_available() then
+		table.insert(options, {
+			group = "st_hd_hud_group_pda", key = "pda_3d", label = "st_hd_hud_pda_3d",
+			control = _ref.check_box(true), apply = hud_flag("hud_pda_3d"),
+		})
+	end
+
+	return options
 end
 
 function migrate_legacy_values(_ref, options)

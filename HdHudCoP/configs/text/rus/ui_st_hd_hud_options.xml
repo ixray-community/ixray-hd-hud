@@ -49,4 +49,11 @@
 	<string id="st_hd_hud_crosshair_dot">
 		<text>Точечный прицел</text>
 	</string>
+
+	<string id="st_hd_hud_group_pda">
+		<text>КПК</text>
+	</string>
+	<string id="st_hd_hud_pda_3d">
+		<text>3D КПК (после загрузки сохранения)</text>
+	</string>
 </string_table>

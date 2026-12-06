@@ -49,4 +49,11 @@
 	<string id="st_hd_hud_crosshair_dot">
 		<text>Dot crosshair</text>
 	</string>
+
+	<string id="st_hd_hud_group_pda">
+		<text>PDA</text>
+	</string>
+	<string id="st_hd_hud_pda_3d">
+		<text>3D PDA (applies after loading a save)</text>
+	</string>
 </string_table>
