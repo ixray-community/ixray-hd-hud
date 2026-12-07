@@ -176,13 +176,19 @@ function build_options(_ref)
 end
 
 function migrate_status_mode(_ref)
+	local classic_index = 1
+	local contextual_index = 2
 	if _ref.has_variable_value("hd_hud_settings", "status_hud_mode") then
+		local stored = _ref.get_stored_variable("hd_hud_settings", "status_hud_mode")
+		if type(stored) ~= "number" then
+			_ref.set_variable_value("hd_hud_settings", "status_hud_mode", stored == this.STATUS_CONTEXTUAL and contextual_index or classic_index)
+		end
 		return
 	end
 	for _, script_name in ipairs({"hd_hud_settings", this.LEGACY_SCRIPT_NAME}) do
 		if _ref.has_variable_value(script_name, "contextual_status_widget") then
 			local enabled = _ref.get_stored_variable(script_name, "contextual_status_widget")
-			_ref.set_variable_value("hd_hud_settings", "status_hud_mode", enabled and this.STATUS_CONTEXTUAL or this.STATUS_CLASSIC)
+			_ref.set_variable_value("hd_hud_settings", "status_hud_mode", enabled and contextual_index or classic_index)
 			return
 		end
 	end
