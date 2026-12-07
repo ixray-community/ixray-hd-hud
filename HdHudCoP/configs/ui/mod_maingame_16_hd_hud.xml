@@ -13,7 +13,7 @@
 	<indicator_intoxication override="remove"/>
 
 	<indicator_stack_panel override="remove"/>
-	<indicator_stack_panel x="775" y="664" width="198" height="28" sp_align="right" spacing="6" override="add"/>
+	<indicator_stack_panel x="770" y="645" width="198" height="28" sp_align="right" spacing="6" override="add"/>
 	<indicator_starvation x="0" y="0" width="20" height="28" stretch="1" override="add"/>
 	<indicator_helmet_broken x="0" y="0" width="20" height="28" stretch="1" override="add"/>
 	<indicator_outfit_broken x="0" y="0" width="20" height="28" stretch="1" override="add"/>
@@ -140,49 +140,28 @@
 
 	<quick_slots_panel override="remove"/>
 
-	<quick_slot0 x="10" y="725" width="28" height="34" stretch="1" override="replace">
-		<counter x="14" y="18" width="16" height="16" stretch="1">
-			<window_name>counter</window_name>
-			<texture a="128">ui_hd_hud_quick_slot_counter</texture>
-			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
-		</counter>
-		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture a="0">ui_hd_hud_quick_slot_back</texture>
-		</auto_frameline>
-	</quick_slot0>
+	<quick_slot0 override="remove"/>
+	<quick_slot1 override="remove"/>
+	<quick_slot2 override="remove"/>
+	<quick_slot3 override="remove"/>
 
-	<quick_slot1 x="44" y="725" width="28" height="34" stretch="1" override="replace">
-		<counter x="14" y="18" width="16" height="16" stretch="1">
+	<quick_slots x="10" y="725" width="28" height="34" stretch="1" count="4" spacing="34" override="add">
+		<counter x="14" y="18" width="16" height="16" stretch="1" low="1">
 			<window_name>counter</window_name>
 			<texture a="128">ui_hd_hud_quick_slot_counter</texture>
 			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
+			<low_color color="hd_warning"/>
 		</counter>
-		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture a="0">ui_hd_hud_quick_slot_back</texture>
-		</auto_frameline>
-	</quick_slot1>
-
-	<quick_slot2 x="78" y="725" width="28" height="34" stretch="1" override="replace">
-		<counter x="14" y="18" width="16" height="16" stretch="1">
-			<window_name>counter</window_name>
-			<texture a="128">ui_hd_hud_quick_slot_counter</texture>
-			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
-		</counter>
-		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture a="0">ui_hd_hud_quick_slot_back</texture>
-		</auto_frameline>
-	</quick_slot2>
-
-	<quick_slot3 x="112" y="725" width="28" height="34" stretch="1" override="replace">
-		<counter x="14" y="18" width="16" height="16" stretch="1">
-			<window_name>counter</window_name>
-			<texture a="128">ui_hd_hud_quick_slot_counter</texture>
-			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
-		</counter>
-		<auto_frameline x="10" y="20" width="17" height="17">
-			<texture a="0">ui_hd_hud_quick_slot_back</texture>
-		</auto_frameline>
-	</quick_slot3>
+		<key x="0" y="0" width="12" height="12" first="1">
+			<text font="hd_text_16" r="222" g="226" b="228" a="140" align="l" vert_align="t"/>
+		</key>
+		<use_fx time="0.18" offset_y="-3">
+			<color color="hd_title"/>
+		</use_fx>
+		<hint_glow x="0" y="0" width="28" height="34" stretch="1" blink="1.5">
+			<texture r="232" g="163" b="61" a="110">ui_hd_hud_quick_slot_back</texture>
+		</hint_glow>
+	</quick_slots>
 
 	<quick_slot0_text x="-89200" y="644" width="17" height="13" override="replace">
 		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_1</text>
