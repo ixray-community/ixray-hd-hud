@@ -148,12 +148,13 @@
 	<quick_slots x="10" y="725" width="28" height="34" stretch="1" count="4" spacing="34" override="add">
 		<counter x="14" y="18" width="16" height="16" stretch="1" low="1">
 			<window_name>counter</window_name>
-			<texture a="128">ui_hd_hud_quick_slot_counter</texture>
+			<texture a="200">ui_hd_hud_quick_slot_counter</texture>
 			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
 			<low_color color="hd_warning"/>
 		</counter>
-		<key x="0" y="0" width="12" height="12" first="1">
-			<text font="hd_text_16" r="222" g="226" b="228" a="140" align="l" vert_align="t"/>
+		<key x="0" y="0" width="12" height="12" stretch="1" first="1">
+			<texture a="200">ui_hd_hud_quick_slot_counter</texture>
+			<text y="1" font="hd_text_16" r="222" g="226" b="228" a="140" align="c" vert_align="c"/>
 		</key>
 		<use_fx time="0.18" offset_y="-3">
 			<color color="hd_title"/>
@@ -182,40 +183,79 @@
 		<indik_psi override="remove"/>
 		<indik_acid override="remove"/>
 
-		<indik_stack_panel x="890" y="20" width="30" height="200" sp_align="right" spacing="10" override="add"/>
+		<indik_stack_panel x="-99000" y="20" width="30" height="200" sp_align="right" spacing="10" override="add"/>
 		<indik_rad x="0" y="0" width="25" height="30" stretch="1" override="add"/>
 		<indik_fire x="0" y="0" width="25" height="30" stretch="1" override="add"/>
 		<indik_psi x="0" y="0" width="25" height="30" stretch="1" override="add"/>
 		<indik_acid x="0" y="0" width="25" height="30" stretch="1" override="add"/>
 
-		<back x="890" y="700" width="125" height="60" stretch="1" override="replace">
-			<texture a="255">ui_inGame2_Patroni_HUD_main_window</texture>
+		<back x="883.44" y="726.57" width="130.56" height="32.43" stretch="1" override="replace">
+			<texture>ui_hd_hud_device_frame</texture>
 		</back>
 
-		<progress_bar_health x="911" y="738" width="95" height="16" stretch="1" horz="1" min="0" max="1" pos="0"
-			expression="floor(fltPlayerHealth * 55.0) / 55.0" override="replace">
+		<static_weapon x="905.52" y="700.65" width="108.48" height="26.45" stretch="1" override="add">
+			<texture>ui_hd_hud_device_plate</texture>
+			<text font="hd_text_14" r="255" g="255" b="255" a="0"/>
+		</static_weapon>
+
+		<static_health x="890" y="738.3" width="8.32" height="11.09" stretch="1" override="add">
+			<texture color="hd_text">ui_hd_hud_health_ico</texture>
+		</static_health>
+
+		<progress_bar_health_trail x="17.12" y="-3.63" width="82.88" height="11.52" stretch="1" horz="1" min="0" max="1" pos="1" delay="0.6" speed="0.5" override="add">
 			<progress stretch="1">
-				<texture r="167" g="46" b="44" gradient="h" gradient_r="247" gradient_g="69" gradient_b="66">ui_inGame2_Patroni_HUD_red_bar</texture>
+				<texture r="242" g="244" b="245" a="140">ui_hd_hud_device_trail</texture>
 			</progress>
+		</progress_bar_health_trail>
+
+		<progress_bar_health x="17.12" y="-3.63" width="82.88" height="11.52" stretch="1" horz="1" min="0" max="1" pos="1" steps="20" override="replace">
+			<progress stretch="1">
+				<texture>ui_hd_hud_device_health</texture>
+			</progress>
+			<min_color r="226" g="86" b="72" a="255"/>
+			<middle_color r="201" g="83" b="74" a="255"/>
+			<max_color r="201" g="83" b="74" a="255"/>
 		</progress_bar_health>
 
-		<progress_bar_stamina x="-88900" y="-73400" width="114.000" height="11.000" stretch="1" horz="1" min="0" max="1" pos="0"
-			expression="floor(fltPlayerPower * 55.0) / 55.0" override="replace">
+		<progress_bar_stamina x="907.12" y="748.33" width="82.88" height="2.13" stretch="1" horz="1" min="0" max="1" pos="1"
+			hide_when_full="1" full_delay="1" show_speed="6" hide_speed="3" override="replace">
 			<progress stretch="1">
-				<texture r="43" g="118" b="170">ui_inGame2_Patroni_HUD_blue_bar</texture>
+				<texture>ui_hd_hud_device_stamina</texture>
 			</progress>
+			<min_color r="74" g="141" b="191" a="255"/>
+			<max_color r="74" g="141" b="191" a="255"/>
 		</progress_bar_stamina>
+
+		<threat_ladder x="996.72" y="734.68" width="5.76" height="15.36" count="5" gap="1.71" critical_from="3" bleeding_full="1" override="add">
+			<rung x="0" y="0" width="5.76" height="1.71" stretch="1">
+				<texture>ui_hd_hud_device_rung</texture>
+			</rung>
+			<off_color r="255" g="255" b="255" a="0"/>
+			<warning_color color="hd_accent"/>
+			<critical_color color="hd_negative"/>
+		</threat_ladder>
+
+		<event_caption x="921.84" y="702.35" width="44.16" height="11.09" duration="1.5" fade="0.3" health_low="0.25" fire_mode="1"
+			bleeding="st_hud_caption_bleeding" health_low_text="st_hud_caption_health_low"
+			ammo_low="st_hud_caption_ammo_low" ammo_empty="st_hud_caption_ammo_empty" misfire="st_hud_misfire"
+			radiation="st_hud_caption_radiation" fire="st_hud_caption_fire" acid="st_hud_caption_acid" psi="st_hud_caption_psi" override="add">
+			<text font="hd_text_14" align="r" vert_align="c" color="hd_title"/>
+			<info_color color="hd_title"/>
+			<warning_color color="hd_warning"/>
+			<critical_color color="hd_negative"/>
+		</event_caption>
 
 		<static_cur_ammo override="remove"/>
 		<static_fmj_ammo override="remove"/>
 		<static_ap_ammo override="remove"/>
+		<static_fire_mode override="remove"/>
 
-		<static_ammo_adaptive x="910.000" y="698" width="72.000" height="36.000" separator="/" low="0.25" empty="0" blink="3" mags_suffix="st_hud_mags" override="add">
-			<clip_text x="-2" y="0" width="30" height="36">
-				<text complex_mode="0" font="hd_display_40" color="hd_text" align="r" vert_align="c"/>
+		<static_ammo_adaptive x="960.48" y="700.65" width="60.8" height="26.45" separator="/" low="0.25" empty="0" blink="3" mags_suffix="st_hud_mags" override="add">
+			<clip_text x="0" y="0" width="27.52" height="26.45">
+				<text complex_mode="0" font="hd_title_30" color="hd_text" align="r" vert_align="c"/>
 			</clip_text>
-			<total_text x="30" y="0" width="30" height="36">
-				<text complex_mode="0" font="hd_title_18" r="222" g="226" b="228" a="128" align="l" vert_align="c"/>
+			<total_text x="29.44" y="1.2" width="24" height="26.45">
+				<text complex_mode="0" font="hd_title_16" r="222" g="226" b="228" a="128" align="l" vert_align="c"/>
 			</total_text>
 			<anim on_shot="punch" on_reload="roll" punch_time="0.12" punch_y="-2" roll_time="0.3">
 				<punch_color color="hd_title"/>
@@ -224,32 +264,17 @@
 			<empty_color color="hd_negative"/>
 		</static_ammo_adaptive>
 
-		<static_wpn_icon x="990.000" y="710" width="45" height="24" align="c" alignment="c" stretch="1" mode="caliber" override="replace">
-			<caliber_text x="-4" y="9" width="30" height="20" stretch="1">
-				<text font="hd_title_18" align="r" vert_align="t" r="222" g="226" b="228" a="128"/>
+		<static_wpn_icon x="16.32" y="13.23" width="44.16" height="11.09" stretch="1" mode="caliber" override="replace">
+			<caliber_text x="0" y="0" width="44.16" height="11.09" stretch="1">
+				<text font="hd_text_14" align="r" vert_align="c" color="hd_sand"/>
 			</caliber_text>
-			<caliber_icon x="30" y="10" width="10" height="13" align="l" stretch="1"/>
-			<next_ammo x="-40" y="-16" width="85" height="14" prefix="> ">
-				<text font="hd_text_16" align="r" vert_align="c" r="222" g="226" b="228" a="110"/>
-			</next_ammo>
 			<no_ammo_color color="hd_negative"/>
 		</static_wpn_icon>
 
-		<static_fire_mode x="899" y="707" width="14" height="17" stretch="1" mode="icon" override="replace">
-			<text font="hd_text_16" align="c" vert_align="c" color="hd_text"/>
-			<hint x="800" y="707" width="94" height="17" duration="0.7">
-				<text font="hd_text_16" align="r" vert_align="c" color="hd_title"/>
-			</hint>
-		</static_fire_mode>
-
-		<static_misfire x="890" y="682" width="125" height="16" blink="2" override="add">
-			<text font="hd_text_16" align="c" vert_align="c" color="hd_negative">st_hud_misfire</text>
-		</static_misfire>
-
-		<static_ammo_pickup x="890" y="666" width="125" height="16" format="+%d" show_name="1" override="add">
-			<text font="hd_text_16" align="c" vert_align="c" color="hd_positive"/>
+		<static_ammo_pickup x="883.44" y="686.99" width="130.56" height="10.24" format="+%d" show_name="1" override="add">
+			<text font="hd_text_14" align="r" vert_align="c" color="hd_positive"/>
 		</static_ammo_pickup>
 
-		<contextual_display show_speed="4" hide_speed="3" hide_delay="2.5" health_threshold="0.002" override="add"/>
+		<contextual_display show_speed="4" hide_speed="3" hide_delay="2.5" health_threshold="0.002" idle_alpha="0.35" override="add"/>
 	</hud_states>
 </w>

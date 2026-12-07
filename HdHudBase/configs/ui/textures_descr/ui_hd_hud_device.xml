@@ -1,0 +1,11 @@
+<w>
+	<file name="ui\ui_hd_hud_device" scale="2">
+		<texture id="ui_hd_hud_device_frame" x="16" y="16" width="204" height="38" />
+		<texture id="ui_hd_hud_device_plate" x="16" y="70" width="169.5" height="31" />
+		<texture id="ui_hd_hud_device_health" x="16" y="117" width="129.5" height="13.5" />
+		<texture id="ui_hd_hud_device_trail" x="16" y="117" width="129.5" height="13.5" />
+		<texture id="ui_hd_hud_device_stamina" x="16" y="146.5" width="129.5" height="2.5" />
+		<texture id="ui_hd_hud_device_rung" x="16" y="165" width="9" height="2" />
+		<texture id="ui_hd_hud_health_ico" x="244" y="24" width="22" height="22" />
+	</file>
+</w>

@@ -9,4 +9,28 @@
 	<string id="st_hud_misfire">
 		<text>MISFIRE  $$ACTION_WPN_RELOAD$$</text>
 	</string>
+	<string id="st_hud_caption_bleeding">
+		<text>Bleeding</text>
+	</string>
+	<string id="st_hud_caption_health_low">
+		<text>Low health</text>
+	</string>
+	<string id="st_hud_caption_ammo_low">
+		<text>Low ammo</text>
+	</string>
+	<string id="st_hud_caption_ammo_empty">
+		<text>Magazine empty</text>
+	</string>
+	<string id="st_hud_caption_radiation">
+		<text>Radiation</text>
+	</string>
+	<string id="st_hud_caption_fire">
+		<text>Fire</text>
+	</string>
+	<string id="st_hud_caption_acid">
+		<text>Chemical</text>
+	</string>
+	<string id="st_hud_caption_psi">
+		<text>Psi</text>
+	</string>
 </string_table>

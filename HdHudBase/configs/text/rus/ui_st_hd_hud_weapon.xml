@@ -9,4 +9,28 @@
 	<string id="st_hud_misfire">
 		<text>ОСЕЧКА  $$ACTION_WPN_RELOAD$$</text>
 	</string>
+	<string id="st_hud_caption_bleeding">
+		<text>Кровотечение</text>
+	</string>
+	<string id="st_hud_caption_health_low">
+		<text>Мало здоровья</text>
+	</string>
+	<string id="st_hud_caption_ammo_low">
+		<text>Мало патронов</text>
+	</string>
+	<string id="st_hud_caption_ammo_empty">
+		<text>Магазин пуст</text>
+	</string>
+	<string id="st_hud_caption_radiation">
+		<text>Радиация</text>
+	</string>
+	<string id="st_hud_caption_fire">
+		<text>Огонь</text>
+	</string>
+	<string id="st_hud_caption_acid">
+		<text>Химия</text>
+	</string>
+	<string id="st_hud_caption_psi">
+		<text>Пси-излучение</text>
+	</string>
 </string_table>
