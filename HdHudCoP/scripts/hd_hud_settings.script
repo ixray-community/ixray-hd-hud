@@ -106,6 +106,10 @@ function apply_inventory_grid(enabled)
 	end
 end
 
+function apply_weapon_preset(preset)
+	get_console():execute("hud_wpn_preset " .. preset)
+end
+
 function combo_box(_ref, items, default_value)
 	local default_index = 1
 	local list = {}
@@ -128,6 +132,12 @@ function build_options(_ref)
 		{label = "st_hd_hud_inv_sort_ordering", value = this.SORT_ORDERING},
 	}
 
+	local weapon_preset_items = {
+		{label = "st_hd_hud_wpn_preset_minimal", value = "minimal"},
+		{label = "st_hd_hud_wpn_preset_classic", value = "classic"},
+		{label = "st_hd_hud_wpn_preset_detailed", value = "detailed"},
+	}
+
 	local options = {
 		{
 			group = "st_hd_hud_group_general", key = "contextual_status_widget", label = "st_hd_hud_contextual_status",
@@ -146,6 +156,10 @@ function build_options(_ref)
 		{
 			group = "st_hd_hud_group_inventory", key = "inventory_grid", label = "st_hd_hud_inventory_grid",
 			control = _ref.check_box(default_inventory_grid_enabled()), apply = apply_inventory_grid,
+		},
+		{
+			group = "st_hd_hud_group_weapon", key = "weapon_hud_preset", label = "st_hd_hud_wpn_preset",
+			control = combo_box(_ref, weapon_preset_items, "classic"), apply = apply_weapon_preset,
 		},
 		{
 			group = "st_hd_hud_group_crosshair", key = "switch_to_crosshair_point_mode", label = "st_hd_hud_crosshair_dot",

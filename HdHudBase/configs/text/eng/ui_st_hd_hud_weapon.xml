@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="ui_fire_mode_gl">
+		<text>GL</text>
+	</string>
+	<string id="st_hud_mags">
+		<text>mag.</text>
+	</string>
+	<string id="st_hud_misfire">
+		<text>MISFIRE  $$ACTION_WPN_RELOAD$$</text>
+	</string>
+</string_table>
