@@ -2,6 +2,8 @@ this.MODE_COMPASS = "compass_bar"
 this.MODE_MINIMAP = "minimap"
 this.SORT_CATEGORIES = "categories"
 this.SORT_ORDERING = "ordering"
+this.STATUS_CLASSIC = "classic"
+this.STATUS_CONTEXTUAL = "contextual"
 this.LEGACY_SCRIPT_NAME = "ixr_hd_hud"
 
 this.Registered = {}
@@ -106,8 +108,9 @@ function apply_inventory_grid(enabled)
 	end
 end
 
-function apply_weapon_preset(preset)
-	get_console():execute("hud_wpn_preset " .. preset)
+function apply_status_mode(mode)
+	get_console():execute("hud_wpn_preset classic")
+	set_hud_flag("hud_contextual_status", mode == this.STATUS_CONTEXTUAL)
 end
 
 function combo_box(_ref, items, default_value)
@@ -132,16 +135,15 @@ function build_options(_ref)
 		{label = "st_hd_hud_inv_sort_ordering", value = this.SORT_ORDERING},
 	}
 
-	local weapon_preset_items = {
-		{label = "st_hd_hud_wpn_preset_minimal", value = "minimal"},
-		{label = "st_hd_hud_wpn_preset_classic", value = "classic"},
-		{label = "st_hd_hud_wpn_preset_detailed", value = "detailed"},
+	local status_items = {
+		{label = "st_hd_hud_status_classic", value = this.STATUS_CLASSIC},
+		{label = "st_hd_hud_status_contextual", value = this.STATUS_CONTEXTUAL},
 	}
 
 	local options = {
 		{
-			group = "st_hd_hud_group_general", key = "contextual_status_widget", label = "st_hd_hud_contextual_status",
-			control = _ref.check_box(false), apply = hud_flag("hud_contextual_status"),
+			group = "st_hd_hud_group_general", key = "status_hud_mode", label = "st_hd_hud_status_mode",
+			control = combo_box(_ref, status_items, this.STATUS_CLASSIC), apply = apply_status_mode,
 		},
 		{
 			group = "st_hd_hud_group_navigation", key = "navigation_hud", label = "st_hd_hud_navigation_mode",
@@ -158,10 +160,6 @@ function build_options(_ref)
 			control = _ref.check_box(default_inventory_grid_enabled()), apply = apply_inventory_grid,
 		},
 		{
-			group = "st_hd_hud_group_weapon", key = "weapon_hud_preset", label = "st_hd_hud_wpn_preset",
-			control = combo_box(_ref, weapon_preset_items, "classic"), apply = apply_weapon_preset,
-		},
-		{
 			group = "st_hd_hud_group_crosshair", key = "switch_to_crosshair_point_mode", label = "st_hd_hud_crosshair_dot",
 			control = _ref.check_box(false), apply = hud_flag("hud_crosshair_point"),
 		},
@@ -175,6 +173,19 @@ function build_options(_ref)
 	end
 
 	return options
+end
+
+function migrate_status_mode(_ref)
+	if _ref.has_variable_value("hd_hud_settings", "status_hud_mode") then
+		return
+	end
+	for _, script_name in ipairs({"hd_hud_settings", this.LEGACY_SCRIPT_NAME}) do
+		if _ref.has_variable_value(script_name, "contextual_status_widget") then
+			local enabled = _ref.get_stored_variable(script_name, "contextual_status_widget")
+			_ref.set_variable_value("hd_hud_settings", "status_hud_mode", enabled and this.STATUS_CONTEXTUAL or this.STATUS_CLASSIC)
+			return
+		end
+	end
 end
 
 function migrate_legacy_values(_ref, options)
@@ -206,6 +217,7 @@ end
 function register_options(_ref)
 	local options = build_options(_ref)
 	migrate_legacy_values(_ref, options)
+	migrate_status_mode(_ref)
 
 	for _, option in ipairs(options) do
 		this.Registered[option.key] = option

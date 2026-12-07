@@ -10,8 +10,8 @@
 	<string id="st_hd_hud_group_general">
 		<text>Общие</text>
 	</string>
-	<string id="st_hd_hud_contextual_status">
-		<text>Контекстный виджет состояния</text>
+	<string id="st_hd_hud_status_mode">
+		<text>Режим виджета состояния</text>
 	</string>
 
 	<string id="st_hd_hud_group_navigation">
@@ -56,19 +56,10 @@
 	<string id="st_hd_hud_pda_3d">
 		<text>3D КПК (после загрузки сохранения)</text>
 	</string>
-	<string id="st_hd_hud_group_weapon">
-		<text>HUD оружия</text>
+	<string id="st_hd_hud_status_contextual">
+		<text>Контекстный</text>
 	</string>
-	<string id="st_hd_hud_wpn_preset">
-		<text>Пресет HUD оружия</text>
-	</string>
-	<string id="st_hd_hud_wpn_preset_minimal">
-		<text>Минимальный</text>
-	</string>
-	<string id="st_hd_hud_wpn_preset_classic">
+	<string id="st_hd_hud_status_classic">
 		<text>Классический</text>
-	</string>
-	<string id="st_hd_hud_wpn_preset_detailed">
-		<text>Подробный</text>
 	</string>
 </string_table>

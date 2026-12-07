@@ -10,8 +10,8 @@
 	<string id="st_hd_hud_group_general">
 		<text>General</text>
 	</string>
-	<string id="st_hd_hud_contextual_status">
-		<text>Contextual status widget</text>
+	<string id="st_hd_hud_status_mode">
+		<text>Status widget mode</text>
 	</string>
 
 	<string id="st_hd_hud_group_navigation">
@@ -56,19 +56,10 @@
 	<string id="st_hd_hud_pda_3d">
 		<text>3D PDA (applies after loading a save)</text>
 	</string>
-	<string id="st_hd_hud_group_weapon">
-		<text>Weapon HUD</text>
+	<string id="st_hd_hud_status_contextual">
+		<text>Contextual</text>
 	</string>
-	<string id="st_hd_hud_wpn_preset">
-		<text>Weapon HUD preset</text>
-	</string>
-	<string id="st_hd_hud_wpn_preset_minimal">
-		<text>Minimal</text>
-	</string>
-	<string id="st_hd_hud_wpn_preset_classic">
+	<string id="st_hd_hud_status_classic">
 		<text>Classic</text>
-	</string>
-	<string id="st_hd_hud_wpn_preset_detailed">
-		<text>Detailed</text>
 	</string>
 </string_table>
