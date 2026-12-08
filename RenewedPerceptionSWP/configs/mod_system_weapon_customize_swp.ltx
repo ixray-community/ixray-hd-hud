@@ -2,7 +2,7 @@
 ui_functor     = ui_weapon_customize.open
 xml            = weapon_customize.xml
 refresh_ms     = 250
-focus_zoom     = 1.9
+focus_zoom     = 1.6
 rotate_step    = 30
 snd_open       = interface\inv_open
 snd_close      = interface\inv_close
@@ -16,6 +16,13 @@ parent   = ui
 priority = 150
 block    = all
 label    = kb_layer_weapon_customize
+
+[hotkey.wc_open]
+context  = game
+key      = kT
+options  = kb_grp_weapon_customize
+label    = kb_wc_open
+hint     = 1
 
 [hotkey.wc_slot_prev]
 context  = weapon_customize

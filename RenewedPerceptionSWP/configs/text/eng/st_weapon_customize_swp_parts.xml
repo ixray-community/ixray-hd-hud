@@ -186,4 +186,181 @@
 	<string id="grip_kac_vertical">
 		<text>KAC vertical grip</text>
 	</string>
+	<string id="charge_rp1">
+		<text>RP-1 charging handle</text>
+	</string>
+	<string id="charge_css">
+		<text>CSS charging handle</text>
+	</string>
+	<string id="tactical_block_an_peq_15">
+		<text>AN/PEQ-15</text>
+	</string>
+	<string id="grip_zenit_rk2">
+		<text>Zenit RK-2 grip</text>
+	</string>
+	<string id="grip_zenit_rk1">
+		<text>Zenit RK-1 grip</text>
+	</string>
+	<string id="grip_zenit_rk5">
+		<text>Zenit RK-5 grip</text>
+	</string>
+	<string id="grip_magpul_afg_mlock">
+		<text>Magpul AFG M-LOK</text>
+	</string>
+	<string id="grip_magpul_afg_mlock_fde">
+		<text>Magpul AFG M-LOK FDE</text>
+	</string>
+	<string id="grip_magpul_afg">
+		<text>Magpul AFG</text>
+	</string>
+	<string id="grip_magpul_afg_oliva">
+		<text>Magpul AFG Olive</text>
+	</string>
+	<string id="handguard_b10">
+		<text>Zenit B-10 handguard</text>
+	</string>
+	<string id="handguard_b11">
+		<text>Zenit B-11 handguard</text>
+	</string>
+	<string id="handguard_goliaf">
+		<text>Goliaf handguard</text>
+	</string>
+	<string id="handguard_vss_std">
+		<text>VSS handguard</text>
+	</string>
+	<string id="handguard_g36_std">
+		<text>G36 handguard</text>
+	</string>
+	<string id="handguard_akm_l">
+		<text>AKM handguard</text>
+	</string>
+	<string id="handguard_magpul_moe_akm">
+		<text>Magpul MOE AKM handguard</text>
+	</string>
+	<string id="handguard_hexagon_truba">
+		<text>Hexagon tube handguard</text>
+	</string>
+	<string id="handguard_mp5_tri_rail">
+		<text>MP5 tri-rail handguard</text>
+	</string>
+	<string id="magazine_pm_8_std">
+		<text>PM 8-round magazine</text>
+	</string>
+	<string id="magazine_tt33_8_std">
+		<text>TT-33 8-round magazine</text>
+	</string>
+	<string id="magazine_glock_17_std">
+		<text>Glock 17-round magazine</text>
+	</string>
+	<string id="magazine_vss_10_std">
+		<text>VSS 10-round magazine</text>
+	</string>
+	<string id="magazine_g36_30_std">
+		<text>G36 30-round magazine</text>
+	</string>
+	<string id="magazine_beretta_17_std">
+		<text>Beretta 17-round magazine</text>
+	</string>
+	<string id="mount_rmr_high_profile">
+		<text>RMR mount, high</text>
+	</string>
+	<string id="mount_rmr_low_profile">
+		<text>RMR mount, low</text>
+	</string>
+	<string id="mount_aimpoint_lrp">
+		<text>Aimpoint LRP mount</text>
+	</string>
+	<string id="mount_scope_sag_low">
+		<text>SAG mount, low</text>
+	</string>
+	<string id="mount_6p29m">
+		<text>6P29M mount</text>
+	</string>
+	<string id="mount_b3_ring">
+		<text>B-3 ring mount</text>
+	</string>
+	<string id="mount_b3_combo">
+		<text>B-3 combo mount</text>
+	</string>
+	<string id="mount_scope_amm">
+		<text>AMM scope mount</text>
+	</string>
+	<string id="mount_scope_sag_bit">
+		<text>SAG BIT mount</text>
+	</string>
+	<string id="mount_g36_std">
+		<text>G36 mount</text>
+	</string>
+	<string id="mount_b12">
+		<text>B-12 mount</text>
+	</string>
+	<string id="mount_hexagon_big">
+		<text>Hexagon mount, large</text>
+	</string>
+	<string id="mount_hexagon_small">
+		<text>Hexagon mount, small</text>
+	</string>
+	<string id="mount_mp5_mfi">
+		<text>MP5 MFI mount</text>
+	</string>
+	<string id="mount_mp5_nar_low">
+		<text>MP5 NAR mount, low</text>
+	</string>
+	<string id="muzzle_g36_std">
+		<text>G36 muzzle device</text>
+	</string>
+	<string id="pistol_grip_pm_std">
+		<text>PM grip</text>
+	</string>
+	<string id="pistol_grip_pb_std">
+		<text>PB grip</text>
+	</string>
+	<string id="pistol_val_rk-3">
+		<text>RK-3 grip</text>
+	</string>
+	<string id="pistol_glock_pachmayr">
+		<text>Glock Pachmayr sleeve</text>
+	</string>
+	<string id="reciever_glock17_std">
+		<text>Glock 17 slide</text>
+	</string>
+	<string id="scope_micro_t1">
+		<text>Micro T-1 sight</text>
+	</string>
+	<string id="scope_g36_std">
+		<text>G36 scope</text>
+	</string>
+	<string id="sight_front_glock17_std">
+		<text>Glock 17 front sight</text>
+	</string>
+	<string id="sight_front_beretta_std">
+		<text>Beretta front sight</text>
+	</string>
+	<string id="sight_rear_pm_std">
+		<text>PM rear sight</text>
+	</string>
+	<string id="sight_rear_akmp">
+		<text>AKMP rear sight</text>
+	</string>
+	<string id="sight_ak_tactical_tula">
+		<text>Tula tactical rear sight</text>
+	</string>
+	<string id="sight_rear_glock17_std">
+		<text>Glock 17 rear sight</text>
+	</string>
+	<string id="sight_rear_beretta_std">
+		<text>Beretta rear sight</text>
+	</string>
+	<string id="silencer_hexagon_ak">
+		<text>Hexagon AK suppressor</text>
+	</string>
+	<string id="silencer_osprey_9">
+		<text>Osprey 9 suppressor</text>
+	</string>
+	<string id="silencer_alpha_9">
+		<text>Alpha 9 suppressor</text>
+	</string>
+	<string id="stock_g36_std">
+		<text>G36 stock</text>
+	</string>
 </string_table>

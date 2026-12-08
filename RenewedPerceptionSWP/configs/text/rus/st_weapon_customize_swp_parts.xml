@@ -186,4 +186,181 @@
 	<string id="grip_kac_vertical">
 		<text>Рукоять KAC вертикальная</text>
 	</string>
+	<string id="charge_rp1">
+		<text>Рукоятка взведения РП-1</text>
+	</string>
+	<string id="charge_css">
+		<text>Рукоятка взведения CSS</text>
+	</string>
+	<string id="tactical_block_an_peq_15">
+		<text>ЛЦУ AN/PEQ-15</text>
+	</string>
+	<string id="grip_zenit_rk2">
+		<text>Рукоять РК-2</text>
+	</string>
+	<string id="grip_zenit_rk1">
+		<text>Рукоять РК-1</text>
+	</string>
+	<string id="grip_zenit_rk5">
+		<text>Рукоять РК-5</text>
+	</string>
+	<string id="grip_magpul_afg_mlock">
+		<text>Упор Magpul AFG M-LOK</text>
+	</string>
+	<string id="grip_magpul_afg_mlock_fde">
+		<text>Упор Magpul AFG M-LOK (песочный)</text>
+	</string>
+	<string id="grip_magpul_afg">
+		<text>Упор Magpul AFG</text>
+	</string>
+	<string id="grip_magpul_afg_oliva">
+		<text>Упор Magpul AFG (олива)</text>
+	</string>
+	<string id="handguard_b10">
+		<text>Цевьё Зенит Б-10</text>
+	</string>
+	<string id="handguard_b11">
+		<text>Цевьё Зенит Б-11</text>
+	</string>
+	<string id="handguard_goliaf">
+		<text>Цевьё «Голиаф»</text>
+	</string>
+	<string id="handguard_vss_std">
+		<text>Цевьё ВСС</text>
+	</string>
+	<string id="handguard_g36_std">
+		<text>Цевьё G36</text>
+	</string>
+	<string id="handguard_akm_l">
+		<text>Цевьё АКМ</text>
+	</string>
+	<string id="handguard_magpul_moe_akm">
+		<text>Цевьё Magpul MOE AKM</text>
+	</string>
+	<string id="handguard_hexagon_truba">
+		<text>Цевьё Hexagon (труба)</text>
+	</string>
+	<string id="handguard_mp5_tri_rail">
+		<text>Цевьё MP5 с тремя планками</text>
+	</string>
+	<string id="magazine_pm_8_std">
+		<text>Магазин ПМ на 8</text>
+	</string>
+	<string id="magazine_tt33_8_std">
+		<text>Магазин ТТ на 8</text>
+	</string>
+	<string id="magazine_glock_17_std">
+		<text>Магазин Glock на 17</text>
+	</string>
+	<string id="magazine_vss_10_std">
+		<text>Магазин ВСС на 10</text>
+	</string>
+	<string id="magazine_g36_30_std">
+		<text>Магазин G36 на 30</text>
+	</string>
+	<string id="magazine_beretta_17_std">
+		<text>Магазин Beretta на 17</text>
+	</string>
+	<string id="mount_rmr_high_profile">
+		<text>Крепление RMR (высокое)</text>
+	</string>
+	<string id="mount_rmr_low_profile">
+		<text>Крепление RMR (низкое)</text>
+	</string>
+	<string id="mount_aimpoint_lrp">
+		<text>Крепление Aimpoint LRP</text>
+	</string>
+	<string id="mount_scope_sag_low">
+		<text>Кронштейн SAG (низкий)</text>
+	</string>
+	<string id="mount_6p29m">
+		<text>Кронштейн 6П29М</text>
+	</string>
+	<string id="mount_b3_ring">
+		<text>Кронштейн Б-3 (кольца)</text>
+	</string>
+	<string id="mount_b3_combo">
+		<text>Кронштейн Б-3 (комбо)</text>
+	</string>
+	<string id="mount_scope_amm">
+		<text>Кронштейн AMM</text>
+	</string>
+	<string id="mount_scope_sag_bit">
+		<text>Кронштейн SAG BIT</text>
+	</string>
+	<string id="mount_g36_std">
+		<text>Крепление G36</text>
+	</string>
+	<string id="mount_b12">
+		<text>Кронштейн Б-12</text>
+	</string>
+	<string id="mount_hexagon_big">
+		<text>Крепление Hexagon (большое)</text>
+	</string>
+	<string id="mount_hexagon_small">
+		<text>Крепление Hexagon (малое)</text>
+	</string>
+	<string id="mount_mp5_mfi">
+		<text>Крепление MP5 MFI</text>
+	</string>
+	<string id="mount_mp5_nar_low">
+		<text>Крепление MP5 NAR (низкое)</text>
+	</string>
+	<string id="muzzle_g36_std">
+		<text>Дульный тормоз G36</text>
+	</string>
+	<string id="pistol_grip_pm_std">
+		<text>Накладки ПМ</text>
+	</string>
+	<string id="pistol_grip_pb_std">
+		<text>Накладки ПБ</text>
+	</string>
+	<string id="pistol_val_rk-3">
+		<text>Рукоять РК-3</text>
+	</string>
+	<string id="pistol_glock_pachmayr">
+		<text>Накладка Pachmayr для Glock</text>
+	</string>
+	<string id="reciever_glock17_std">
+		<text>Затвор Glock 17</text>
+	</string>
+	<string id="scope_micro_t1">
+		<text>Коллиматор Micro T-1</text>
+	</string>
+	<string id="scope_g36_std">
+		<text>Прицел G36</text>
+	</string>
+	<string id="sight_front_glock17_std">
+		<text>Мушка Glock 17</text>
+	</string>
+	<string id="sight_front_beretta_std">
+		<text>Мушка Beretta</text>
+	</string>
+	<string id="sight_rear_pm_std">
+		<text>Целик ПМ</text>
+	</string>
+	<string id="sight_rear_akmp">
+		<text>Целик АКМП</text>
+	</string>
+	<string id="sight_ak_tactical_tula">
+		<text>Тактический целик Tula</text>
+	</string>
+	<string id="sight_rear_glock17_std">
+		<text>Целик Glock 17</text>
+	</string>
+	<string id="sight_rear_beretta_std">
+		<text>Целик Beretta</text>
+	</string>
+	<string id="silencer_hexagon_ak">
+		<text>Глушитель Hexagon АК</text>
+	</string>
+	<string id="silencer_osprey_9">
+		<text>Глушитель Osprey 9</text>
+	</string>
+	<string id="silencer_alpha_9">
+		<text>Глушитель Alpha 9</text>
+	</string>
+	<string id="stock_g36_std">
+		<text>Приклад G36</text>
+	</string>
 </string_table>

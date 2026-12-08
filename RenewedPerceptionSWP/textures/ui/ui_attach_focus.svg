@@ -1,0 +1,16 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_4386_2016)">
+<circle cx="125" cy="125" r="60" stroke-width="4" stroke="#CCFF00" stroke-opacity="0.5"/>
+</g>
+<circle cx="125" cy="125" r="47" stroke-width="6" stroke="#CCFF00"/>
+<circle cx="125" cy="125" r="5" fill="#CCFF00"/>
+<circle cx="125" cy="125" r="54" stroke-width="4" stroke="#CCFF00" stroke-opacity="0.4"/>
+<circle cx="125" cy="125" r="60" stroke-width="4" stroke="#CCFF00" stroke-opacity="0.1"/>
+<defs>
+<filter id="filter0_f_4386_2016" x="40.6" y="40.6" width="168.8" height="168.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="11.2" result="effect1_foregroundBlur_4386_2016"/>
+</filter>
+</defs>
+</svg>

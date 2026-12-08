@@ -49,7 +49,7 @@
 		<text>This weapon has no customizable slots.</text>
 	</string>
 	<string id="wc_details_pick">
-		<text>Pick a part from the list. Hover a part to preview it on the weapon.</text>
+		<text>Hover a part to try it on. Click to install.</text>
 	</string>
 	<string id="wc_details_detach">
 		<text>%s goes back to the backpack.</text>
@@ -97,7 +97,7 @@
 		<text>none</text>
 	</string>
 	<string id="wc_viewport_hint">
-		<text>LMB - rotate  ·  RMB - pan  ·  Wheel - zoom  ·  Click a point - select slot</text>
+		<text>Click a weapon part or an attach point.  LMB - rotate, RMB - pan, wheel - zoom</text>
 	</string>
 	<string id="wc_toast_already">
 		<text>This part is already installed</text>
@@ -341,5 +341,23 @@
 	</string>
 	<string id="kb_wc_close">
 		<text>Close window</text>
+	</string>
+	<string id="wc_state_detach">
+		<text>to backpack</text>
+	</string>
+	<string id="wc_details_preview">
+		<text>Preview: %s</text>
+	</string>
+	<string id="wc_toast_pick">
+		<text>Pick a part in the bottom panel first</text>
+	</string>
+	<string id="wc_tip_no_weapon">
+		<text>Hold a weapon that accepts attachments.</text>
+	</string>
+	<string id="kb_wc_open">
+		<text>Customize the weapon in hands</text>
+	</string>
+	<string id="wc_hint_back">
+		<text>Back</text>
 	</string>
 </string_table>
