@@ -43,13 +43,13 @@
 		<text>вариантов: %d</text>
 	</string>
 	<string id="wc_no_parts">
-		<text>Для этого узла нет совместимых деталей.</text>
+		<text>Нет доступных деталей для этого узла.</text>
 	</string>
 	<string id="wc_no_slots">
 		<text>У этого оружия нет настраиваемых узлов.</text>
 	</string>
 	<string id="wc_details_pick">
-		<text>Наведите на деталь, чтобы примерить её. Щелчок устанавливает.</text>
+		<text>Наведите курсор для примерки. Нажмите на карточку, чтобы применить действие.</text>
 	</string>
 	<string id="wc_details_detach">
 		<text>%s вернётся в рюкзак.</text>
@@ -97,7 +97,7 @@
 		<text>нет</text>
 	</string>
 	<string id="wc_viewport_hint">
-		<text>Щёлкните по детали оружия или по точке крепления.  ЛКМ - вращать, ПКМ - сдвинуть, колесо - масштаб</text>
+		<text>Выберите точку или деталь.  ЛКМ — вращение, ПКМ — сдвиг, колесо — масштаб.  Esc — назад</text>
 	</string>
 	<string id="wc_toast_already">
 		<text>Эта деталь уже установлена</text>
@@ -359,5 +359,14 @@
 	</string>
 	<string id="wc_hint_back">
 		<text>Назад</text>
+	</string>
+	<string id="wc_btn_undo">
+		<text>Отменить</text>
+	</string>
+	<string id="wc_btn_redo">
+		<text>Повторить</text>
+	</string>
+	<string id="wc_btn_reset">
+		<text>Сброс вида</text>
 	</string>
 </string_table>

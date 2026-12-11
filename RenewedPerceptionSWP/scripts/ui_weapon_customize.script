@@ -382,26 +382,37 @@ function weapon_customize_wnd:InitControls()
 	self.view_h = body_h
 
 	self.marker_pool = {}
-	for i = 1, 40 do
-		local marker = xml:InitStatic("marker", self.viewport)
-		marker:Show(false)
-		self.marker_pool[i] = marker
-	end
 
 	self.callout = xml:InitTextWnd("callout", self.viewport)
+	self.callout:SetEllipsis(true)
 	self.callout:Show(false)
 
 	self.header = xml:InitFrameLine("header_line", self)
 	self:place(self.header, L.margin, L.margin, vw - L.margin * 2, L.header_h - 10)
 
 	self.title = xml:InitTextWnd("title", self)
-	self:place(self.title, L.margin + 12, L.margin + 1, 520, 22)
+	self:place(self.title, L.margin + 12, L.margin + 1, body_w - 654, 22)
+	self.title:SetEllipsis(true)
 	self.subtitle = xml:InitTextWnd("subtitle", self)
 	self:place(self.subtitle, L.margin + 12, L.margin + 22, 520, 14)
 	self.subtitle:SetTextST("wc_subtitle")
 
 	self.summary = xml:InitTextWnd("summary", self)
-	self:place(self.summary, vw - L.margin - 52 - 420, L.margin + 6, 420, 22)
+	self:place(self.summary, vw - L.margin - 640, L.margin + 6, 330, 22)
+	self.summary:SetEllipsis(true)
+
+	local function button(parent, name, label, x, y, width, action)
+		local btn = xml:Init3tButton("toolbar_button", parent)
+		self:place(btn, x, y, width, 24)
+		btn:SetText(label)
+		self:Register(btn, name)
+		self:AddCallback(name, ui_events.BUTTON_CLICKED, action, self)
+		return btn
+	end
+	local tools_x = vw - L.margin - 298
+	self.undo_btn = button(self, "wc_undo_btn", tr("wc_btn_undo"), tools_x, L.margin + 6, 78, function() self:action_undo() end)
+	self.redo_btn = button(self, "wc_redo_btn", tr("wc_btn_redo"), tools_x + 82, L.margin + 6, 86, function() self:action_redo() end)
+	button(self, "wc_reset_btn", tr("wc_btn_reset"), tools_x + 172, L.margin + 6, 84, function() self:action_reset_view() end)
 
 	self.btn_close = xml:Init3tButton("btn_close", self)
 	self:place(self.btn_close, vw - L.margin - 36, L.margin + 6, 26, 22)
@@ -417,11 +428,14 @@ function weapon_customize_wnd:InitControls()
 		local stat = {}
 		stat.label = xml:InitTextWnd("stat_label", self)
 		stat.value = xml:InitTextWnd("stat_value", self)
+		stat.label:SetEllipsis(true)
+		stat.value:SetEllipsis(true)
 		stat.delta = xml:InitTextWnd("stat_delta", self)
 		self.stat_pool[i] = stat
 	end
 
 	self.toast = xml:InitTextWnd("toast", self)
+	self.toast:SetEllipsis(true)
 	self:place(self.toast, (vw - 420) * 0.5, body_y + L.stats_h + 8, 420, 24)
 	self.toast:Show(false)
 
@@ -441,11 +455,17 @@ function weapon_customize_wnd:InitControls()
 	self.tray = xml:InitFrame("panel", self)
 	self:place(self.tray, self.tray_x, self.tray_y, self.tray_w, L.tray_h)
 	self.tray_caption = xml:InitTextWnd("section_caption", self.tray)
-	self:place(self.tray_caption, 8, 6, self.tray_w - 220, 22)
+	self:place(self.tray_caption, 78, 6, self.tray_w - 326, 22)
+	self.tray_caption:SetEllipsis(true)
+	self.tray_caption:SetTextColor(self.C.accent)
+	button(self.tray, "wc_prev_btn", "<", 12, 5, 30, function() self:step_slot(-1) end)
+	button(self.tray, "wc_next_btn", ">", 46, 5, 30, function() self:step_slot(1) end)
+	button(self.tray, "wc_back_btn", tr("wc_hint_back"), self.tray_w - 98, 5, 86, function() self:deselect() end)
 	self.tray_counter = xml:InitTextWnd("section_counter", self.tray)
-	self:place(self.tray_counter, self.tray_w - 196, 6, 180, 22)
+	self:place(self.tray_counter, self.tray_w - 242, 6, 132, 22)
 
-	local cards_y = 32
+	local cards_y = 36
+	self.cards_y = self.tray_y + cards_y
 	local arrow_w = 30
 	local cards_x = 12 + arrow_w + 6
 	local cards_w = self.tray_w - cards_x * 2
@@ -459,10 +479,12 @@ function weapon_customize_wnd:InitControls()
 		card.mark = xml:InitStatic("part_mark", card.btn)
 		card.name = xml:InitTextWnd("part_name", card.btn)
 		card.state = xml:InitTextWnd("part_state", card.btn)
+		card.name:SetEllipsis(true)
+		card.state:SetEllipsis(true)
 		self:place(card.btn, cards_x + (i - 1) * step, cards_y, step - 6, L.card_h)
 		self:place(card.mark, 5, 6, 3, L.card_h - 12)
-		self:place(card.name, 14, 3, step - 26, 18)
-		self:place(card.state, 14, 20, step - 26, 16)
+		self:place(card.name, 14, 5, step - 26, 18)
+		self:place(card.state, 14, 24, step - 26, 16)
 		local name = "wc_card_" .. i
 		self:Register(card.btn, name)
 		self:AddCallback(name, ui_events.BUTTON_CLICKED, function() self:on_card_click(i) end, self)
@@ -485,20 +507,29 @@ function weapon_customize_wnd:InitControls()
 	self:place(self.cards_empty, cards_x, cards_y + 8, cards_w, 28)
 
 	local details_y = cards_y + L.card_h + 8
-	local details_h = L.tray_h - details_y - 26
+	local details_h = L.tray_h - details_y - 10
 	self.details_title = xml:InitTextWnd("details_title", self.tray)
 	self:place(self.details_title, 16, details_y, self.tray_w * 0.55, 20)
+	self.details_title:SetEllipsis(true)
 	self.details_text = xml:InitTextWnd("details_text", self.tray)
-	self:place(self.details_text, 16, details_y + 22, self.tray_w * 0.55, details_h)
-	self.details_warning = xml:InitTextWnd("details_warning", self.tray)
-	self:place(self.details_warning, 24 + self.tray_w * 0.58, details_y + 4, self.tray_w * 0.42 - 40, details_h + 18)
+	self:place(self.details_text, 16, details_y + 22, self.tray_w * 0.55, details_h - 42)
+	self.description = xml:InitTextWnd("part_state", self.tray)
+	self:place(self.description, 16, details_y + details_h - 20, self.tray_w * 0.55, 18)
+	self.description:SetEllipsis(true)
+	self.warning_rows = {}
+	for i = 1, 3 do
+		local row = xml:InitTextWnd("details_warning", self.tray)
+		self:place(row, 24 + self.tray_w * 0.56, details_y + (i - 1) * 20, self.tray_w * 0.44 - 40, 20)
+		row:SetEllipsis(true)
+		self.warning_rows[i] = row
+	end
 	self.tray:Show(false)
 
 	-- footer
 	self.footer = xml:InitFrameLine("footer_line", self)
 	self:place(self.footer, L.margin, footer_y, vw - L.margin * 2, L.footer_h - 4)
 	self.hotkeys = xml:InitHotkeyBar("hotkeys", self)
-	self.hotkeys:SetWndPos((L.margin + 14) * self.kx, footer_y + 6)
+	self:place(self.hotkeys, L.margin + 14, footer_y + 6, body_w - 28, 20)
 end
 
 -----------------------------------------------------------------------------
@@ -593,12 +624,23 @@ function weapon_customize_wnd:rebuild()
 		table.sort(list, function(a, b) return a.condition > b.condition end)
 	end
 
-	if self.sel_key and not self.slot_by_key[self.sel_key] then
+	local selectable = 0
+	for _, slot in ipairs(flat) do
+		if self:selectable(slot) then
+			selectable = selectable + 1
+		end
+	end
+	while #self.marker_pool < selectable do
+		local marker = self.xml:InitStatic("marker", self.viewport)
+		marker:Show(false)
+		self.marker_pool[#self.marker_pool + 1] = marker
+	end
+	if self.sel_key and (not self:selected_slot() or not self:selectable(self:selected_slot())) then
 		self.sel_key = nil
 		self.viewport:ClearFocus()
 		self.viewport:SetZoom(1)
 	end
-	self.empty_view:Show(#flat == 0)
+	self.empty_view:Show(selectable == 0)
 
 	self:rebuild_cards()
 	self:refresh_all()
@@ -720,9 +762,17 @@ function weapon_customize_wnd:rebuild_cards()
 			cards[#cards + 1] = card
 		end
 	end
+	-- Inventory updates can reorder cards while a key is held.
+	local previous = self.cards[self.sel_card]
 	self.cards = cards
-	if self.sel_card > #cards then
-		self.sel_card = #cards
+	self.sel_card = 0
+	if previous then
+		for index, card in ipairs(cards) do
+			if card.kind == previous.kind and card.section == previous.section and card.part_id == previous.part_id then
+				self.sel_card = index
+				break
+			end
+		end
 	end
 	self.hover_card = nil
 end
@@ -802,7 +852,9 @@ function weapon_customize_wnd:refresh_cards()
 	end
 
 	local current = slot.attached and part_name(slot.attached_section) or tr("wc_slot_empty")
-	self.tray_caption:SetText(slot_label(slot) .. ": " .. current)
+	local caption = tr(slot.group.label) .. "  /  " .. slot_label(slot) .. "  -  " .. current
+	self.tray_caption:SetText(caption)
+	self.tray_caption:SetHint(caption)
 
 	local visible = #self.card_pool
 	if self.sel_card > 0 then
@@ -834,13 +886,27 @@ function weapon_customize_wnd:refresh_cards()
 		local card = self.card_pool[i]
 		local name, state, color = self:card_text(data)
 		card.name:SetText(name)
-		card.name:SetTextColor(index == self.sel_card and self.C.accent or self.C.text)
+		card.name:SetTextColor(self.C.text)
 		card.state:SetText(state)
 		card.state:SetTextColor(color)
 		card.mark:SetTextureColor(color)
 		card.btn:Show(true)
 		card.data = data
 		card.index = index
+		card.color = color
+	end
+	self:highlight_card()
+end
+
+function weapon_customize_wnd:highlight_card()
+	local active = self.hover_card or self.sel_card
+	for _, card in ipairs(self.card_pool) do
+		if card.data then
+			local selected = card.index == active
+			card.name:SetTextColor(selected and self.C.accent or self.C.text)
+			card.mark:SetTextureColor(selected and self.C.accent or card.color)
+			card.mark:SetWidth((selected and 6 or 3) * self.kx)
+		end
 	end
 end
 
@@ -858,11 +924,20 @@ function weapon_customize_wnd:update_blocked()
 	end
 end
 
+function weapon_customize_wnd:lock_card_focus()
+	-- A stationary pointer must not override keyboard or controller selection.
+	local cursor = GetCursorPosition()
+	self.focus_x, self.focus_y = cursor.x, cursor.y
+	self.hover_card = nil
+end
+
 function weapon_customize_wnd:page(direction)
-	self.sel_card = 0
-	self.card_offset = self.card_offset + direction * #self.card_pool
-	self.preview_key = nil
+	self:lock_card_focus()
+	local size = #self.card_pool
+	self.sel_card = math.max(1, math.min(self.card_offset + direction * size, #self.cards))
+	self.card_offset = self.sel_card
 	self:refresh_cards()
+	self:refresh_preview()
 	play("select")
 end
 
@@ -924,6 +999,12 @@ function weapon_customize_wnd:refresh_preview()
 	end
 
 	local removed, conflicts, section = self:preview_plan(card, slot)
+	-- Older viewport builds can still preview the replacement itself.
+	if self.viewport.HidePreviewItem and (not section or self.viewport:HasPreview()) then
+		for id in pairs(removed) do
+			self.viewport:HidePreviewItem(id)
+		end
+	end
 	local added = nil
 	if section then
 		added = {section}
@@ -939,11 +1020,23 @@ function weapon_customize_wnd:refresh_preview()
 	self:refresh_details(card, slot, conflicts)
 end
 
+function weapon_customize_wnd:show_warnings(lines)
+	for i, row in ipairs(self.warning_rows) do
+		local text = lines[i] or ""
+		row:SetText(text)
+		row:SetHint(text)
+		row:Show(text ~= "")
+	end
+end
+
 function weapon_customize_wnd:refresh_details(card, slot, conflicts)
+	self.details_title:SetHint("")
+	self.description:SetText("")
+	self.description:SetHint("")
 	if not card or not slot then
 		self.details_title:SetText("")
-		self.details_text:SetTextST("wc_details_pick")
-		self.details_warning:SetText("")
+		self.details_text:SetText(#self.cards > 0 and tr("wc_details_pick") or "")
+		self:show_warnings({})
 		return
 	end
 
@@ -956,7 +1049,8 @@ function weapon_customize_wnd:refresh_details(card, slot, conflicts)
 				nested[#nested + 1] = part_name(self.attached_at[id].attached_section, true)
 			end
 		end
-		self.details_warning:SetText(#nested > 0 and string.format(tr("wc_details_nested"), table.concat(nested, ", ")) or "")
+		table.sort(nested)
+		self:show_warnings(#nested > 0 and {string.format(tr("wc_details_nested"), table.concat(nested, ", "))} or {})
 		return
 	end
 
@@ -967,9 +1061,9 @@ function weapon_customize_wnd:refresh_details(card, slot, conflicts)
 	end
 	local lines = {}
 	local description = part_description(card.section)
-	if description ~= "" then
-		lines[#lines + 1] = description
-	end
+	self.details_title:SetHint(part_name(card.section))
+	self.description:SetText((description:gsub("\\n", " "):gsub("%s+", " ")))
+	self.description:SetHint(description)
 	if card.kind == "installed" then
 		lines[#lines + 1] = tr("wc_details_installed")
 	elseif card.part_id then
@@ -985,7 +1079,7 @@ function weapon_customize_wnd:refresh_details(card, slot, conflicts)
 	else
 		lines[#lines + 1] = tr("wc_details_missing")
 	end
-	self.details_text:SetText(table.concat(lines, " \\n"))
+	self.details_text:SetText(table.concat(lines, "  "))
 
 	local names = {}
 	for _, id in ipairs(conflicts) do
@@ -1029,7 +1123,7 @@ function weapon_customize_wnd:refresh_details(card, slot, conflicts)
 			warnings[#warnings + 1] = string.format(tr("wc_details_carried"), table.concat(carried, ", "))
 		end
 	end
-	self.details_warning:SetText(table.concat(warnings, " \\n"))
+	self:show_warnings(warnings)
 end
 
 function weapon_customize_wnd:stat_value(stat, sections, root_section)
@@ -1170,6 +1264,8 @@ function weapon_customize_wnd:Update()
 	end
 
 	local now = time_global()
+	self.undo_btn:Enable(#self.undo > 0 and not self:busy())
+	self.redo_btn:Enable(#self.redo > 0 and not self:busy())
 	if now >= self.next_refresh or now < self.pending_until then
 		self.next_refresh = now + config().refresh_ms
 		local signature = weapon_customize.signature(self.root_id)
@@ -1196,17 +1292,30 @@ function weapon_customize_wnd:Update()
 	end
 
 	local hover = nil
-	if self:selected_slot() then
+	if self.focus_x then
+		local cursor = GetCursorPosition()
+		if cursor.x ~= self.focus_x or cursor.y ~= self.focus_y then
+			self.focus_x, self.focus_y = nil, nil
+		end
+	end
+	if self:selected_slot() and not self.focus_x and not self:busy() and not self.viewport:IsDragging() then
 		for _, card in ipairs(self.card_pool) do
 			if card.data and card.btn:IsShown() and card.btn:IsCursorOverWindow() then
 				hover = card.index
 				break
 			end
 		end
+		-- Keep the preview while reading the description and conflict hints.
+		if not hover and self.hover_card and self.tray:IsCursorOverWindow() then
+			local cursor = GetCursorPosition()
+			if cursor.y >= self.cards_y then
+				hover = self.hover_card
+			end
+		end
 	end
 	if hover ~= self.hover_card then
 		self.hover_card = hover
-		self.preview_key = nil
+		self:highlight_card()
 	end
 	self:refresh_preview()
 
@@ -1240,13 +1349,13 @@ function weapon_customize_wnd:update_markers()
 			used = used + 1
 			local marker = self.marker_pool[used]
 			local point = vp:GetSlotPoint(slot.owner, slot.bone)
-			local size = 34
+			local size = 30
 			local color = slot.attached and self.C.marker_full or self.C.marker_empty
 			if slot.key == self.sel_key then
-				size = 54
-				color = self.C.marker_hot
+				size = 40
+				color = self.C.accent
 			elseif slot.key == hover_key then
-				size = 48
+				size = 36
 				color = self.C.marker_hot
 			end
 			marker:SetWndPos(point.x - size * kx * 0.5, point.y - size * 0.5)
@@ -1270,10 +1379,13 @@ function weapon_customize_wnd:update_markers()
 	local w = self.view_w * kx
 	local label_w = self.L.callout_w * kx
 	local ax = math.max(label_w * 0.5 + 6, math.min(w - label_w * 0.5 - 6, point.x))
-	local ay = point.y - 62
-	if ay < self.L.stats_h + 44 then
-		ay = point.y + 62
+	local top = (#self.stats > 0 and self.L.stats_h or 0) + 16
+	local bottom = self.view_h - (selected and self.L.tray_h + 20 or 42)
+	local ay = point.y - 52
+	if ay < top then
+		ay = point.y + 52
 	end
+	ay = math.max(top, math.min(bottom, ay))
 	self.callout:SetWndPos(ax - label_w * 0.5, ay - 11)
 	self.callout:SetWndSize(label_w, 22)
 	local current = slot.attached and part_name(slot.attached_section, true) or tr("wc_slot_empty")
@@ -1296,11 +1408,12 @@ end
 function weapon_customize_wnd:set_selection(key)
 	self.sel_key = key
 	self.sel_card = 0
-	self.hover_card = nil
+	self:lock_card_focus()
 	self.card_offset = 1
 	self.preview_key = nil
 	self:rebuild_cards()
 	self:refresh_cards()
+	self:refresh_preview()
 	play("select")
 end
 
@@ -1349,23 +1462,23 @@ function weapon_customize_wnd:step_card(delta)
 	if count == 0 then
 		return
 	end
-	if self.sel_card == 0 then
-		self.sel_card = delta > 0 and 1 or count
-	else
-		self.sel_card = (self.sel_card - 1 + delta) % count + 1
-	end
-	self.hover_card = nil
-	self.preview_key = nil
+	local current = self.hover_card or self.sel_card
+	self:lock_card_focus()
+	self.sel_card = current > 0 and (current - 1 + delta) % count + 1 or (delta > 0 and 1 or count)
 	self:refresh_cards()
+	self:refresh_preview()
 	play("select")
 end
 
 function weapon_customize_wnd:on_card_click(i)
 	local card = self.card_pool[i]
-	if not card or not card.data then
+	if not card or not card.data or self:busy() then
 		return
 	end
+	self:lock_card_focus()
 	self.sel_card = card.index
+	self:highlight_card()
+	self:refresh_preview()
 	self:apply_card(card.data)
 end
 
@@ -1402,6 +1515,10 @@ function weapon_customize_wnd:busy()
 end
 
 function weapon_customize_wnd:changed(sound, message)
+	self:lock_card_focus()
+	self.sel_card = 0
+	self:highlight_card()
+	self.viewport:ClearPreview()
 	self.busy_until = time_global() + 1000
 	self.pending_until = time_global() + 1500
 	self.next_refresh = 0
@@ -1454,8 +1571,6 @@ function weapon_customize_wnd:apply_card(card)
 			table.remove(self.undo, 1)
 		end
 		self.redo = {}
-		self.sel_card = 0
-		self.hover_card = nil
 		self:changed("attach", string.format(tr("wc_toast_attached"), part_name(card.section, true)))
 	else
 		self:fail(tr("wc_toast_failed"))
@@ -1478,7 +1593,6 @@ function weapon_customize_wnd:detach_selected()
 			table.remove(self.undo, 1)
 		end
 		self.redo = {}
-		self.sel_card = 0
 		self:changed("detach", string.format(tr("wc_toast_detached"), part_name(slot.attached_section, true)))
 	else
 		self:fail(tr("wc_toast_failed"))
@@ -1488,9 +1602,11 @@ end
 function weapon_customize_wnd:restore(target, from_stack, to_stack, message)
 	local current = self:snapshot()
 	if self:same_layout(current, target) then
+		table.remove(from_stack)
 		return false
 	end
 	if weapon_customize.apply_layout(self.root_id, target) then
+		table.remove(from_stack)
 		if to_stack then
 			table.insert(to_stack, current)
 		end
@@ -1505,7 +1621,7 @@ function weapon_customize_wnd:action_undo()
 	if self:busy() then
 		return
 	end
-	local target = table.remove(self.undo)
+	local target = self.undo[#self.undo]
 	if not target then
 		self:fail(tr("wc_toast_no_undo"))
 		return
@@ -1517,7 +1633,7 @@ function weapon_customize_wnd:action_redo()
 	if self:busy() then
 		return
 	end
-	local target = table.remove(self.redo)
+	local target = self.redo[#self.redo]
 	if not target then
 		self:fail(tr("wc_toast_no_redo"))
 		return
@@ -1550,7 +1666,7 @@ function weapon_customize_wnd:action_slot_prev() self:step_slot(-1) end
 function weapon_customize_wnd:action_slot_next() self:step_slot(1) end
 function weapon_customize_wnd:action_part_prev() self:step_card(-1) end
 function weapon_customize_wnd:action_part_next() self:step_card(1) end
-function weapon_customize_wnd:action_apply() self:apply_card(self.cards[self.sel_card]) end
+function weapon_customize_wnd:action_apply() self:apply_card(self:focused_card()) end
 function weapon_customize_wnd:action_detach() self:detach_selected() end
 
 function weapon_customize_wnd:action_focus()
@@ -1609,6 +1725,9 @@ function weapon_customize_wnd:Open()
 	self.next_refresh = 0
 	self.undo = {}
 	self.redo = {}
+	self:lock_card_focus()
+	self.undo_btn:Enable(false)
+	self.redo_btn:Enable(false)
 	self.initial = self:snapshot()
 	self.viewport:SetItem(self.root_id)
 	self.viewport:ResetView()

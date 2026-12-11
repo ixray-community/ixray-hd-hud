@@ -43,13 +43,13 @@
 		<text>options: %d</text>
 	</string>
 	<string id="wc_no_parts">
-		<text>No compatible parts for this slot.</text>
+		<text>No parts available for this slot.</text>
 	</string>
 	<string id="wc_no_slots">
 		<text>This weapon has no customizable slots.</text>
 	</string>
 	<string id="wc_details_pick">
-		<text>Hover a part to try it on. Click to install.</text>
+		<text>Hover to preview. Click a card to apply its action.</text>
 	</string>
 	<string id="wc_details_detach">
 		<text>%s goes back to the backpack.</text>
@@ -97,7 +97,7 @@
 		<text>none</text>
 	</string>
 	<string id="wc_viewport_hint">
-		<text>Click a weapon part or an attach point.  LMB - rotate, RMB - pan, wheel - zoom</text>
+		<text>Select a point or part.  Drag with LMB to rotate or RMB to pan.  Scroll to zoom.  Esc to go back.</text>
 	</string>
 	<string id="wc_toast_already">
 		<text>This part is already installed</text>
@@ -359,5 +359,14 @@
 	</string>
 	<string id="wc_hint_back">
 		<text>Back</text>
+	</string>
+	<string id="wc_btn_undo">
+		<text>Undo</text>
+	</string>
+	<string id="wc_btn_redo">
+		<text>Redo</text>
+	</string>
+	<string id="wc_btn_reset">
+		<text>Reset view</text>
 	</string>
 </string_table>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <w>
-	<layout margin="26" header_h="46" footer_h="36" stats_h="46" stat_w="170" tray_h="158" card_w="190" card_h="40" marker_spacing="34" callout_w="260"/>
+	<layout margin="26" header_h="46" footer_h="36" stats_h="46" stat_w="170" tray_h="176" card_w="190" card_h="46" marker_spacing="42" callout_w="300"/>
 
 	<colors>
 		<text r="210" g="210" b="210" a="255"/>
@@ -142,11 +142,25 @@
 		<text align="l" vert_align="c" font="font_rubik_12" r="150" g="150" b="150"/>
 	</part_state>
 
-	<page_button x="0" y="0" width="30" height="40" frame_mode="1">
-		<texture_e>ui_RP2_hide_tab_btn_e</texture_e>
-		<texture_h>ui_RP2_hide_tab_btn_h</texture_h>
-		<texture_t>ui_RP2_hide_tab_btn_t</texture_t>
-		<texture_d>ui_RP2_hide_tab_btn_d</texture_d>
+	<toolbar_button x="0" y="0" width="84" height="24" stretch="1">
+		<texture_e>ui_RP2_pda_tab_btn_e_back</texture_e>
+		<texture_h>ui_RP2_pda_tab_btn_h_back</texture_h>
+		<texture_t>ui_RP2_pda_tab_btn_t_back</texture_t>
+		<texture_d>ui_RP2_pda_tab_btn_d_back</texture_d>
+		<text align="c" vert_align="c" font="font_rubik_12"/>
+		<text_color>
+			<e r="205" g="205" b="205" a="255"/>
+			<t r="215" g="205" b="90" a="255"/>
+			<d r="110" g="110" b="110" a="255"/>
+			<h r="245" g="235" b="150" a="255"/>
+		</text_color>
+	</toolbar_button>
+
+	<page_button x="0" y="0" width="30" height="46" stretch="1">
+		<texture_e>ui_RP2_hide_tab_btn_e_back</texture_e>
+		<texture_h>ui_RP2_hide_tab_btn_h_back</texture_h>
+		<texture_t>ui_RP2_hide_tab_btn_t_back</texture_t>
+		<texture_d>ui_RP2_hide_tab_btn_d_back</texture_d>
 		<text align="c" vert_align="c" font="font_rubik_16"/>
 		<text_color>
 			<e r="205" g="205" b="205" a="255"/>
@@ -168,7 +182,7 @@
 		<text align="l" font="font_rubik_12" r="165" g="165" b="165"/>
 	</details_text>
 
-	<details_warning x="0" y="0" width="300" height="60" complex_mode="1">
+	<details_warning x="0" y="0" width="300" height="20">
 		<text align="l" font="font_rubik_12" r="225" g="175" b="90"/>
 	</details_warning>
 
@@ -219,6 +233,7 @@
 		<label x="0" y="0" width="10" height="20">
 			<text align="l" vert_align="c" font="font_rubik_12" r="119" g="123" b="123"/>
 		</label>
+		<item action="wc_close" label="wc_hint_back"/>
 		<item action="wc_slot_prev,wc_slot_next" label="wc_hint_slot"/>
 		<item action="wc_part_prev,wc_part_next" label="wc_hint_part"/>
 		<item action="wc_apply" label="wc_hint_apply"/>
@@ -229,6 +244,5 @@
 		<item action="wc_reset_view" label="wc_hint_reset"/>
 		<item action="wc_rotate_left,wc_rotate_right" label="wc_hint_rotate"/>
 		<item action="wc_zoom_in,wc_zoom_out" label="wc_hint_zoom"/>
-		<item action="wc_close" label="wc_hint_back"/>
 	</hotkeys>
 </w>
