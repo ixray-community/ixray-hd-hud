@@ -734,6 +734,9 @@ function weapon_customize_wnd:rebuild_cards()
 		for _, section in ipairs(slot.allowed) do
 			if section ~= slot.attached_section then
 				local id, condition, moved = self:best_instance(section, slot)
+				if moved and this.hooks.show_missing and this.hooks.show_missing() then
+					id, condition, moved = nil, nil, nil
+				end
 				local loose = self.loose[section]
 				local card = {
 					kind = "part",
