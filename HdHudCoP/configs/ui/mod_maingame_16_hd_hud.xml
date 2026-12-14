@@ -196,6 +196,9 @@
 		<static_weapon x="905.52" y="700.65" width="108.48" height="26.45" stretch="1" override="add">
 			<texture>ui_hd_hud_device_plate</texture>
 			<text font="hd_text_14" r="255" g="255" b="255" a="0"/>
+			<gadget_text x="6" y="0" width="96.48" height="26.45">
+				<text font="hd_text_14" align="c" vert_align="c" color="hd_sand"/>
+			</gadget_text>
 		</static_weapon>
 
 		<static_health x="890" y="738.3" width="8.32" height="11.09" stretch="1" override="add">
