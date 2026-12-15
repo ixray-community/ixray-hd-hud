@@ -41,6 +41,7 @@
 		<slot bone="j_slide_attach" label="wc_slot_slide" group="body" order="31"/>
 		<slot bone="tag_gasblock_attach" label="wc_slot_gasblock" group="body" order="32"/>
 		<slot bone="tag_handguard_attach" label="wc_slot_handguard" group="body" order="33"/>
+		<slot bone="tag_handguard_upper_attach" label="wc_slot_handguard_upper" group="body" order="34"/>
 		<slot bone="tag_stock_attach" label="wc_slot_stock" group="ergonomics" order="40"/>
 		<slot bone="mod_stock" label="wc_slot_buttpad" group="ergonomics" order="41"/>
 		<slot bone="tag_pistolgrip_attach" label="wc_slot_pistolgrip" group="ergonomics" order="42"/>

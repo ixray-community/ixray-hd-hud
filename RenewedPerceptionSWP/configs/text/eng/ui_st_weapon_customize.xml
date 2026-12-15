@@ -222,6 +222,9 @@
 	<string id="wc_slot_handguard">
 		<text>Handguard</text>
 	</string>
+	<string id="wc_slot_handguard_upper">
+		<text>Gas tube cover</text>
+	</string>
 	<string id="wc_slot_stock">
 		<text>Stock</text>
 	</string>
