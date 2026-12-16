@@ -52,6 +52,18 @@
 		<slot bone="mod_tactical_002" label="wc_slot_tactical_3" group="tactical" order="52"/>
 		<slot bone="j_mag1" label="wc_slot_magazine" group="feed" order="60"/>
 		<slot bone="j_mag_1" label="wc_slot_magazine" group="feed" order="60"/>
+		<slot bone="tag_bolt_attach" label="wc_slot_charge" group="body" order="35"/>
+		<slot bone="tag_boltcarrier_attach" label="wc_slot_charge" group="body" order="35"/>
+		<slot bone="tag_mount_attach_1" label="wc_slot_mount_1" group="optics" order="10"/>
+		<slot bone="tag_mount_attach_2" label="wc_slot_mount_2" group="optics" order="11"/>
+		<slot bone="mod_sight_rear" label="wc_slot_sight_rear" group="optics" order="13"/>
+		<slot bone="mod_sight_front" label="wc_slot_sight_front" group="optics" order="14"/>
+		<slot bone="mod_tactical_003" label="wc_slot_tactical_4" group="tactical" order="53"/>
+		<slot bone="mod_mount_000" label="wc_slot_mount_point_1" group="tactical" order="54"/>
+		<slot bone="mod_mount_001" label="wc_slot_mount_point_2" group="tactical" order="55"/>
+		<slot bone="mod_mount_002" label="wc_slot_mount_point_3" group="tactical" order="56"/>
+		<slot bone="mod_mount_003" label="wc_slot_mount_point_4" group="tactical" order="57"/>
+		<slot bone="mod_mount_004" label="wc_slot_mount_point_5" group="tactical" order="58"/>
 	</slots>
 
 	<stats for="weapon">

@@ -255,6 +255,33 @@
 	<string id="wc_slot_magazine">
 		<text>Магазин</text>
 	</string>
+	<string id="wc_slot_charge">
+		<text>Рукоять затвора</text>
+	</string>
+	<string id="wc_slot_mount_1">
+		<text>Крепление оптики 1</text>
+	</string>
+	<string id="wc_slot_mount_2">
+		<text>Крепление оптики 2</text>
+	</string>
+	<string id="wc_slot_tactical_4">
+		<text>Планка 4</text>
+	</string>
+	<string id="wc_slot_mount_point_1">
+		<text>Крепление 1</text>
+	</string>
+	<string id="wc_slot_mount_point_2">
+		<text>Крепление 2</text>
+	</string>
+	<string id="wc_slot_mount_point_3">
+		<text>Крепление 3</text>
+	</string>
+	<string id="wc_slot_mount_point_4">
+		<text>Крепление 4</text>
+	</string>
+	<string id="wc_slot_mount_point_5">
+		<text>Крепление 5</text>
+	</string>
 	<string id="wc_stat_weight">
 		<text>Масса</text>
 	</string>

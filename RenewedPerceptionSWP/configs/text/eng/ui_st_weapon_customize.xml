@@ -255,6 +255,33 @@
 	<string id="wc_slot_magazine">
 		<text>Magazine</text>
 	</string>
+	<string id="wc_slot_charge">
+		<text>Charging handle</text>
+	</string>
+	<string id="wc_slot_mount_1">
+		<text>Optic mount 1</text>
+	</string>
+	<string id="wc_slot_mount_2">
+		<text>Optic mount 2</text>
+	</string>
+	<string id="wc_slot_tactical_4">
+		<text>Rail 4</text>
+	</string>
+	<string id="wc_slot_mount_point_1">
+		<text>Mount point 1</text>
+	</string>
+	<string id="wc_slot_mount_point_2">
+		<text>Mount point 2</text>
+	</string>
+	<string id="wc_slot_mount_point_3">
+		<text>Mount point 3</text>
+	</string>
+	<string id="wc_slot_mount_point_4">
+		<text>Mount point 4</text>
+	</string>
+	<string id="wc_slot_mount_point_5">
+		<text>Mount point 5</text>
+	</string>
 	<string id="wc_stat_weight">
 		<text>Weight</text>
 	</string>
