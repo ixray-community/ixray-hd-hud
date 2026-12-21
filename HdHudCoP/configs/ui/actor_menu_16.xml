@@ -119,14 +119,14 @@
 		<slot> <!-- Knife -->
 		</slot>
 		<slot> <!-- INV_SLOT_2 -->
-			<slot_highlight x="384" y="618" width="255" height="98" stretch="1">
+			<slot_highlight x="384" y="510" width="255" height="98" stretch="1">
 				<texture>ui_inGame2_weapon_highlighter</texture>
 			</slot_highlight>
-			<slot_dragdrop x="384" y="615" width="255" height="100"
+			<slot_dragdrop x="384" y="510" width="255" height="100"
 				cell_width="33" cell_height="41" rows_num="2" cols_num="6"
 				custom_placement="0" vertical_placement="0" a="0"
 				virtual_cells="1" vc_vert_align="c" vc_horiz_align="c"/>
-			<slot_progress_percent x="625.75" y="698" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
+			<slot_progress_percent x="624.75" y="589" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
 				<indicator_display show_below="0.75">
 					<icon x="0" y="0" width="14.25" height="19" stretch="1">
 						<texture>ui_hd_hud_tip_white</texture>
@@ -139,14 +139,14 @@
 			</slot_progress_percent>
 		</slot>
 		<slot> <!-- INV_SLOT_3 -->
-			<slot_highlight x="384" y="510" width="255" height="98" stretch="1">
+			<slot_highlight x="384" y="618" width="255" height="98" stretch="1">
 				<texture>ui_inGame2_weapon_highlighter</texture>
 			</slot_highlight>
-			<slot_dragdrop x="384" y="510" width="255" height="100"
+			<slot_dragdrop x="384" y="615" width="255" height="100"
 				cell_width="33" cell_height="41" rows_num="2" cols_num="6"
 				custom_placement="0" vertical_placement="0" a="0"
 				virtual_cells="1" vc_vert_align="c" vc_horiz_align="c"/>
-			<slot_progress_percent x="624.75" y="589" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
+			<slot_progress_percent x="625.75" y="698" width="14.25" height="19" horz="1" min="0" max="1" pos="0">
 				<indicator_display show_below="0.75">
 					<icon x="0" y="0" width="14.25" height="19" stretch="1">
 						<texture>ui_hd_hud_tip_white</texture>
