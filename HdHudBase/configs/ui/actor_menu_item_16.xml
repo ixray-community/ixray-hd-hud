@@ -1,6 +1,6 @@
 <w>
-	<main_frame x="10" y="300" width="350" height="170" delay="700"/>
-	<background_frame x="0" y="0" width="350" height="170">
+	<main_frame x="10" y="300" width="374" height="170" delay="700"/>
+	<background_frame x="0" y="0" width="374" height="170">
 		<texture>ui_inGame2_hint_wnd_main_window</texture>
 	</background_frame>
 
