@@ -15,12 +15,18 @@
 		<auto_static x="648" y="0" width="377" height="768" stretch="1">
 			<texture>ui_invaddon_backpack_16</texture>
 		</auto_static>
+		<auto_static x="661" y="74" width="32" height="8" stretch="1">
+			<texture>ui_invaddon_money_back</texture>
+		</auto_static>
 	</main>
 
 	<left_background x="0" y="0" width="375" height="768" stretch="1">
 		<texture>ui_invaddon_backpack_16</texture>
 		<auto_static x="0" y="0" width="104" height="768" stretch="1">
 			<texture></texture>
+		</auto_static>
+		<auto_static x="13" y="74" width="32" height="8" stretch="1">
+			<texture>ui_invaddon_money_back</texture>
 		</auto_static>
 	</left_background>
 

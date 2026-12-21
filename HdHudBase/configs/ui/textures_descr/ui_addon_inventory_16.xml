@@ -3,6 +3,7 @@
 	<file name="ui\ui_addon_inventory_16" scale="2">
 		<texture id="ui_inGame2_repair_panel_16" x="0" y="0" width="469" height="768" />
 		<texture id="ui_invaddon_backpack_16" x="555" y="0" width="469" height="768" />
+		<texture id="ui_invaddon_money_back" x="619" y="74" width="40" height="8" />
 		<texture id="ui_invaddon_trade_16" x="555" y="862" width="469" height="162" />
 		<texture id="ui_invaddon_bigbutton_16_e" x="5" y="947" width="317" height="24" />
 		<texture id="ui_invaddon_bigbutton_16_h" x="5" y="971" width="317" height="24" />
