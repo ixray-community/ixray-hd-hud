@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="ui_hud_caliber_9x21" override="add">
+		<text>9x21 SP-10</text>
+	</string>
+	<string id="ui_hud_caliber_762TT" override="add">
+		<text>7.62 TT</text>
+	</string>
+	<string id="ui_hud_caliber_50_ae" override="add">
+		<text>.50 AE</text>
+	</string>
+	<string id="ui_hud_caliber_5.7x28" override="add">
+		<text>5.7 FN</text>
+	</string>
+	<string id="ui_hud_caliber_gas" override="add">
+		<text>Gas</text>
+	</string>
+</string_table>

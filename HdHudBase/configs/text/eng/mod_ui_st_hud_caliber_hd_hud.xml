@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="ui_hud_caliber_1276" override="add">
+		<text>Slug</text>
+	</string>
+	<string id="st_knife_name" override="add">
+		<text>Knife</text>
+	</string>
+</string_table>
