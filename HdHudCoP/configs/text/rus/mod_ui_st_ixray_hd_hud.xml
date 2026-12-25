@@ -6,4 +6,55 @@
 	<string id="ui_pda_log_to_start" override="replace">
 		<text>$$ACTION_PDA_LOG_SCROLL_UP$$ В начало</text>
 	</string>
+	<string id="SM_TUSHK" override="replace">
+		<text>Тушкан</text>
+	</string>
+	<string id="SM_FLESH" override="replace">
+		<text>Плоть</text>
+	</string>
+	<string id="SM_DOG_S" override="replace">
+		<text>Слепой пёс</text>
+	</string>
+	<string id="SM_BOARW" override="replace">
+		<text>Кабан</text>
+	</string>
+	<string id="SM_P_DOG" override="replace">
+		<text>Псевдособака</text>
+	</string>
+	<string id="SM_DOG_P" override="replace">
+		<text>Пси-собака</text>
+	</string>
+	<string id="SM_SNORK" override="replace">
+		<text>Снорк</text>
+	</string>
+	<string id="SM_BLOOD" override="replace">
+		<text>Кровосос</text>
+	</string>
+	<string id="SM_POLTR" override="replace">
+		<text>Полтергейст</text>
+	</string>
+	<string id="SM_CONTR" override="replace">
+		<text>Контролёр</text>
+	</string>
+	<string id="SM_BURER" override="replace">
+		<text>Бюрер</text>
+	</string>
+	<string id="SM_CHIMS" override="replace">
+		<text>Химера</text>
+	</string>
+	<string id="SM_GIANT" override="replace">
+		<text>Псевдогигант</text>
+	</string>
+	<string id="SM_CAT_S" override="replace">
+		<text>Кот</text>
+	</string>
+	<string id="SM_IZLOM" override="replace">
+		<text>Излом</text>
+	</string>
+	<string id="SM_ZOMBI" override="replace">
+		<text>Зомби</text>
+	</string>
+	<string id="SM_DOG_F" override="replace">
+		<text>Фантом пси-собаки</text>
+	</string>
 </string_table>

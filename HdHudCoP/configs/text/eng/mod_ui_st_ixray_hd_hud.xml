@@ -18,4 +18,19 @@
 	<string id="st_put_in_quick_slot_4" override="replace">
 		<text>Assign to quick slot 4</text>
 	</string>
+	<string id="SM_DOG_S" override="replace">
+		<text>Blind dog</text>
+	</string>
+	<string id="SM_P_DOG" override="replace">
+		<text>Pseudodog</text>
+	</string>
+	<string id="SM_DOG_P" override="replace">
+		<text>Psy-dog</text>
+	</string>
+	<string id="SM_GIANT" override="replace">
+		<text>Pseudogiant</text>
+	</string>
+	<string id="SM_DOG_F" override="replace">
+		<text>Psy-dog phantom</text>
+	</string>
 </string_table>

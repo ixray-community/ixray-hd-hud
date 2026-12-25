@@ -675,4 +675,22 @@
 	<string id="pda_enc_tip_zs_radio">
 		<text>Совет: следи за счётчиком и принимай антирад после выхода.</text>
 	</string>
+	<string id="ZS_MBALD">
+		<text>Трамплин</text>
+	</string>
+	<string id="ZS_GALAN">
+		<text>Электра</text>
+	</string>
+	<string id="ZS_MINCE">
+		<text>Воронка</text>
+	</string>
+	<string id="ZS_BFUZZ">
+		<text>Жгучий пух</text>
+	</string>
+	<string id="ZS_TORRD">
+		<text>Жарка</text>
+	</string>
+	<string id="ZS_RADIO">
+		<text>Радиационное пятно</text>
+	</string>
 </string_table>

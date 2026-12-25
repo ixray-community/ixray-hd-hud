@@ -675,4 +675,22 @@
 	<string id="pda_enc_tip_zs_radio">
 		<text>Advice: watch the counter and take anti-rad after leaving.</text>
 	</string>
+	<string id="ZS_MBALD">
+		<text>Springboard</text>
+	</string>
+	<string id="ZS_GALAN">
+		<text>Electro</text>
+	</string>
+	<string id="ZS_MINCE">
+		<text>Vortex</text>
+	</string>
+	<string id="ZS_BFUZZ">
+		<text>Burnt fuzz</text>
+	</string>
+	<string id="ZS_TORRD">
+		<text>Burner</text>
+	</string>
+	<string id="ZS_RADIO">
+		<text>Radiation spot</text>
+	</string>
 </string_table>
