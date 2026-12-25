@@ -159,4 +159,22 @@
 	<string id="pda_contacts_dossier">
 		<text>Dossier</text>
 	</string>
+	<string id="pda_pda_dialog_title">
+		<text>PDA conversation</text>
+	</string>
+	<string id="ui_pda_dialog_answers">
+		<text>Available replies</text>
+	</string>
+	<string id="ui_pda_dialog_hint_select">
+		<text>Left-click to choose a reply</text>
+	</string>
+	<string id="ui_pda_dialog_history">
+		<text>Conversation history</text>
+	</string>
+	<string id="ui_pda_dialog_status_idle">
+		<text>Waiting</text>
+	</string>
+	<string id="ui_pda_dialog_no_contact">
+		<text>No active contact</text>
+	</string>
 </string_table>
