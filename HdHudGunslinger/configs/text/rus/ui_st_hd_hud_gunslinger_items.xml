@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="gunsl_ammo_gas">
+		<text>Газовый баллон для огнемёта</text>
+	</string>
+	<string id="gunsl_ammo_gas_short">
+		<text>Газ</text>
+	</string>
+	<string id="gunsl_ammo_gas_descr">
+		<text>Сменный баллон с горючим газом для огнемёта.</text>
+	</string>
+	<string id="gunsl_wpn_flamethrower">
+		<text>Огнемёт</text>
+	</string>
+	<string id="gunsl_wpn_flamethrower_descr">
+		<text>Оружие ближнего боя. Выпускает струю пламени и быстро расходует запас газа в баллоне.</text>
+	</string>
+</string_table>
