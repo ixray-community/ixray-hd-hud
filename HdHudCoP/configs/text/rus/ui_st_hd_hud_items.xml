@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="device_flare">
+		<text>Сигнальный фальшфейер</text>
+	</string>
+	<string id="device_flare_short">
+		<text>Фальшфейер</text>
+	</string>
+	<string id="enc_weapons1_wpn_flare">
+		<text>Яркий ручной огонь. Помогает подать сигнал и осветить местность в темноте.</text>
+	</string>
+	<string id="st_helmet">
+		<text>Шлем</text>
+	</string>
+	<string id="st_helmet_descr">
+		<text>Защищает голову от ударов и осколков.</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_name_short">
+		<text>Модуль памяти (заблокирован)</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_2_name_short">
+		<text>Модуль памяти (разблокирован)</text>
+	</string>
+	<string id="st_jup_b10_notes_01_name_short">
+		<text>Записка Призраку</text>
+	</string>
+	<string id="st_jup_b10_notes_02_name_short">
+		<text>Записка Стрелку</text>
+	</string>
+	<string id="st_jup_b10_notes_03_name_short">
+		<text>Записка Клыку</text>
+	</string>
+	<string id="st_jup_b205_sokolov_note_name_short">
+		<text>Записка Соколова</text>
+	</string>
+	<string id="zat_b33_safe_container_name_short">
+		<text>Стальной ящик</text>
+	</string>
+</string_table>

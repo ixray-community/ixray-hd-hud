@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="device_flare">
+		<text>Signal flare</text>
+	</string>
+	<string id="device_flare_short">
+		<text>Flare</text>
+	</string>
+	<string id="enc_weapons1_wpn_flare">
+		<text>A handheld flare for signalling and lighting up the surrounding area after dark.</text>
+	</string>
+	<string id="st_helmet">
+		<text>Helmet</text>
+	</string>
+	<string id="st_helmet_descr">
+		<text>Protects the head from blows and shrapnel.</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_name_short">
+		<text>Memory module (locked)</text>
+	</string>
+	<string id="st_jup_b10_ufo_memory_2_name_short">
+		<text>Memory module (unlocked)</text>
+	</string>
+	<string id="st_jup_b10_notes_01_name_short">
+		<text>Note to Ghost</text>
+	</string>
+	<string id="st_jup_b10_notes_02_name_short">
+		<text>Note to Strelok</text>
+	</string>
+	<string id="st_jup_b10_notes_03_name_short">
+		<text>Note to Fang</text>
+	</string>
+	<string id="st_jup_b205_sokolov_note_name_short">
+		<text>Sokolov&apos;s note</text>
+	</string>
+	<string id="zat_b33_safe_container_name_short">
+		<text>Steel box</text>
+	</string>
+</string_table>
