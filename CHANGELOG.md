@@ -1,4 +1,4 @@
-# Renewed Perception 2 · Renewed Perception 2
+# Renewed Perception 2
 
 [Русский](#русский) · [English](#english) · [История версий / Release history](#history)
 
@@ -72,9 +72,11 @@
 
 - Обновлены шрифты, курсор, полосы прокрутки, ползунки, меню настроек и экран загрузки. Исправлены смещения интерфейса на сверхшироких мониторах.
 - Дополнены русские и английские названия и описания предметов, боеприпасов, мутантов и аномалий. Переведены недостающие реплики КПК.
-- Обновлены звуки открытия инвентаря и разрядки оружия. В КПК озвучены открытие и закрытие устройства и панелей, смена вкладок, масштабирование карты и переключение фильтров.
+- Обновлены звуки открытия инвентаря и разрядки оружия. В обычном и 3D-КПК полностью обновлён звук. Вкладки, панели, фильтры, списки заданий и перелистывание журнала звучат по-разному. У приближения, отдаления, перемещения карты, подтверждения и отмены метки появились отдельные сигналы.
 
 **Отдельное спасибо Mra Ogong за предоставленные звуки интерфейса!**
+
+Новые звуки КПК подготовлены на основе наборов Kenney — [Interface Sounds](https://kenney.nl/assets/interface-sounds) · [UI Audio](https://kenney.nl/assets/ui-audio) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ---
 
@@ -148,9 +150,11 @@ Open the IX-Ray add-on settings and select **Renewed Perception 2**. You can swi
 
 - Updated fonts, cursor, scroll bars, sliders, settings menus and loading screen. Corrected alignment on ultrawide displays.
 - Expanded Russian and English names and descriptions for items, ammo, mutants and anomalies. Filled in missing PDA dialogue translations.
-- Updated sounds for opening the inventory and unloading weapons. The PDA has sounds for opening and closing the device and its panels, switching tabs, zooming the map and toggling filters.
+- Updated sounds for opening the inventory and unloading weapons. Replaced the entire sound set for both the 2D and 3D PDA. Tabs, panels, filters, mission lists and journal navigation have distinct cues. Zooming in and out, panning the map, and confirming or canceling a marker each have their own sound.
 
 **Special thanks to Mra Ogong for providing the UI sounds!**
+
+New PDA sounds adapted from Kenney’s audio packs — [Interface Sounds](https://kenney.nl/assets/interface-sounds) · [UI Audio](https://kenney.nl/assets/ui-audio) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ---
 

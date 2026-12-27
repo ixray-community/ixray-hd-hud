@@ -43,15 +43,20 @@
 		</text>
 	</hint_wnd>
 
-	<snd_key_tab>device\pda\pda_tab_switch</snd_key_tab>
-	<snd_filter_toggle>device\pda\pda_filter_toggle</snd_filter_toggle>
-	<snd_panel_open>device\pda\pda_filter_toggle</snd_panel_open>
-	<snd_panel_close>device\pda\pda_filter_toggle</snd_panel_close>
 	<snd_open>device\pda\pda_open</snd_open>
 	<snd_close>device\pda\pda_close</snd_close>
+	<snd_tab>device\pda\pda_tab_switch</snd_tab>
+	<snd_list_scroll>device\pda\pda_list_scroll</snd_list_scroll>
+	<snd_list_select>device\pda\pda_list_select</snd_list_select>
+	<snd_filter_toggle>device\pda\pda_filter_toggle</snd_filter_toggle>
+	<snd_panel_open>device\pda\pda_panel_open</snd_panel_open>
+	<snd_panel_close>device\pda\pda_panel_close</snd_panel_close>
+	<snd_confirm>device\pda\pda_confirm</snd_confirm>
+	<snd_cancel>device\pda\pda_cancel</snd_cancel>
 
 	<tab x="440" y="31" width="420" height="25">
 		<button x="52" y="0" width="110" height="25" id="eptTasks" hint="pda_tab_planner_hint" frame_mode="1">
+			<sound_t>device\pda\pda_planner</sound_t>
 			<texture_e>ui_RP2_BtnTab_e</texture_e>
 			<texture_h>ui_RP2_BtnTab_h</texture_h>
 			<texture_t>ui_RP2_BtnTab_t</texture_t>
@@ -65,6 +70,7 @@
 			</text_color>
 		</button>
 		<button x="148" y="0" width="110" height="25" id="eptLogs" hint="pda_tab_journal_hint" frame_mode="1">
+			<sound_t>device\pda\pda_journal</sound_t>
 			<texture_e>ui_RP2_BtnTab_e</texture_e>
 			<texture_h>ui_RP2_BtnTab_h</texture_h>
 			<texture_t>ui_RP2_BtnTab_t</texture_t>
@@ -78,6 +84,7 @@
 			</text_color>
 		</button>
 		<button x="244" y="0" width="110" height="25" id="eptContacts" hint="pda_tab_contacts_hint" frame_mode="1">
+			<sound_t>device\pda\pda_contacts</sound_t>
 			<texture_e>ui_RP2_BtnTab_e</texture_e>
 			<texture_h>ui_RP2_BtnTab_h</texture_h>
 			<texture_t>ui_RP2_BtnTab_t</texture_t>
@@ -91,6 +98,7 @@
 			</text_color>
 		</button>
 		<button x="340.000" y="0" width="110" height="25" id="eptEncyclopedia" hint="pda_tab_encyclopedia_hint" frame_mode="1">
+			<sound_t>device\pda\pda_reference</sound_t>
 			<texture_e>ui_RP2_BtnTab_e</texture_e>
 			<texture_h>ui_RP2_BtnTab_h</texture_h>
 			<texture_t>ui_RP2_BtnTab_t</texture_t>

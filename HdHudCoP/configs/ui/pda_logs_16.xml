@@ -66,10 +66,12 @@
 		</auto_static>
 
 		<btn_talk_sort_oldest x="89" y="5.5" width="14" height="19" stretch="1" hint="pda_log_sort_oldest_hint">
+			<sound_t>device\pda\pda_oldest</sound_t>
 			<texture>ui_RP2_Btn_Up</texture>
 		</btn_talk_sort_oldest>
 
 		<btn_talk_sort_newest x="104" y="5.5" width="14" height="19" stretch="1" hint="pda_log_sort_newest_hint">
+			<sound_t>device\pda\pda_newest</sound_t>
 			<texture>ui_RP2_Btn_Down</texture>
 		</btn_talk_sort_newest>
 
@@ -95,11 +97,13 @@
 	</period>
 
 	<btn_prev_period x="892" y="70.5" width="16" height="21" stretch="1" hint="pda_date_prev_hint">
+		<sound_t>device\pda\pda_previous_day</sound_t>
 		<window_name>btn_prev_period</window_name>
 		<texture>ui_RP2_Btn_Left</texture>
 	</btn_prev_period>
 
 	<btn_next_period x="981" y="70.5" width="16" height="21" stretch="1" hint="pda_date_next_hint">
+		<sound_t>device\pda\pda_next_day</sound_t>
 		<window_name>btn_next_period</window_name>
 		<texture>ui_RP2_Btn_Right</texture>
 	</btn_next_period>
