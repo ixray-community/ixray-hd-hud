@@ -1,11 +1,6 @@
 <window>
 	<compass_layout x="0.5" y="-0.615" width="1.0" height="1.0" align="c" stretch="1"
-	                contextual_fade="1" fade_in_speed="5" fade_out_speed="2"
-	                min_visible_alpha="0.01" visibility_threshold="0.5"/>
-
-	<background x="0" y="0" width="500" height="100" alignment="c" stretch="1" status_tint="1">
-		<texture a="100">ui_inGame2_compass_motion_icon</texture>
-	</background>
+	                contextual_fade="0"/>
 
 	<minimap_layout contextual_fade="1" fade_in_speed="5" fade_out_speed="2"
 	                min_visible_alpha="0.01" visibility_threshold="0.5"/>

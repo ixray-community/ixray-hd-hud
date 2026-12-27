@@ -1,0 +1,6 @@
+<w>
+	<element_nd_0 vs="stub_notransform_t" ps="ui_compass_noise" fog="false" zread="false" zwrite="false">
+		<blend status="true" src="srcalpha" dest="invsrcalpha"/>
+		<aref status="false" count="0"/>
+	</element_nd_0>
+</w>
