@@ -485,10 +485,10 @@
 				icon="ui_hd_actor_state_health" icon_color="84,166,213,255"/>
 			<item type="radiation" caption="st_hd_actor_state_radiation" hint_text="st_hd_actor_state_radiation_hint"
 				icon="ui_hd_actor_state_radiation" icon_color="214,160,70,255"/>
-			<item type="thirst" caption="st_hd_actor_state_thirst" hint_text="st_hd_actor_state_thirst_hint"
-				icon="ui_hd_actor_state_thirst" icon_color="84,166,213,255"/>
-			<item type="intoxication" caption="st_hd_actor_state_intoxication" hint_text="st_ui_intoxication_sensor"
-				icon="ui_hd_actor_state_intoxication" icon_color="214,160,70,255"/>
+			<item type="satiety" caption="st_hd_actor_state_hunger" hint_text="st_hd_actor_state_hunger_hint"
+				icon="ui_hd_actor_state_hunger" icon_color="214,160,70,255"/>
+			<item type="sleep" caption="st_hd_actor_state_sleep" hint_text="st_hd_actor_state_sleep_hint"
+				icon="ui_inGame2_circle_sleepiness_green"/>
 
 			<separator height="5" color="0,0,0,0"/>
 

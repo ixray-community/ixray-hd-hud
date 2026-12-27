@@ -14,27 +14,27 @@
 		<mini_map spot="deadbody_mini_spot"/>
 	</deadbody_location>
 
-	<enemy_mini_spot width="11" height="11" stretch="1" alignment="c" >
+	<enemy_mini_spot width="7" height="7" stretch="1" alignment="c" >
 		<svg r="70" g="70" b="100">ui_RP2_common_npc.svg</svg>
 		<texture r="70" g="70" b="100">ui_mmap_common_actor_2</texture>
-		<compass svg="ui_RP2_common_npc.svg" x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="70" g="70" b="100">ui_mmap_common_actor_2<shadows style="hd_drop_soft"/></compass>
+		<compass svg="ui_RP2_common_npc.svg" x="0" y="0" width="12.2" height="12.2" max_dist="5" vert_align="center" r="70" g="70" b="100">ui_mmap_common_actor_2<shadows style="hd_drop_soft"/></compass>
 	</enemy_mini_spot>
 
-	<neutral_mini_spot width="11" height="11" stretch="1" alignment="c">
+	<neutral_mini_spot width="7" height="7" stretch="1" alignment="c">
 		<svg r="224" g="224" b="244">ui_RP2_common_npc.svg</svg>
 		<texture r="224" g="224" b="244">ui_mmap_common_actor_2</texture>
-		<compass svg="ui_RP2_common_npc.svg" x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="224" g="224" b="244">ui_mmap_common_actor_2<shadows style="hd_drop_soft"/></compass>
+		<compass svg="ui_RP2_common_npc.svg" x="0" y="0" width="12.2" height="12.2" max_dist="5" vert_align="center" r="224" g="224" b="244">ui_mmap_common_actor_2<shadows style="hd_drop_soft"/></compass>
 	</neutral_mini_spot>
 
-	<friend_mini_spot width="11" height="11" stretch="1" alignment="c">
+	<friend_mini_spot width="7" height="7" stretch="1" alignment="c">
 		<svg r="100" g="245" b="15">ui_RP2_common_npc.svg</svg>
 		<texture r="100" g="245" b="15">ui_mmap_common_actor_2</texture>
-		<compass svg="ui_RP2_common_npc.svg" x="0" y="0" width="11.5" height="11.5" max_dist="5" vert_align="center" r="100" g="245" b="15">ui_mmap_common_actor_2<shadows style="hd_drop_soft"/></compass>
+		<compass svg="ui_RP2_common_npc.svg" x="0" y="0" width="12.2" height="12.2" max_dist="5" vert_align="center" r="100" g="245" b="15">ui_mmap_common_actor_2<shadows style="hd_drop_soft"/></compass>
 	</friend_mini_spot>
 
-	<deadbody_mini_spot width="11" height="11" stretch="1" alignment="c">
+	<deadbody_mini_spot width="7" height="7" stretch="1" alignment="c">
 		<svg r="130" g="130" b="130">ui_RP2_death_npc.svg</svg>
 		<texture r="130" g="130" b="130">ui_mmap_death_actor_2</texture>
-		<compass svg="ui_RP2_death_npc.svg" x="0" y="0" width="11.5" height="11.5" max_dist="10" vert_align="center" r="130" g="130" b="130">ui_mmap_death_actor_2<shadows style="hd_drop_soft"/></compass>
+		<compass svg="ui_RP2_death_npc.svg" x="0" y="0" width="12.2" height="12.2" max_dist="10" vert_align="center" r="130" g="130" b="130">ui_mmap_death_actor_2<shadows style="hd_drop_soft"/></compass>
 	</deadbody_mini_spot>
 

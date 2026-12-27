@@ -175,7 +175,7 @@
 		<texture id="ui_RP2_pda_control_map_button_0_e" x="1032" y="46" width="27" height="27" />
 		<texture id="ui_RP2_pda_control_map_button_1_e" x="1067" y="46" width="27" height="27" />
 		<texture id="ui_RP2_pda_control_map_button_2_e" x="1102" y="46" width="27" height="27" />
-		<texture id="ui_RP2_pda_control_map_button_3_e" x="1032" y="46" width="27" height="27" />
+		<texture id="ui_RP2_pda_control_map_button_3_e" x="1137" y="46" width="27" height="27" />
 
 		<texture id="ui_RP2_pda_control_map_button_0_t" x="1032" y="116" width="27" height="27" />
 		<texture id="ui_RP2_pda_control_map_button_1_t" x="1067" y="116" width="27" height="27" />
@@ -190,7 +190,7 @@
 		<texture id="ui_RP2_pda_control_map_button_0_d" x="1032" y="46" width="27" height="27" />
 		<texture id="ui_RP2_pda_control_map_button_1_d" x="1067" y="46" width="27" height="27" />
 		<texture id="ui_RP2_pda_control_map_button_2_d" x="1102" y="46" width="27" height="27" />
-		<texture id="ui_RP2_pda_control_map_button_3_d" x="1032" y="46" width="27" height="27" />
+		<texture id="ui_RP2_pda_control_map_button_3_d" x="1137" y="46" width="27" height="27" />
 
 		<texture id="ui_RP2_BtnFocus" x="25" y="197" width="14" height="14" />
 

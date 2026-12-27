@@ -24,6 +24,18 @@
 	<string id="st_hd_actor_state_radiation_hint">
 		<text>%c[255,222,226,228]Накопленное облучение\n%c[255,166,175,183]Чем меньше, тем лучше. Отнимает здоровье. Выводится антирадиационными средствами.</text>
 	</string>
+	<string id="st_hd_actor_state_hunger">
+		<text>Голод</text>
+	</string>
+	<string id="st_hd_actor_state_hunger_hint">
+		<text>%c[255,222,226,228]Голод\n%c[255,166,175,183]100% означает, что вы сыты. Чем ниже значение, тем сильнее голод.</text>
+	</string>
+	<string id="st_hd_actor_state_sleep">
+		<text>Сонливость</text>
+	</string>
+	<string id="st_hd_actor_state_sleep_hint">
+		<text>%c[255,222,226,228]Сонливость\n%c[255,166,175,183]100% означает, что вы бодры. Чем ниже значение, тем сильнее хочется спать.</text>
+	</string>
 	<string id="st_hd_actor_state_thirst">
 		<text>Жажда</text>
 	</string>

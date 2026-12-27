@@ -15,4 +15,7 @@
 	<string id="st_hud_ammo_qual_full">
 		<text>онкмн</text>
 	</string>
+	<string id="ui_hud_caliber_545_fmj">
+		<text>5.45 FMJ</text>
+	</string>
 </string_table>

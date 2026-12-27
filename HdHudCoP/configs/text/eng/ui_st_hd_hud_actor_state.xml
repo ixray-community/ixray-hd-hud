@@ -24,6 +24,18 @@
 	<string id="st_hd_actor_state_radiation_hint">
 		<text>%c[255,222,226,228]Accumulated radiation\n%c[255,166,175,183]Lower is better. Drains health. Removed with anti-radiation remedies.</text>
 	</string>
+	<string id="st_hd_actor_state_hunger">
+		<text>Hunger</text>
+	</string>
+	<string id="st_hd_actor_state_hunger_hint">
+		<text>%c[255,222,226,228]Hunger\n%c[255,166,175,183]100% means you are full. The lower the value, the hungrier you are.</text>
+	</string>
+	<string id="st_hd_actor_state_sleep">
+		<text>Sleepiness</text>
+	</string>
+	<string id="st_hd_actor_state_sleep_hint">
+		<text>%c[255,222,226,228]Sleepiness\n%c[255,166,175,183]100% means you are well rested. The lower the value, the sleepier you are.</text>
+	</string>
 	<string id="st_hd_actor_state_thirst">
 		<text>Thirst</text>
 	</string>

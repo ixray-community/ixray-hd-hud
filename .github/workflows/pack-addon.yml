@@ -11,6 +11,7 @@ on:
             - "HdHud*/**"
             - "README.md"
             - "LICENSE.txt"
+            - "LICENSE-legacy.txt"
     pull_request:
         branches:
             - "**"
@@ -19,6 +20,7 @@ on:
             - "HdHud*/**"
             - "README.md"
             - "LICENSE.txt"
+            - "LICENSE-legacy.txt"
 
 defaults:
     run:
@@ -55,7 +57,7 @@ jobs:
 
                   # Move all
                   New-Item -ItemType Directory -Path temp -Force | Out-Null
-                  Move-Item -Path "README.md", "LICENSE.txt" -Destination temp -Force
+                  Move-Item -Path "README.md", "LICENSE.txt", "LICENSE-legacy.txt" -Destination temp -Force
                   Move-Item -Path ixr_addons -Destination temp
 
             - name: Upload addon
