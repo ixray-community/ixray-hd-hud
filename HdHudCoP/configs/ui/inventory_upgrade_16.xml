@@ -8,6 +8,7 @@
 	<scheme x="69" y="291" width="232" height="453" />
 	<item_static x="185" y="214" width="249" height="135" stretch="1" align="c" alignment="c"/>
 	<repair_button x="293.5" y="108" width="66" height="28" hint="ui_repair_button_hint" stretch="1">
+		<sound_t>interface\rp2\inv_repair</sound_t>
 		<window_name>repair_button</window_name>
 		<texture>ui_inGame2_repair_button</texture>
 		<text align="c" font="hd_narrow_20" color="hd_text">ui_st_inv_repair</text>

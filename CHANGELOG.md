@@ -72,11 +72,13 @@
 
 - Обновлены шрифты, курсор, полосы прокрутки, ползунки, меню настроек и экран загрузки. Исправлены смещения интерфейса на сверхшироких мониторах.
 - Дополнены русские и английские названия и описания предметов, боеприпасов, мутантов и аномалий. Переведены недостающие реплики КПК.
-- Обновлены звуки открытия инвентаря и разрядки оружия. В обычном и 3D-КПК полностью обновлён звук. Вкладки, панели, фильтры, списки заданий и перелистывание журнала звучат по-разному. У приближения, отдаления, перемещения карты, подтверждения и отмены метки появились отдельные сигналы.
+- В инвентаре слышны шорох ткани, движение ремней и щелчки защёлок. У вкладок сортировки, кнопок выбора количества, разрядки оружия и установки обвесов свои звуки.
+- При обыске можно на слух различить, забираете вы вещи или перекладываете их в тайник. Покупка, продажа и установка улучшения получили отдельные звуковые подтверждения.
+- В обычном и 3D-КПК полностью обновлён звук. Вкладки, панели, фильтры, списки заданий и перелистывание журнала звучат по-разному. У приближения, отдаления, перемещения карты, подтверждения и отмены метки появились отдельные сигналы.
 
 **Отдельное спасибо Mra Ogong за предоставленные звуки интерфейса!**
 
-Новые звуки КПК подготовлены на основе наборов Kenney — [Interface Sounds](https://kenney.nl/assets/interface-sounds) · [UI Audio](https://kenney.nl/assets/ui-audio) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+Новые звуки КПК и инвентаря подготовлены на основе наборов Kenney — [RPG Audio](https://kenney.nl/assets/rpg-audio) · [Impact Sounds](https://kenney.nl/assets/impact-sounds) · [Interface Sounds](https://kenney.nl/assets/interface-sounds) · [UI Audio](https://kenney.nl/assets/ui-audio) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ---
 
@@ -150,11 +152,13 @@ Open the IX-Ray add-on settings and select **Renewed Perception 2**. You can swi
 
 - Updated fonts, cursor, scroll bars, sliders, settings menus and loading screen. Corrected alignment on ultrawide displays.
 - Expanded Russian and English names and descriptions for items, ammo, mutants and anomalies. Filled in missing PDA dialogue translations.
-- Updated sounds for opening the inventory and unloading weapons. Replaced the entire sound set for both the 2D and 3D PDA. Tabs, panels, filters, mission lists and journal navigation have distinct cues. Zooming in and out, panning the map, and confirming or canceling a marker each have their own sound.
+- Inventory actions now sound like fabric, leather straps and metal catches. Sorting tabs, stack controls, unloading weapons and fitting attachments each have their own cues.
+- Taking loot sounds different from stashing it. Purchases, sales and upgrade installations have distinct confirmation sounds.
+- Replaced the entire sound set for both the 2D and 3D PDA. Tabs, panels, filters, mission lists and journal navigation have distinct cues. Zooming in and out, panning the map, and confirming or canceling a marker each have their own sound.
 
 **Special thanks to Mra Ogong for providing the UI sounds!**
 
-New PDA sounds adapted from Kenney’s audio packs — [Interface Sounds](https://kenney.nl/assets/interface-sounds) · [UI Audio](https://kenney.nl/assets/ui-audio) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+New PDA and inventory sounds adapted from Kenney’s audio packs — [RPG Audio](https://kenney.nl/assets/rpg-audio) · [Impact Sounds](https://kenney.nl/assets/impact-sounds) · [Interface Sounds](https://kenney.nl/assets/interface-sounds) · [UI Audio](https://kenney.nl/assets/ui-audio) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ---
 

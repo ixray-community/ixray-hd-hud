@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <w>
 	<repair_button x="292.5" y="109" width="68" height="29" hint="ui_repair_button_hint" stretch="1" override="replace">
+		<sound_t>interface\rp2\inv_repair</sound_t>
 		<window_name>repair_button</window_name>
 		<texture>ui_inGame2_repair_button</texture>
 		<text align="c" font="hd_narrow_20" color="hd_text">ui_st_inv_repair</text>
 	</repair_button>
 	<disassemble_button x="13" y="109" width="68" height="29" hint="ui_gunsl_disassemble_button_hint" stretch="1" override="add">
+		<sound_t>interface\rp2\inv_disassemble</sound_t>
 		<window_name>gunsl_disassemble_button</window_name>
 		<texture>ui_inGame2_repair_button</texture>
 		<text align="c" font="hd_narrow_20" color="hd_text">ui_gunsl_disassemble</text>

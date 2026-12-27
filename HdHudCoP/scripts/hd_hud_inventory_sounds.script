@@ -1,0 +1,63 @@
+local Sounds = {}
+local LastPlayed = {}
+local SearchActive = false
+local OpenSounds = {
+	[EMenuMode.mmTrade] = "trade_open",
+	[EMenuMode.mmUpgrade] = "workshop_open",
+	[EMenuMode.mmDeadBodySearch] = "search_open"
+}
+
+local function Play(Name)
+	if not db.actor then
+		return
+	end
+
+	local Now = device().dwtime_continual
+	local Last = LastPlayed[Name]
+	if Last and Now >= Last and Now - Last < 120 then
+		return
+	end
+
+	if not Sounds[Name] then
+		Sounds[Name] = sound_object("interface\\rp2\\inv_" .. Name)
+	end
+	Sounds[Name]:play(db.actor, 0, sound_object.s2d)
+	LastPlayed[Name] = Now
+end
+
+local function OnModeChanged(Mode)
+	SearchActive = Mode == EMenuMode.mmDeadBodySearch
+	if OpenSounds[Mode] then
+		Play(OpenSounds[Mode])
+	end
+end
+
+local function OnTrade(Item, Selling)
+	Play(Selling and "sold" or "bought")
+end
+
+local function OnTake(Item, ParentId, FromGround)
+	if SearchActive and ParentId and not FromGround then
+		Play("loot")
+	end
+end
+
+local function OnDrop()
+	if SearchActive then
+		Play("stash")
+	end
+end
+
+local function OnUpgrade(Params, Items, Effect, Section, Loading)
+	if Loading == 0 then
+		Play("installed")
+	end
+end
+
+function on_game_start()
+	RegisterScriptCallback("on_actor_wnd_mode_switch", OnModeChanged)
+	RegisterScriptCallback("actor_on_trade", OnTrade)
+	RegisterScriptCallback("actor_on_item_take", OnTake)
+	RegisterScriptCallback("actor_on_item_drop", OnDrop)
+	RegisterScriptCallback("inv_upgrades_effect_functor_a_after_give_money", OnUpgrade)
+end

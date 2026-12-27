@@ -362,6 +362,7 @@
 		cell_sp_x="32" cell_sp_y="0" custom_placement="1"/>
 
 	<trade_buy_button x="14" y="295" width="105" height="24" stretch="1" hint="ui_st_buy_hint">
+		<sound_t>interface\rp2\inv_buy</sound_t>
 		<window_name>trade_buy_button</window_name>
 		<texture>ui_inGame2_inventory_button</texture>
 		<text font="hd_title_30" align="c">ui_st_buy</text>
@@ -374,6 +375,7 @@
 	</trade_buy_button>
 
 	<trade_sell_button x="662" y="295" width="105" height="24" stretch="1" hint="ui_st_sell_hint">
+		<sound_t>interface\rp2\inv_sell</sound_t>
 		<window_name>trade_sell_button</window_name>
 		<texture>ui_inGame2_inventory_button</texture>
 		<text font="hd_title_30" align="c">ui_st_sell</text>
@@ -386,6 +388,7 @@
 	</trade_sell_button>
 
 	<takeall_button x="16" y="694" width="346" height="24" stretch="1" hint="ui_st_take_all_hint">
+		<sound_t>interface\rp2\inv_take_all</sound_t>
 		<window_name>takeall_button</window_name>
 		<texture>ui_invaddon_bigbutton_16</texture>
 		<text font="hd_title_30" align="c">ui_st_take_all</text>
@@ -398,6 +401,7 @@
 	</takeall_button>
 
 	<putall_button x="662" y="694" width="346" height="24" stretch="1" hint="ui_st_put_all_hint">
+		<sound_t>interface\rp2\inv_put_all</sound_t>
 		<window_name>putall_button</window_name>
 		<texture>ui_invaddon_bigbutton_16</texture>
 		<text font="hd_title_30" align="c">ui_st_put_all</text>
@@ -423,15 +427,15 @@
 
 	<action_sounds>
 		<snd_open>interface\inv_open</snd_open>
-		<snd_close>interface\inv_close</snd_close>
-		<snd_item_to_slot>interface\inv_slot</snd_item_to_slot>
-		<snd_item_to_belt>interface\inv_belt</snd_item_to_belt>
-		<snd_item_to_ruck>interface\inv_ruck</snd_item_to_ruck>
-		<snd_properties>interface\inv_properties</snd_properties>
-		<snd_drop_item>interface\inv_drop</snd_drop_item>
-		<snd_attach_addon>interface\inv_attach_addon</snd_attach_addon>
-		<snd_detach_addon>interface\inv_detach_addon</snd_detach_addon>
-		<snd_item_use>interface\inv_slot</snd_item_use>
+		<snd_close>interface\rp2\inv_close</snd_close>
+		<snd_item_to_slot>interface\rp2\inv_slot</snd_item_to_slot>
+		<snd_item_to_belt>interface\rp2\inv_belt</snd_item_to_belt>
+		<snd_item_to_ruck>interface\rp2\inv_ruck</snd_item_to_ruck>
+		<snd_properties>interface\rp2\inv_properties</snd_properties>
+		<snd_drop_item>interface\rp2\inv_drop</snd_drop_item>
+		<snd_attach_addon>interface\rp2\inv_attach_addon</snd_attach_addon>
+		<snd_detach_addon>interface\rp2\inv_detach_addon</snd_detach_addon>
+		<snd_item_use>interface\rp2\inv_use</snd_item_use>
 		<snd_unload_magazine>interface\inv_unload</snd_unload_magazine>
 	</action_sounds>
 
@@ -531,56 +535,56 @@
 			<texture_h>ui_inv_sort_all_h</texture_h>
 			<texture_t>ui_inv_sort_all_t</texture_t>
 			<texture_d>ui_inv_sort_all_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_all</sound_t>
 		</button>
 		<button x="44" y="0" width="44" height="33" stretch="1" id="weapons" hint="st_inv_sort_weapons_hint">
 			<texture_e>ui_inv_sort_weapons_e</texture_e>
 			<texture_h>ui_inv_sort_weapons_h</texture_h>
 			<texture_t>ui_inv_sort_weapons_t</texture_t>
 			<texture_d>ui_inv_sort_weapons_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_weapons</sound_t>
 		</button>
 		<button x="88" y="0" width="44" height="33" stretch="1" id="ammo" hint="st_inv_sort_ammo_hint">
 			<texture_e>ui_inv_sort_ammo_e</texture_e>
 			<texture_h>ui_inv_sort_ammo_h</texture_h>
 			<texture_t>ui_inv_sort_ammo_t</texture_t>
 			<texture_d>ui_inv_sort_ammo_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_ammo</sound_t>
 		</button>
 		<button x="132" y="0" width="44" height="33" stretch="1" id="armor" hint="st_inv_sort_armor_hint">
 			<texture_e>ui_inv_sort_armor_e</texture_e>
 			<texture_h>ui_inv_sort_armor_h</texture_h>
 			<texture_t>ui_inv_sort_armor_t</texture_t>
 			<texture_d>ui_inv_sort_armor_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_armor</sound_t>
 		</button>
 		<button x="176" y="0" width="44" height="33" stretch="1" id="devices" hint="st_inv_sort_devices_hint">
 			<texture_e>ui_inv_sort_devices_e</texture_e>
 			<texture_h>ui_inv_sort_devices_h</texture_h>
 			<texture_t>ui_inv_sort_devices_t</texture_t>
 			<texture_d>ui_inv_sort_devices_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_devices</sound_t>
 		</button>
 		<button x="220" y="0" width="44" height="33" stretch="1" id="consumables" hint="st_inv_sort_consumables_hint">
 			<texture_e>ui_inv_sort_consumables_e</texture_e>
 			<texture_h>ui_inv_sort_consumables_h</texture_h>
 			<texture_t>ui_inv_sort_consumables_t</texture_t>
 			<texture_d>ui_inv_sort_consumables_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_consumables</sound_t>
 		</button>
 		<button x="264" y="0" width="44" height="33" stretch="1" id="artefacts" hint="st_inv_sort_artefacts_hint">
 			<texture_e>ui_inv_sort_artefacts_e</texture_e>
 			<texture_h>ui_inv_sort_artefacts_h</texture_h>
 			<texture_t>ui_inv_sort_artefacts_t</texture_t>
 			<texture_d>ui_inv_sort_artefacts_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_artefacts</sound_t>
 		</button>
 		<button x="308" y="0" width="44" height="33" stretch="1" id="attachments" hint="st_inv_sort_attachments_hint">
 			<texture_e>ui_inv_sort_attachments_e</texture_e>
 			<texture_h>ui_inv_sort_attachments_h</texture_h>
 			<texture_t>ui_inv_sort_attachments_t</texture_t>
 			<texture_d>ui_inv_sort_attachments_e</texture_d>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_attachments</sound_t>
 		</button>
 	</inventory_sort_tabs>
 
@@ -603,7 +607,7 @@
 				<t color="hd_accent"/>
 				<d color="hd_muted"/>
 			</text_color>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_general</sound_t>
 		</button>
 		<button x="50" y="0" width="50" height="33" stretch="1" id="by_type" hint="st_inv_sort_order_by_type_hint">
 			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_type</text>
@@ -617,7 +621,7 @@
 				<t color="hd_accent"/>
 				<d color="hd_muted"/>
 			</text_color>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_by_type</sound_t>
 		</button>
 		<button x="100" y="0" width="50" height="33" stretch="1" id="by_weight" hint="st_inv_sort_order_by_weight_hint">
 			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_weight</text>
@@ -631,7 +635,7 @@
 				<t color="hd_accent"/>
 				<d color="hd_muted"/>
 			</text_color>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_by_weight</sound_t>
 		</button>
 		<button x="150" y="0" width="50" height="33" stretch="1" id="by_condition" hint="st_inv_sort_order_by_condition_hint">
 			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_condition</text>
@@ -645,7 +649,7 @@
 				<t color="hd_accent"/>
 				<d color="hd_muted"/>
 			</text_color>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_by_condition</sound_t>
 		</button>
 		<button x="200" y="0" width="50" height="33" stretch="1" id="by_cost" hint="st_inv_sort_order_by_cost_hint">
 			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_cost</text>
@@ -659,7 +663,7 @@
 				<t color="hd_accent"/>
 				<d color="hd_muted"/>
 			</text_color>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_by_cost</sound_t>
 		</button>
 		<button x="250" y="0" width="50" height="33" stretch="1" id="by_novelty" hint="st_inv_sort_order_by_novelty_hint">
 			<text align="c" vert_align="c" x="0" y="0" width="50" height="33" font="hd_title_16">st_inv_sort_order_by_novelty</text>
@@ -673,7 +677,7 @@
 				<t color="hd_accent"/>
 				<d color="hd_muted"/>
 			</text_color>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_by_novelty</sound_t>
 		</button>
 		<button x="300" y="0" width="52" height="33" stretch="1" id="by_importance" hint="st_inv_sort_order_by_importance_hint">
 			<text align="c" vert_align="c" x="0" y="0" width="52" height="33" font="hd_title_16">st_inv_sort_order_by_importance</text>
@@ -687,7 +691,7 @@
 				<t color="hd_accent"/>
 				<d color="hd_muted"/>
 			</text_color>
-			<sound_t>interface\inv_open</sound_t>
+			<sound_t>interface\rp2\inv_sort_by_importance</sound_t>
 		</button>
 	</inventory_sort_order_tabs>
 </w>
