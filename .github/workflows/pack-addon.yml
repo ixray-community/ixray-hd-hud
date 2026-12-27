@@ -61,6 +61,7 @@ jobs:
                   Move-Item -Path ixr_addons -Destination temp
 
             - name: Upload addon
+              if: github.repository == 'ixray-community/ixray-hd-hud'
               uses: actions/upload-artifact@v4
               with:
                   name: ${{ github.event.repository.name }}-${{ github.sha }}

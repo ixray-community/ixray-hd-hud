@@ -116,7 +116,14 @@ Link to the current __IX-Ray__ [release](https://github.com/ixray-team/ixray-1.6
 
 ## License
 
-Сontents of this repository are licensed under terms of the __CC BY-NC-SA 4.0__ license unless otherwise specified. See [this](./LICENSE.txt) file for details
+**Download HD HUD only from the [official repository](https://github.com/ixray-community/ixray-hd-hud).** The [IX-Ray Resource License 1.1](./LICENSE.txt) permits noncommercial use of covered resources only with IX-Ray. You may modify them locally. Mirrors, reuploads and redistribution of original or modified resources, including in mod packs, require separate written permission from the relevant rights holders.
+
+You may distribute your own IX-Ray project with HD HUD as an external dependency. Link to the official repository or download directly from it during installation. Preserve author notices and include the following credit in your project and on download pages you control.
+
+> HD HUD (Renewed Perception 2) by Desert Cliff, Drombeys and contributors
+> https://github.com/ixray-community/ixray-hd-hud
+
+Earlier grants under [version 1.0](https://github.com/ixray-community/ixray-hd-hud/blob/18b8cce0056e198123ef05aae0c5870280f82149/LICENSE.txt) and [CC BY-NC-SA 4.0](./LICENSE-legacy.txt) remain valid. Third-party materials retain their own terms. See section 1 for the scope of each license.
 
 ---
 
@@ -231,7 +238,14 @@ Renewed Perception 2 (HD HUD) — переработка интерфейса и
 
 ## Лицензия
 
-Содержимое этого репозитория лицензировано в соответствии с условиями лицензии __CC BY-NC-SA 4.0__, если не указано иное. Подробности см. в файле [здесь](./LICENSE.txt)
+**Скачивайте HD HUD только из [официального репозитория](https://github.com/ixray-community/ixray-hd-hud).** [Лицензия IX-Ray Resource License 1.1](./LICENSE.txt) разрешает некоммерческое использование подпадающих под неё ресурсов только на IX-Ray. Вы можете изменять их локально. Для создания зеркал, перезаливов и распространения исходных или изменённых ресурсов, в том числе в составе сборок, требуется отдельное письменное разрешение соответствующих правообладателей.
+
+Вы можете распространять собственный проект на IX-Ray с HD HUD в качестве внешней зависимости. Дайте ссылку на официальный репозиторий или настройте прямую загрузку из него при установке. Сохраните сведения об авторах и разместите следующее указание авторства в проекте и на страницах загрузки, которыми вы управляете.
+
+> HD HUD (Renewed Perception 2) by Desert Cliff, Drombeys and contributors
+> https://github.com/ixray-community/ixray-hd-hud
+
+Ранее выданные разрешения по [версии 1.0](https://github.com/ixray-community/ixray-hd-hud/blob/18b8cce0056e198123ef05aae0c5870280f82149/LICENSE.txt) и [CC BY-NC-SA 4.0](./LICENSE-legacy.txt) сохраняют силу. Для сторонних материалов действуют их собственные условия. Область применения лицензии описана в разделе 1.
 
 ## Благодарности
 - Mra Ogonk - за обширную коллекцию звуков! Ты очень помог друг, спасибо!
