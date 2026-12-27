@@ -510,7 +510,7 @@
 	<svg r="100" g="245" b="15">ui_RP2_squad_leader.svg</svg>
 	<texture r="100" g="245" b="15">ui_mmap_squad_leader_2</texture>
 	</alife_presentation_squad_friend_spot>
-	<alife_presentation_squad_friend_spot_mini x="0" y="0" width="9" height="9" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
+	<alife_presentation_squad_friend_spot_mini x="0" y="0" width="17" height="17" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
 	<svg r="100" g="245" b="15">ui_RP2_squad_leader.svg</svg>
 	<texture r="100" g="245" b="15">ui_mmap_squad_leader_2</texture>
 	<compass svg="ui_RP2_squad_leader.svg" x="0" y="0" width="12.2" height="12.2" max_dist="5" vert_align="center" r="100" g="245" b="15">ui_mmap_squad_leader_2<shadows style="hd_drop_soft"/></compass>
@@ -523,7 +523,7 @@
 	<svg r="224" g="224" b="244">ui_RP2_squad_leader.svg</svg>
 	<texture r="224" g="224" b="244">ui_mmap_squad_leader_2</texture>
 	</alife_presentation_squad_neutral_spot>
-	<alife_presentation_squad_neutral_spot_mini x="0" y="0" width="9" height="9" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
+	<alife_presentation_squad_neutral_spot_mini x="0" y="0" width="17" height="17" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
 	<svg r="224" g="224" b="244">ui_RP2_squad_leader.svg</svg>
 	<texture r="224" g="224" b="244">ui_mmap_squad_leader_2</texture>
 	<compass svg="ui_RP2_squad_leader.svg" x="0" y="0" width="12.2" height="12.2" max_dist="5" vert_align="center" r="224" g="224" b="244">ui_mmap_squad_leader_2<shadows style="hd_drop_soft"/></compass>
@@ -537,7 +537,7 @@
 	<svg r="70" g="70" b="100">ui_RP2_squad_leader.svg</svg>
 	<texture r="70" g="70" b="100">ui_mmap_squad_leader_2</texture>
 	</alife_presentation_squad_enemy_spot>
-	<alife_presentation_squad_enemy_spot_mini x="0" y="0" width="9" height="9" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
+	<alife_presentation_squad_enemy_spot_mini x="0" y="0" width="17" height="17" alignment="c" stretch="1" location_level="10" scale_min="3.0" scale_max="5.1" scale="0">
 	<svg r="70" g="70" b="100">ui_RP2_squad_leader.svg</svg>
 	<texture r="70" g="70" b="100">ui_mmap_squad_leader_2</texture>
 	<compass svg="ui_RP2_squad_leader.svg" x="0" y="0" width="12.2" height="12.2" max_dist="5" vert_align="center" r="70" g="70" b="100">ui_mmap_squad_leader_2<shadows style="hd_drop_soft"/></compass>
