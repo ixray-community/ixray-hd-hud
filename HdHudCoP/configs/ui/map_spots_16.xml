@@ -593,7 +593,7 @@
 		<svg>ui_RP2_Primary_mission.svg</svg>
 		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></texture>
 		<static_border x="-7.6" y="-7.6" width="34.2" height="34.2" stretch="1" location_level="-1">
-			<texture r="255" g="150" b="0" shader="ui_spot_active">ui\ui_actor_wave_mask</texture>
+			<texture r="255" g="85" b="0" shader="ui_task_arcs">ui\ui_actor_wave_mask</texture>
 		</static_border>
 		<compass x="0" y="0" vert_align="center" width="21.2" height="21.2" svg="ui_RP2_Primary_mission.svg">ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></compass>
 		<texture_below svg="ui_RP2_Primary_mission_below.svg">storyline_task_spot_below</texture_below>
@@ -618,7 +618,7 @@
 		<svg>ui_RP2_Secondary_mission.svg</svg>
 		<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></texture>
 		<static_border x="-7.6" y="-7.6" width="34.2" height="34.2" stretch="1" location_level="-1">
-			<texture r="235" g="235" b="235" shader="ui_spot_active">ui\ui_actor_wave_mask</texture>
+			<texture r="235" g="247" b="255" shader="ui_task_arcs">ui\ui_actor_wave_mask</texture>
 		</static_border>
 		<compass x="0" y="0" vert_align="center" width="21.2" height="21.2" svg="ui_RP2_Secondary_mission.svg">ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></compass>
 		<texture_below svg="ui_RP2_Secondary_mission_below.svg">secondary_task_spot_below</texture_below>
