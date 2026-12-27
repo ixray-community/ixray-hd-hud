@@ -123,7 +123,7 @@ You may distribute your own IX-Ray project with HD HUD as an external dependency
 > HD HUD (Renewed Perception 2) by Desert Cliff, Drombeys and contributors
 > https://github.com/ixray-community/ixray-hd-hud
 
-Earlier grants under [version 1.0](https://github.com/ixray-community/ixray-hd-hud/blob/18b8cce0056e198123ef05aae0c5870280f82149/LICENSE.txt) and [CC BY-NC-SA 4.0](./LICENSE-legacy.txt) remain valid. Third-party materials retain their own terms. See section 1 for the scope of each license.
+This branch introduced [version 1.1](https://github.com/ixray-community/ixray-hd-hud/blob/d319f9d001f886af8590d14cdec15f693d300756/LICENSE.txt) in commit d319f9d. Earlier grants under [CC BY-NC-SA 4.0](./LICENSE-legacy.txt) remain valid. Third-party materials retain their own terms. See section 1 for the scope of each license.
 
 ---
 
@@ -245,7 +245,7 @@ Renewed Perception 2 (HD HUD) — переработка интерфейса и
 > HD HUD (Renewed Perception 2) by Desert Cliff, Drombeys and contributors
 > https://github.com/ixray-community/ixray-hd-hud
 
-Ранее выданные разрешения по [версии 1.0](https://github.com/ixray-community/ixray-hd-hud/blob/18b8cce0056e198123ef05aae0c5870280f82149/LICENSE.txt) и [CC BY-NC-SA 4.0](./LICENSE-legacy.txt) сохраняют силу. Для сторонних материалов действуют их собственные условия. Область применения лицензии описана в разделе 1.
+В этой ветке [версия 1.1](https://github.com/ixray-community/ixray-hd-hud/blob/d319f9d001f886af8590d14cdec15f693d300756/LICENSE.txt) появилась в коммите d319f9d. Ранее выданные разрешения по [CC BY-NC-SA 4.0](./LICENSE-legacy.txt) сохраняют силу. Для сторонних материалов действуют их собственные условия. Область применения лицензии описана в разделе 1.
 
 ## Благодарности
 - Mra Ogonk - за обширную коллекцию звуков! Ты очень помог друг, спасибо!

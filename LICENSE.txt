@@ -15,10 +15,10 @@ maps, layouts, fonts, audio, shaders, scripts, configuration and documentation.
 It applies to covered material in source, editable, exported, compiled,
 packed and other forms. A file-specific license takes precedence.
 
-Version 1.1 applies from the commit introducing it, and only where the
-rights holders offer material on these terms. It does not revoke earlier
-permissions. The previous license text is available in this repository
-at commit 18b8cce0056e198123ef05aae0c5870280f82149 in LICENSE.txt.
+Version 1.1 applies only to material offered under these terms by its
+rights holders. This branch introduced version 1.1 in the following revision:
+https://github.com/ixray-community/ixray-hd-hud/blob/d319f9d001f886af8590d14cdec15f693d300756/LICENSE.txt
+
 Earlier grants remain valid, including CC BY-NC-SA 4.0 for material
 previously offered under it. See LICENSE-legacy.txt. A later commit date,
 rename or relocation does not by itself change the license of a work.
