@@ -1,4 +1,6 @@
-# Renewed Perception 2 (ver. 1.2) for IX-Ray Platform
+# Renewed Perception 2 (ver. 2.0) for IX-Ray Platform
+
+[Список изменений на русском](./CHANGELOG.md#русский) · [Full changelog in English](./CHANGELOG.md#english)
 
 <img width="2560" height="1440" alt="ss_admin_07-31-25_22-37-50_(Затон)" src="https://github.com/user-attachments/assets/d556adab-f3ca-44c1-9157-6a296020699d" />
 
@@ -113,6 +115,8 @@ Link to the current __IX-Ray__ [release](https://github.com/ixray-team/ixray-1.6
 
 - Desert Cliff
 - Drombeys
+
+Special thanks to **Mra Ogong** for providing the UI sounds!
 
 ## License
 
@@ -235,6 +239,8 @@ Renewed Perception 2 (HD HUD) — переработка интерфейса и
 
 - Desert Cliff
 - Drombeys
+
+Отдельное спасибо **Mra Ogong** за предоставленные звуки интерфейса!
 
 ## Лицензия
 
