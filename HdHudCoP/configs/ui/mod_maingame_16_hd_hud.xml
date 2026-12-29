@@ -265,20 +265,20 @@
 			<anim on_shot="punch" on_reload="roll" punch_time="0.12" punch_y="-2" roll_time="0.3">
 				<punch_color color="hd_title"/>
 			</anim>
-			<low_color color="hd_warning"/>
-			<empty_color color="hd_negative"/>
+			<low_color color="white"/>
+			<empty_color color="white"/>
 		</static_ammo_adaptive>
 
 		<static_wpn_icon x="69.255" y="0" width="45.315" height="25.65" stretch="1" mode="caliber" override="replace">
 			<caliber_text x="0" y="0" width="32.704" height="25.65">
-				<text font="hd_title_18" align="r" vert_align="c" color="hd_accent">
+				<text font="hd_title_18" align="r" vert_align="c" color="hd_text">
 					<shadows style="hd_weapon_shadow"/>
 				</text>
 			</caliber_text>
 			<caliber_icon x="36.594" y="6.84" width="8.978" height="11.97" stretch="1">
 				<shadows style="hd_weapon_shadow"/>
 			</caliber_icon>
-			<no_ammo_color color="hd_negative"/>
+			<no_ammo_color color="hd_muted"/>
 		</static_wpn_icon>
 
 		<contextual_display show_speed="4" hide_speed="3" hide_delay="2.5" health_threshold="0.002" idle_alpha="0.35" override="add"/>
