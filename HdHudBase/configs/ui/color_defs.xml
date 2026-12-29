@@ -5,6 +5,9 @@
 	<color name="hd_text" r="232" g="236" b="238"/>
 	<color name="hd_secondary" r="181" g="190" b="196"/>
 	<color name="hd_muted" r="146" g="157" b="165"/>
+	<color name="hd_health" r="185" g="78" b="72"/>
+	<color name="hd_stamina" r="67" g="137" b="155"/>
+	<color name="hd_bar_empty" r="36" g="41" b="45"/>
 	<color name="hd_empty" r="146" g="157" b="165" a="160"/>
 	<color name="hd_disabled" r="82" g="88" b="94"/>
 	<color name="hd_ink" r="28" g="31" b="34"/>

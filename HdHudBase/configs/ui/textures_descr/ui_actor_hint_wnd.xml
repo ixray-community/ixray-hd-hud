@@ -40,6 +40,7 @@
 		<texture id="ui_inGame_vignette_noise" x="778" y="226" width="190" height="190" />
 
 		<texture id="ui_inGame2_Patroni_HUD_main_window" x="792" y="22" width="187" height="89" />
+		<texture id="ui_hd_hud_vitals" x="800" y="58" width="14" height="44" />
 		<texture id="ui_inGame2_Patroni_HUD_red_bar" x="791" y="133" width="143" height="15" />
 		<texture id="ui_inGame2_Patroni_HUD_blue_bar" x="791" y="133" width="143" height="15" />
 

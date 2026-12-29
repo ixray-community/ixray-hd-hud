@@ -205,26 +205,39 @@
 			</gadget_text>
 		</static_weapon>
 
-		<progress_bar_health_trail x="908.775" y="712.566" width="96.766" height="17.338" stretch="1" horz="1" min="0" max="1" pos="1" delay="0.6" speed="0.5" override="add">
+		<static_health x="892.873" y="711.139" width="9.474" height="39.733" stretch="1" override="add">
+			<texture>ui_hd_hud_vitals</texture>
+			<svg color="hd_secondary">ui_hd_hud_vitals.svg</svg>
+		</static_health>
+
+		<progress_bar_health_trail x="15.902" y="1.427" width="96.766" height="17.338" stretch="1" horz="1" min="0" max="1" pos="1" delay="0.6" speed="0.5" override="add">
 			<progress stretch="1">
-				<texture r="242" g="244" b="245" a="140">ui_inGame2_Patroni_HUD_red_bar</texture>
+				<texture r="244" g="245" b="242" a="140">ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
+			<background stretch="1">
+				<texture color="hd_bar_empty">ui_inGame2_Patroni_HUD_red_bar</texture>
+			</background>
 		</progress_bar_health_trail>
 
-		<progress_bar_health x="908.775" y="712.566" width="96.766" height="17.338" stretch="1" horz="1" min="0" max="1" pos="1" steps="32" override="replace">
+		<progress_bar_health x="15.902" y="1.427" width="96.766" height="17.338" stretch="1" horz="1" min="0" max="1" pos="1" steps="32" override="replace">
 			<progress stretch="1">
 				<texture>ui_inGame2_Patroni_HUD_red_bar</texture>
 			</progress>
-			<min_color r="148" g="43" b="45" a="255"/>
-			<max_color r="148" g="43" b="45" a="255"/>
+			<min_color color="hd_negative"/>
+			<middle_color color="hd_health"/>
+			<max_color color="hd_health"/>
 		</progress_bar_health>
 
 		<progress_bar_stamina x="908.775" y="735.521" width="96.766" height="13.545" stretch="1" horz="1" min="0" max="1" pos="1" steps="32" hide_when_full="0" override="replace">
 			<progress stretch="1">
 				<texture>ui_inGame2_Patroni_HUD_blue_bar</texture>
 			</progress>
-			<min_color r="21" g="111" b="146" a="255"/>
-			<max_color r="21" g="111" b="146" a="255"/>
+			<background stretch="1">
+				<texture color="hd_bar_empty">ui_inGame2_Patroni_HUD_blue_bar</texture>
+			</background>
+			<min_color color="hd_accent"/>
+			<middle_color color="hd_stamina"/>
+			<max_color color="hd_stamina"/>
 		</progress_bar_stamina>
 
 		<static_cur_ammo override="remove"/>
