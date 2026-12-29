@@ -42,11 +42,11 @@
 		<map_hint_item x="0" y="0" width="300" height="200">
 			<texture>ui_icons_PDA_tooltips</texture>
 			<simple_text x="8" y="12" width="185" height="192" complex_mode="1">
-				<text  align="l" font="hd_text_16"/>
+				<text  align="l" font="hd_text_16" color="hd_text"/>
 			</simple_text>
 			<t_icon x="8" y="15" width="62" height="35"/>
 			<t_caption x="80" y="12" width="190" height="18" complex_mode="1">
-				<text align="l" font="hd_text_16"/>
+				<text align="l" font="hd_text_16" color="hd_title"/>
 			</t_caption>
 			<t_time x="80" y="38" width="190" height="18">
 				<text align="l" font="hd_text_16" color="hd_secondary"/>
@@ -55,7 +55,7 @@
 				<text align="l" font="hd_text_16" color="hd_secondary"/>
 			</t_time_rem>
 			<t_hint_text x="8" y="75" width="275" height="18" complex_mode="1">
-				<text  align="l" font="hd_text_16"/>
+				<text  align="l" font="hd_text_16" color="hd_text"/>
 			</t_hint_text>
 		</map_hint_item>
 		<zoom_scale x="-52" y="230" width="70" height="150" inertion="0.85" label_format="x%.1f"
@@ -226,7 +226,7 @@
 			<read   r="120" g="128" b="136"/>
 			<st_story x="4" y="9.5" width="16" height="17" stretch="1"/>
 			<name x="26" y="9" width="290" height="18">
-				<text align="l" vert_align="c" font="hd_text_16" complex_mode="1"/>
+				<text align="l" vert_align="c" font="hd_text_16" complex_mode="1" color="hd_text"/>
 			</name>
 			<btn_focus x="324" y="11" width="14" height="14" hint="ui_task_btn_focus_center" stretch="1">
 				<sound_t>device\pda\pda_focus</sound_t>
@@ -278,7 +278,7 @@
 				<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_main_task</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_main_task</text>
 			</text_static>
 		</item>
 
@@ -288,7 +288,7 @@
 				<texture>ui_inGame2_PDA_icon_NewQuest_white<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_side_task</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_side_task</text>
 			</text_static>
 		</item>
 
@@ -298,7 +298,7 @@
 				<texture>ui_inGame2_PDA_icon_secret<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_stashes</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_stashes</text>
 			</text_static>
 		</item>
 
@@ -308,7 +308,7 @@
 				<texture>ui_inGame2_PDA_personal_spot<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_personal_spots</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_personal_spots</text>
 			</text_static>
 		</item>
 
@@ -317,7 +317,7 @@
 				<texture r="240" g="248" b="255">ui_inGame2_PDA_icon_location_2<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_locations</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_locations</text>
 			</text_static>
 		</item>
 
@@ -327,7 +327,7 @@
 				<texture>ui_inGame2_PDA_icon_Place_to_rest<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_rest</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_rest</text>
 			</text_static>
 		</item>
 
@@ -337,7 +337,7 @@
 				<texture>ui_inGame2_PDA_icon_Actor_Box<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_actor_box</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_actor_box</text>
 			</text_static>
 		</item>
 
@@ -347,7 +347,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_Trader<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_trader</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_trader</text>
 			</text_static>
 		</item>
 
@@ -357,7 +357,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_guide<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_guide</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_guide</text>
 			</text_static>
 		</item>
 
@@ -367,7 +367,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_machanik<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_mechanic</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_mechanic</text>
 			</text_static>
 		</item>
 
@@ -377,7 +377,7 @@
 				<texture>ui_inGame2_PDA_icon_Stalker_Medic<shadows thickness="0.5" r="0" g="0" b="0" a="100" /></texture>
 			</image>
 			<text_static x="38" y="11" width="210" height="16" complex_mode="1">
-				<text align="l" vert_align="t" font="hd_text_16" r="242" g="244" b="245" a="200">pda_legend_medic</text>
+				<text align="l" vert_align="t" font="hd_text_16" color="hd_text">pda_legend_medic</text>
 			</text_static>
 		</item>
 	</legend_list>
