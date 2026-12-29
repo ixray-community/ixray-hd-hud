@@ -4,43 +4,43 @@
 		<text>СОСТОЯНИЕ</text>
 	</string>
 	<string id="st_hd_actor_state_header_status_hint">
-		<text>%c[255,222,226,228]Состояние\n%c[255,166,175,183]То, что происходит с вашим организмом прямо сейчас.</text>
+		<text>%c[hd_text]Состояние\n%c[hd_secondary]То, что происходит с вашим организмом прямо сейчас.</text>
 	</string>
 	<string id="st_hd_actor_state_header_protection">
 		<text>ЗАЩИТА</text>
 	</string>
 	<string id="st_hd_actor_state_header_protection_hint">
-		<text>%c[255,222,226,228]Защита\n%c[255,166,175,183]Суммарный эффект надетого снаряжения и артефактов. Чем выше, тем лучше.</text>
+		<text>%c[hd_text]Защита\n%c[hd_secondary]Суммарный эффект надетого снаряжения и артефактов. Чем выше, тем лучше.</text>
 	</string>
 	<string id="st_hd_actor_state_health">
 		<text>Здоровье</text>
 	</string>
 	<string id="st_hd_actor_state_health_hint">
-		<text>%c[255,222,226,228]Здоровье\n%c[255,166,175,183]При 0% наступает смерть. Восстанавливается аптечками.</text>
+		<text>%c[hd_text]Здоровье\n%c[hd_secondary]При 0% наступает смерть. Восстанавливается аптечками.</text>
 	</string>
 	<string id="st_hd_actor_state_radiation">
 		<text>Облучение</text>
 	</string>
 	<string id="st_hd_actor_state_radiation_hint">
-		<text>%c[255,222,226,228]Накопленное облучение\n%c[255,166,175,183]Чем меньше, тем лучше. Отнимает здоровье. Выводится антирадиационными средствами.</text>
+		<text>%c[hd_text]Накопленное облучение\n%c[hd_secondary]Чем меньше, тем лучше. Отнимает здоровье. Выводится антирадиационными средствами.</text>
 	</string>
 	<string id="st_hd_actor_state_hunger">
 		<text>Голод</text>
 	</string>
 	<string id="st_hd_actor_state_hunger_hint">
-		<text>%c[255,222,226,228]Голод\n%c[255,166,175,183]100% означает, что вы сыты. Чем ниже значение, тем сильнее голод.</text>
+		<text>%c[hd_text]Голод\n%c[hd_secondary]100% означает, что вы сыты. Чем ниже значение, тем сильнее голод.</text>
 	</string>
 	<string id="st_hd_actor_state_sleep">
 		<text>Сонливость</text>
 	</string>
 	<string id="st_hd_actor_state_sleep_hint">
-		<text>%c[255,222,226,228]Сонливость\n%c[255,166,175,183]100% означает, что вы бодры. Чем ниже значение, тем сильнее хочется спать.</text>
+		<text>%c[hd_text]Сонливость\n%c[hd_secondary]100% означает, что вы бодры. Чем ниже значение, тем сильнее хочется спать.</text>
 	</string>
 	<string id="st_hd_actor_state_thirst">
 		<text>Жажда</text>
 	</string>
 	<string id="st_hd_actor_state_thirst_hint">
-		<text>%c[255,222,226,228]Жажда\n%c[255,166,175,183]100% - жажды нет. Чем ниже значение, тем сильнее нужно пить.</text>
+		<text>%c[hd_text]Жажда\n%c[hd_secondary]100% - жажды нет. Чем ниже значение, тем сильнее нужно пить.</text>
 	</string>
 	<string id="st_hd_actor_state_intoxication">
 		<text>Интоксикация</text>
@@ -49,48 +49,48 @@
 		<text>Броня</text>
 	</string>
 	<string id="st_hd_actor_state_fire_wound_hint">
-		<text>%c[255,222,226,228]Броня\n%c[255,166,175,183]Защита от пуль. Зависит от костюма, шлема, их износа и артефактов.</text>
+		<text>%c[hd_text]Броня\n%c[hd_secondary]Защита от пуль. Зависит от костюма, шлема, их износа и артефактов.</text>
 	</string>
 	<string id="st_hd_actor_state_wound">
 		<text>Ранения</text>
 	</string>
 	<string id="st_hd_actor_state_wound_hint">
-		<text>%c[255,222,226,228]Защита от ранений\n%c[255,166,175,183]Снижает урон от когтей и клыков мутантов.</text>
+		<text>%c[hd_text]Защита от ранений\n%c[hd_secondary]Снижает урон от когтей и клыков мутантов.</text>
 	</string>
 	<string id="st_hd_actor_state_radia">
 		<text>Радиация</text>
 	</string>
 	<string id="st_hd_actor_state_radia_hint">
-		<text>%c[255,222,226,228]Радиозащита\n%c[255,166,175,183]Замедляет набор облучения. Учитывает снаряжение, артефакты и препараты.</text>
+		<text>%c[hd_text]Радиозащита\n%c[hd_secondary]Замедляет набор облучения. Учитывает снаряжение, артефакты и препараты.</text>
 	</string>
 	<string id="st_hd_actor_state_acid">
 		<text>Химия</text>
 	</string>
 	<string id="st_hd_actor_state_acid_hint">
-		<text>%c[255,222,226,228]Химзащита\n%c[255,166,175,183]Снижает урон от химических аномалий. Учитывает снаряжение, артефакты и препараты.</text>
+		<text>%c[hd_text]Химзащита\n%c[hd_secondary]Снижает урон от химических аномалий. Учитывает снаряжение, артефакты и препараты.</text>
 	</string>
 	<string id="st_hd_actor_state_fire">
 		<text>Огонь</text>
 	</string>
 	<string id="st_hd_actor_state_fire_hint">
-		<text>%c[255,222,226,228]Термозащита\n%c[255,166,175,183]Снижает урон от огня и термических аномалий.</text>
+		<text>%c[hd_text]Термозащита\n%c[hd_secondary]Снижает урон от огня и термических аномалий.</text>
 	</string>
 	<string id="st_hd_actor_state_shock">
 		<text>Электричество</text>
 	</string>
 	<string id="st_hd_actor_state_shock_hint">
-		<text>%c[255,222,226,228]Электрозащита\n%c[255,166,175,183]Снижает урон от электрических аномалий.</text>
+		<text>%c[hd_text]Электрозащита\n%c[hd_secondary]Снижает урон от электрических аномалий.</text>
 	</string>
 	<string id="st_hd_actor_state_psi">
 		<text>Пси</text>
 	</string>
 	<string id="st_hd_actor_state_psi_hint">
-		<text>%c[255,222,226,228]Пси-защита\n%c[255,166,175,183]Снижает пси-урон. Учитывает снаряжение, артефакты и препараты.</text>
+		<text>%c[hd_text]Пси-защита\n%c[hd_secondary]Снижает пси-урон. Учитывает снаряжение, артефакты и препараты.</text>
 	</string>
 	<string id="st_hd_actor_state_power">
 		<text>Восст. сил</text>
 	</string>
 	<string id="st_hd_actor_state_power_hint">
-		<text>%c[255,222,226,228]Восстановление сил\n%c[255,166,175,183]Насколько быстро возвращается выносливость. Зависит от снаряжения, артефактов и сытости.</text>
+		<text>%c[hd_text]Восстановление сил\n%c[hd_secondary]Насколько быстро возвращается выносливость. Зависит от снаряжения, артефактов и сытости.</text>
 	</string>
 </string_table>

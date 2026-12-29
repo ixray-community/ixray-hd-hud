@@ -1,38 +1,36 @@
 <w>
 	<actor_state_info>
-		<state_list override="replace" x="0" y="0" width="154" height="274" sp_align="top" spacing="0"
+		<state_list override="replace" x="4" y="0" width="144" height="274" sp_align="top" spacing="0"
 			row_height="18"
 			icon_size="12,16"
-			icon_color="147,154,159,255"
-			caption_color="170,170,170,255"
-			value_color="235,235,235,255"
+			icon_color="hd_muted"
+			caption_color="hd_secondary"
+			value_color="hd_text"
 			value_format="%d%%"
 			value_magnitude="100"
 			font="hd_text_16"
 			layout="icon,caption,value"
 			value_align="right"
 			caption_align="left"
-			icon_x="6"
-			caption_x="24"
-			value_x="108">
+			pad="6" value_width="32">
 
-			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="205,205,205,255" caption_x="6"
+			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="hd_accent"
 				caption="st_hd_actor_state_header_status" hint_text="st_hd_actor_state_header_status_hint"/>
-			<separator height="3" color="0,0,0,0"/>
+			<separator height="4" color="0,0,0,0"/>
 			<item type="health" caption="st_hd_actor_state_health" hint_text="st_hd_actor_state_health_hint"
-				icon="ui_hd_actor_state_health" icon_color="84,166,213,255"/>
+				icon="ui_hd_actor_state_health"/>
 			<item type="radiation" caption="st_hd_actor_state_radiation" hint_text="st_hd_actor_state_radiation_hint"
-				icon="ui_hd_actor_state_radiation" icon_color="214,160,70,255"/>
+				icon="ui_hd_actor_state_radiation"/>
 			<item type="thirst" caption="st_hd_actor_state_thirst" hint_text="st_hd_actor_state_thirst_hint"
-				icon="ui_hd_actor_state_thirst" icon_color="84,166,213,255"/>
+				icon="ui_hd_actor_state_thirst"/>
 			<item type="intoxication" caption="st_hd_actor_state_intoxication" hint_text="st_ui_intoxication_sensor"
-				icon="ui_hd_actor_state_intoxication" icon_color="214,160,70,255"/>
+				icon="ui_hd_actor_state_intoxication"/>
 
-			<separator height="5" color="0,0,0,0"/>
+			<separator height="4" color="0,0,0,0"/>
 
-			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="205,205,205,255" caption_x="6"
+			<item type="header" layout="caption" row_height="17" font="hd_title_16" caption_color="hd_accent"
 				caption="st_hd_actor_state_header_protection" hint_text="st_hd_actor_state_header_protection_hint"/>
-			<separator height="3" color="0,0,0,0"/>
+			<separator height="4" color="0,0,0,0"/>
 			<item type="fire_wound" caption="st_hd_actor_state_fire_wound" hint_text="st_hd_actor_state_fire_wound_hint"
 				icon="ui_hd_actor_state_fire_wound"/>
 			<item type="wound" caption="st_hd_actor_state_wound" hint_text="st_hd_actor_state_wound_hint"
