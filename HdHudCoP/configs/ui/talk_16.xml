@@ -28,9 +28,9 @@
 	<text font="hd_title_24" align="c">ui_st_trade</text>
 	<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
-			<h color="hd_sand"/>
+			<h color="hd_accent"/>
 	</text_color>
 	</button>
 
@@ -40,36 +40,36 @@
 	<question_item x="0" y="0" width="334" height="20" min_height="13">
 
 	<num_text x="0" y="2" width="8" height="20">
-		<text font="hd_text_16" color="hd_secondary"/>
+		<text font="hd_text_16" color="hd_muted"/>
 	</num_text>
 
 	<content_text x="12" y="2" width="308" height="20" offset="2">
-		<text font="hd_text_18" color="hd_secondary" align="l" complex_mode="1"/>
+		<text font="hd_text_18" color="hd_text" align="l" complex_mode="1"/>
 		<text_color>
-		<t color="hd_info"/>
-		<e color="hd_secondary"/>
-		<h color="hd_text"/>
+		<t color="hd_title"/>
+		<e color="hd_text"/>
+		<h color="hd_accent"/>
 		</text_color>
 	</content_text>
 	</question_item>
 
 	<other_answer_item x="0" y="0" width="334" height="0" min_height="13" bottom_footer="5">
 	<name_caption x="0" y="2" width="320" height="10">
-		<text font="hd_title_20" color="hd_text" complex_mode="0"/>
+		<text font="hd_title_20" color="hd_accent" complex_mode="0"/>
 	</name_caption>
 
 	<content_text x="14" y="22" width="306" height="10" complex_mode="1">
-		<text font="hd_text_18" color="hd_secondary"/>
+		<text font="hd_text_18" color="hd_text"/>
 	</content_text>
 	</other_answer_item>
 
 	<actor_answer_item x="0" y="0" width="334" height="0" min_height="13" bottom_footer="10">
 	<name_caption x="0" y="2" width="320" height="10">
-		<text font="hd_title_20" color="hd_text" complex_mode="0"/>
+		<text font="hd_title_20" color="hd_title" complex_mode="0"/>
 	</name_caption>
 
 	<content_text x="14" y="22" width="306" height="10" complex_mode="1">
-		<text font="hd_text_18" color="hd_text"/>
+		<text font="hd_text_18" color="hd_secondary"/>
 	</content_text>
 	</actor_answer_item>
 
@@ -77,7 +77,7 @@
 	<name_caption x="0" y="0" width="0" height="0"/>
 
 	<content_text x="50" y="0" width="270" height="29" complex_mode="1">
-		<text font="hd_text_18" color="hd_secondary"/>
+		<text font="hd_text_18" color="hd_accent"/>
 	</content_text>
 
 	<msg_icon x="12" y="3" width="32" height="29" stretch="1"/>
@@ -87,7 +87,7 @@
 		<name_caption x="0" y="0" width="0" height="0"/>
 
 		<content_text x="40" y="0" width="280" height="29" complex_mode="1">
-			<text font="hd_text_18" color="hd_secondary"/>
+			<text font="hd_text_18" color="hd_text"/>
 		</content_text>
 
 		<msg_icon x="16" y="3" width="0" height="0">
@@ -97,7 +97,7 @@
 	<name_caption x="0" y="0" width="0" height="0"/>
 
 	<content_text x="42" y="2" width="278" height="20" complex_mode="1">
-		<text font="hd_text_18" color="hd_secondary"/>
+		<text font="hd_text_18" color="hd_text"/>
 	</content_text>
 
 	<msg_icon x="12" y="0" width="24" height="20" stretch="1"/>
