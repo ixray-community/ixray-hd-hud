@@ -2,4 +2,4 @@ name: HdHudMaps
 platform: cop
 depends:
   - HdHudCoP
-  - ixray-paradox-an4
+  - ixray-vegetation-an4
