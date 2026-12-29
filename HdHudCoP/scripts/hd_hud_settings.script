@@ -109,7 +109,6 @@ function apply_inventory_grid(enabled)
 end
 
 function apply_status_mode(mode)
-	get_console():execute("hud_wpn_preset classic")
 	set_hud_flag("hud_contextual_status", mode == this.STATUS_CONTEXTUAL)
 end
 
