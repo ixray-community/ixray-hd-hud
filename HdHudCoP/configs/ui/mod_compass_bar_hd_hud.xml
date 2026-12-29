@@ -19,8 +19,10 @@
 			</draw>
 		</background>
 
-		<dial x="0.05" y="0" width="0.9" height="1" alignment="l" circumference_px="1421.897" heading_bias_deg="1.23">
-			<texture y="-0.10" width="1" height="0.46753">ui_RP2_compass_scale</texture>
+		<dial x="0.05" y="0" width="0.9" height="1" alignment="l">
+			<scale_texture heading_bias_deg="1.23">
+				<texture y="-0.10" width="1" height="0.46753">ui_RP2_compass_scale</texture>
+			</scale_texture>
 		</dial>
 
 		<motion>
