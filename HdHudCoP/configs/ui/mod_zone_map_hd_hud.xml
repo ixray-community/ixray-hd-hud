@@ -6,7 +6,7 @@
 			<texture>ui_inGame2_Radar_main_window</texture>
 		</background>
 
-		<clock_wnd x="0.170" y="0.125" width="36" height="20" alignment="c" override="replace">
+		<clock_wnd x="0.170" y="0.129" width="36" height="20" alignment="c" override="replace">
 			<text font="hd_text_16" color="hd_text" align="c" vert_align="c"/>
 		</clock_wnd>
 
