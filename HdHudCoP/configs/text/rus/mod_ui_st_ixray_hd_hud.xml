@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
+	<string id="ui_mm_show_minimap" override="replace">
+		<text>Показать навигацию</text>
+	</string>
 	<string id="ui_pda_log_to_end" override="replace">
 		<text>$$ACTION_PDA_LOG_SCROLL_DOWN$$ В конец</text>
 	</string>
