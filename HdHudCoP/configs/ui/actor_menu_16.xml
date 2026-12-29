@@ -694,4 +694,74 @@
 			<sound_t>interface\rp2\inv_sort_by_importance</sound_t>
 		</button>
 	</inventory_sort_order_tabs>
+
+	<gamepad_legend x="0" y="716" width="1024" height="14" spacing="8">
+		<auto_static x="0" y="0" width="22" height="14">
+			<window_name>am_use</window_name>
+			<text font="hd_text_14" vert_align="c" color="hd_secondary">ui_am_use</text>
+		</auto_static>
+		<auto_static x="0" y="0" width="22" height="14">
+			<window_name>am_actions</window_name>
+			<text font="hd_text_14" vert_align="c" color="hd_secondary">ui_am_actions</text>
+		</auto_static>
+		<auto_static x="0" y="0" width="22" height="14">
+			<window_name>am_info</window_name>
+			<text font="hd_text_14" vert_align="c" color="hd_secondary">ui_am_info</text>
+		</auto_static>
+		<auto_static x="0" y="0" width="22" height="14">
+			<window_name>am_action</window_name>
+			<text font="hd_text_14" vert_align="c" color="hd_secondary">ui_am_take_all</text>
+		</auto_static>
+		<auto_static x="0" y="0" width="22" height="14">
+			<text font="hd_text_14" vert_align="c" color="hd_secondary">ui_mm_back_gp</text>
+		</auto_static>
+	</gamepad_legend>
+
+	<ui_c_navi_inventory>
+		<wnd_selector_info wnd="HelmetList" wnd_r="BagList" wnd_b="OutfitList"/>
+		<wnd_selector_info wnd="OutfitList" wnd_r="BagList" wnd_t="HelmetList" wnd_b="BeltList"/>
+		<wnd_selector_info wnd="BeltList" wnd_r="BagList" wnd_t="OutfitList" wnd_b="QuickSlot"/>
+		<wnd_selector_info wnd="QuickSlot" wnd_r="BagList" wnd_t="BeltList" wnd_b="DetectorList"/>
+		<wnd_selector_info wnd="DetectorList" wnd_r="PistolList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="PistolList" wnd_l="DetectorList" wnd_r="BagList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="AutomaticList" wnd_r="BagList" wnd_t="DetectorList"/>
+		<wnd_selector_info wnd="BagList" wnd_l="PistolList"/>
+	</ui_c_navi_inventory>
+
+	<ui_c_navi_deadbody>
+		<wnd_selector_info wnd="HelmetList" wnd_l="DeadBodyBagList" wnd_r="BagList" wnd_b="OutfitList"/>
+		<wnd_selector_info wnd="OutfitList" wnd_l="DeadBodyBagList" wnd_r="BagList" wnd_t="HelmetList" wnd_b="BeltList"/>
+		<wnd_selector_info wnd="BeltList" wnd_l="DeadBodyBagList" wnd_r="BagList" wnd_t="OutfitList" wnd_b="QuickSlot"/>
+		<wnd_selector_info wnd="QuickSlot" wnd_l="DeadBodyBagList" wnd_r="BagList" wnd_t="BeltList" wnd_b="DetectorList"/>
+		<wnd_selector_info wnd="DetectorList" wnd_l="DeadBodyBagList" wnd_r="PistolList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="PistolList" wnd_l="DetectorList" wnd_r="BagList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="AutomaticList" wnd_l="DeadBodyBagList" wnd_r="BagList" wnd_t="DetectorList"/>
+		<wnd_selector_info wnd="BagList" wnd_l="PistolList"/>
+		<wnd_selector_info wnd="DeadBodyBagList" wnd_r="DetectorList"/>
+	</ui_c_navi_deadbody>
+
+	<ui_c_navi_trade>
+		<wnd_selector_info wnd="HelmetList" wnd_l="TradePartnerList" wnd_r="TradeActorList" wnd_b="OutfitList"/>
+		<wnd_selector_info wnd="OutfitList" wnd_l="TradePartnerList" wnd_r="TradeActorList" wnd_t="HelmetList" wnd_b="BeltList"/>
+		<wnd_selector_info wnd="BeltList" wnd_l="TradePartnerBagList" wnd_r="TradeActorBagList" wnd_t="OutfitList" wnd_b="QuickSlot"/>
+		<wnd_selector_info wnd="QuickSlot" wnd_l="TradePartnerBagList" wnd_r="TradeActorBagList" wnd_t="BeltList" wnd_b="DetectorList"/>
+		<wnd_selector_info wnd="DetectorList" wnd_l="TradePartnerBagList" wnd_r="PistolList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="PistolList" wnd_l="DetectorList" wnd_r="TradeActorBagList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="AutomaticList" wnd_l="TradePartnerBagList" wnd_r="TradeActorBagList" wnd_t="DetectorList"/>
+		<wnd_selector_info wnd="TradeActorBagList" wnd_l="PistolList" wnd_t="TradeActorList"/>
+		<wnd_selector_info wnd="TradePartnerBagList" wnd_r="DetectorList" wnd_t="TradePartnerList"/>
+		<wnd_selector_info wnd="TradePartnerList" wnd_r="OutfitList" wnd_b="TradePartnerBagList"/>
+		<wnd_selector_info wnd="TradeActorList" wnd_l="OutfitList" wnd_b="TradeActorBagList"/>
+	</ui_c_navi_trade>
+
+	<ui_c_navi_upgrade>
+		<wnd_selector_info wnd="HelmetList" wnd_r="BagList" wnd_b="OutfitList"/>
+		<wnd_selector_info wnd="OutfitList" wnd_r="BagList" wnd_t="HelmetList" wnd_b="BeltList"/>
+		<wnd_selector_info wnd="BeltList" wnd_r="BagList" wnd_t="OutfitList" wnd_b="QuickSlot"/>
+		<wnd_selector_info wnd="QuickSlot" wnd_r="BagList" wnd_t="BeltList" wnd_b="DetectorList"/>
+		<wnd_selector_info wnd="DetectorList" wnd_r="PistolList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="PistolList" wnd_l="DetectorList" wnd_r="BagList" wnd_t="QuickSlot" wnd_b="AutomaticList"/>
+		<wnd_selector_info wnd="AutomaticList" wnd_r="BagList" wnd_t="DetectorList"/>
+		<wnd_selector_info wnd="BagList" wnd_l="PistolList"/>
+	</ui_c_navi_upgrade>
 </w>
