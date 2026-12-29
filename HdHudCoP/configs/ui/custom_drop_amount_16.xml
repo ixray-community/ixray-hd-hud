@@ -61,7 +61,7 @@
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>
@@ -73,7 +73,7 @@
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>
@@ -85,7 +85,7 @@
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>
@@ -97,7 +97,7 @@
 		<texture>ui_drop_amount_btn_common</texture>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>

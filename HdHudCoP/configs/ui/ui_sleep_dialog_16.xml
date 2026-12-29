@@ -70,7 +70,7 @@
 		<texture_d>ui_inGame2_big_inventory_button_d</texture_d>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>
@@ -85,7 +85,7 @@
 		<texture_d>ui_inGame2_big_inventory_button_d</texture_d>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>
@@ -100,7 +100,7 @@
 		<texture_d>ui_inGame2_big_inventory_button_d</texture_d>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>

@@ -12,7 +12,7 @@
 
 	<actor_ch_info x="668" y="0" width="270" height="135">
 	<name_static x="8" y="08" width="116" height="16">
-		<text align="l" font="hd_title_30"/>
+		<text align="l" font="hd_title_30" color="hd_title"/>
 	</name_static>
 	<community_static x="8" y="36" width="116" height="14">
 		<text align="l" font="hd_text_16" color="hd_secondary"/>
@@ -30,7 +30,7 @@
 
 	<partner_ch_info x="3" y="0" width="270" height="135">
 	<name_static x="8" y="08" width="116" height="16">
-		<text align="l" font="hd_title_30"/>
+		<text align="l" font="hd_title_30" color="hd_title"/>
 	</name_static>
 	<community_static x="8" y="36" width="116" height="14">
 		<text align="l" font="hd_text_16" color="hd_secondary"/>
@@ -47,11 +47,11 @@
 	</partner_ch_info>
 
 	<actor_money_static x="710" y="106" width="67" height="20">
-	<text align="r" font="hd_title_30"/>
+	<text align="r" font="hd_title_30" color="hd_title"/>
 	</actor_money_static>
 
 	<partner_money_static x="5" y="106" width="67" height="20">
-	<text align="r" font="hd_title_30"/>
+	<text align="r" font="hd_title_30" color="hd_title"/>
 	</partner_money_static>
 
 	<inventory_slot_wnd>
@@ -159,7 +159,7 @@
 		<text align="l" font="hd_title_24" color="hd_muted">ui_total_weight</text>
 	</actor_weight_caption>
 	<actor_weight x="898" y="732" width="38" height="14">
-		<text align="l" font="hd_title_24"/>
+		<text align="l" font="hd_title_24" color="hd_text"/>
 	</actor_weight>
 	<actor_weight_max x="940" y="732" width="71" height="14">
 		<text align="l" font="hd_title_24" color="hd_muted"/>
@@ -169,7 +169,7 @@
 		<text align="r" font="hd_title_24" color="hd_muted">ui_total_weight</text>
 	</partner_weight_caption>
 	<partner_weight x="335" y="732" width="38" height="14">
-	<text align="l" font="hd_title_24"/>
+	<text align="l" font="hd_title_24" color="hd_text"/>
 	</partner_weight>
 
 	<left_delimiter_frl  x="-5" y="326" width="280" height="39" stretch="1">
@@ -256,7 +256,7 @@
 		<text font="hd_title_30" align="c">ui_st_take_all</text>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>
@@ -268,7 +268,7 @@
 		<text font="hd_title_30" align="c">ui_st_put_all</text>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>
@@ -280,7 +280,7 @@
 		<text font="hd_title_30" align="c">ui_inv_exit</text>
 		<text_color>
 			<e color="hd_text"/>
-			<t color="hd_accent"/>
+			<t color="hd_title"/>
 			<d color="hd_muted"/>
 			<h color="hd_sand"/>
 		</text_color>

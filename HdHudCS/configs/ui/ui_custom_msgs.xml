@@ -30,7 +30,7 @@
 				<text align="c" font="hd_title_36"  color="hd_sand"/>
 		</main_task>
 	<secondary_task  x="200" y="180" width="600" height="60" complex_mode="1">
-	<text align="c" font="hd_title_36"  r="222" g="196" b="150" a="200"/>
+	<text align="c" font="hd_title_36" color="hd_accent"/>
 	</secondary_task>
 
 	<cs_psy_danger  x="200" y="10" width="600" height="50" complex_mode="1">
@@ -73,7 +73,7 @@
 	</cs_arena_kills>
 
 	<hud_message x="310" y="50" width="400" height="60" on_top="1" light_anim="" la_cyclic="0" la_texture="1" la_alpha="1" stretch="1">
-		<text font="hd_title_24" r="240" g="217" b="182" a="255" color="hd_accent" align="c"/>
+		<text font="hd_title_24" color="hd_accent" align="c"/>
 	</hud_message>
 
 	<game_saved  x="100" y="680" width="800" height="30">

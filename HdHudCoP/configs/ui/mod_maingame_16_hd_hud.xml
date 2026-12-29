@@ -149,12 +149,16 @@
 		<counter x="14.8" y="19" width="16.8" height="17" stretch="1" low="1">
 			<window_name>counter</window_name>
 			<texture a="200">ui_hd_hud_quick_slot_counter</texture>
-			<text y="1" font="hd_text_16" color="hd_title" align="c" vert_align="c"/>
+			<text y="1" font="hd_text_16" color="hd_text" align="c" vert_align="c">
+				<shadows style="hd_text_shadow"/>
+			</text>
 			<low_color color="hd_warning"/>
 		</counter>
 		<key x="0" y="0" width="12.8" height="12.8" stretch="1" first="1">
 			<texture a="200">ui_hd_hud_quick_slot_counter</texture>
-			<text y="1" font="hd_text_16" r="222" g="226" b="228" a="140" align="c" vert_align="c"/>
+			<text y="1" font="hd_text_16" color="hd_secondary" align="c" vert_align="c">
+				<shadows style="hd_text_shadow"/>
+			</text>
 		</key>
 		<use_fx time="0.18" offset_y="-3">
 			<color color="hd_title"/>
@@ -165,16 +169,16 @@
 	</quick_slots>
 
 	<quick_slot0_text x="-89200" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_1</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_secondary">quick_use_str_1</text>
 	</quick_slot0_text>
 	<quick_slot1_text x="-926000" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_2</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_secondary">quick_use_str_2</text>
 	</quick_slot1_text>
 	<quick_slot2_text x="-96100" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_3</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_secondary">quick_use_str_3</text>
 	</quick_slot2_text>
 	<quick_slot3_text x="-99600" y="644" width="17" height="13" override="replace">
-		<text align="c" vert_align="c" font="hd_text_16" color="hd_text">quick_use_str_4</text>
+		<text align="c" vert_align="c" font="hd_text_16" color="hd_secondary">quick_use_str_4</text>
 	</quick_slot3_text>
 
 	<hud_states x="0" y="0" width="1024" height="768" stretch="1">

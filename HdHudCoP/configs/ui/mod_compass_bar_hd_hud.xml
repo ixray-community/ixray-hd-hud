@@ -21,7 +21,7 @@
 
 		<dial x="0.05" y="0" width="0.9" height="1" alignment="l">
 			<scale_texture heading_bias_deg="1.23">
-				<texture y="-0.10" width="1" height="0.46753">ui_RP2_compass_scale</texture>
+				<texture color="hd_secondary" y="-0.10" width="1" height="0.46753">ui_RP2_compass_scale</texture>
 			</scale_texture>
 		</dial>
 
@@ -53,8 +53,8 @@
 				</draw>
 			</marker>
 			<distance_text show="true" x="-32.6875" y="-14.5" width="80" height="13" text_format="%.1fm" align="c" vert_align="c">
-				<text align="c" font="hd_compass_rubik_13" r="255" g="245" b="211" vert_align="c">
-					<shadows thickness="0.5" r="0" g="0" b="0" a="100"/>
+				<text align="c" font="hd_compass_rubik_13" color="hd_accent" vert_align="c">
+					<shadows style="hd_text_shadow"/>
 				</text>
 			</distance_text>
 		</active_target>

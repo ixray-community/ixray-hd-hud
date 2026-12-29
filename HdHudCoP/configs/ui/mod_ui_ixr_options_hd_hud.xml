@@ -2,16 +2,16 @@
 	<ixr_product_sans_16_l x="0" y="0" width="1" height="1" stretch="1" override="replace">
 		<text align="l" complex_mode="1" font="hd_narrow_18"> </text>
 		<text_color>
-			<e r="242" g="244" b="245" a="150"/>
-			<h r="222" g="196" b="150" a="220"/>
+			<e color="hd_secondary"/>
+			<h color="hd_accent"/>
 		</text_color>
 	</ixr_product_sans_16_l>
 
 	<ixr_product_sans_12_l x="0" y="0" width="1" height="1" stretch="1" override="replace">
 		<text align="l" complex_mode="1" font="hd_narrow_18"> </text>
 		<text_color>
-			<e r="242" g="244" b="245" a="150"/>
-			<h r="222" g="196" b="150" a="220"/>
+			<e color="hd_secondary"/>
+			<h color="hd_accent"/>
 		</text_color>
 	</ixr_product_sans_12_l>
 
@@ -26,8 +26,8 @@
 	<text_box_middle x="0" y="0" width="1" height="1" stretch="1" override="replace">
 		<text x="3" vert_align="c" horiz_align="c" align="c" complex_mode="1" font="hd_narrow_18"> </text>
 		<text_color>
-			<e r="242" g="244" b="245" a="150"/>
-			<h r="222" g="196" b="150" a="220"/>
+			<e color="hd_secondary"/>
+			<h color="hd_accent"/>
 		</text_color>
 	</text_box_middle>
 </w>
