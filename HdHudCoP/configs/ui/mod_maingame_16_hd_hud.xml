@@ -201,7 +201,9 @@
 		<static_weapon x="891.735" y="679.485" width="119.7" height="25.65" override="add">
 			<text font="hd_title_18" r="255" g="255" b="255" a="0"/>
 			<gadget_text x="3.42" y="0" width="112.86" height="25.65">
-				<text font="hd_title_18" align="c" vert_align="c" color="hd_text"/>
+				<text font="hd_title_18" align="c" vert_align="c" color="hd_text">
+					<shadows style="hd_weapon_shadow"/>
+				</text>
 			</gadget_text>
 		</static_weapon>
 
@@ -244,15 +246,21 @@
 		<static_fmj_ammo override="remove"/>
 		<static_ap_ammo override="remove"/>
 		<static_fire_mode x="896.01" y="684.615" width="11.543" height="15.39" stretch="1" mode="icon" override="replace">
-			<text font="hd_title_18" align="c" vert_align="c" color="hd_text"/>
+			<texture color="hd_secondary"/>
+			<text font="hd_title_18" align="c" vert_align="c" color="hd_secondary"/>
+			<shadows style="hd_weapon_shadow"/>
 		</static_fire_mode>
 
-		<static_ammo_adaptive x="907.98" y="679.485" width="52.155" height="25.65" separator="/" low="0.25" empty="0" blink="3" mags_suffix="st_hud_mags" override="add">
+		<static_ammo_adaptive x="907.98" y="679.485" width="52.155" height="25.65" separator="%c[hd_muted]/%c[default]" low="0.25" empty="0" blink="3" mags_suffix="st_hud_mags" override="add">
 			<clip_text x="0" y="0" width="22.23" height="25.65">
-				<text complex_mode="0" font="hd_title_36" r="255" g="255" b="255" a="255" align="r" vert_align="c"/>
+				<text complex_mode="0" font="hd_title_36" color="hd_title" align="r" vert_align="c">
+					<shadows style="hd_weapon_shadow"/>
+				</text>
 			</clip_text>
-			<total_text x="24.368" y="0" width="27.788" height="25.65">
-				<text complex_mode="0" font="hd_title_18" r="255" g="255" b="255" a="128" align="l" vert_align="c"/>
+			<total_text x="24.368" y="0" width="42" height="25.65">
+				<text complex_mode="1" font="hd_title_18" color="hd_secondary" align="l" vert_align="c">
+					<shadows style="hd_weapon_shadow"/>
+				</text>
 			</total_text>
 			<anim on_shot="punch" on_reload="roll" punch_time="0.12" punch_y="-2" roll_time="0.3">
 				<punch_color color="hd_title"/>
@@ -263,9 +271,13 @@
 
 		<static_wpn_icon x="69.255" y="0" width="45.315" height="25.65" stretch="1" mode="caliber" override="replace">
 			<caliber_text x="0" y="0" width="32.704" height="25.65">
-				<text font="hd_title_18" align="r" vert_align="c" r="255" g="255" b="255" a="128"/>
+				<text font="hd_title_18" align="r" vert_align="c" color="hd_accent">
+					<shadows style="hd_weapon_shadow"/>
+				</text>
 			</caliber_text>
-			<caliber_icon x="36.594" y="6.84" width="8.978" height="11.97" stretch="1"/>
+			<caliber_icon x="36.594" y="6.84" width="8.978" height="11.97" stretch="1">
+				<shadows style="hd_weapon_shadow"/>
+			</caliber_icon>
 			<no_ammo_color color="hd_negative"/>
 		</static_wpn_icon>
 

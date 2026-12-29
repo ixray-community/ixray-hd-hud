@@ -1,6 +1,7 @@
 <colors>
 	<shadow name="hd_drop_soft" dy="1.2" thickness="0" r="0" g="0" b="0" a="80"/>
 	<shadow name="hd_text_shadow" dy="0.7" thickness="0.25" r="0" g="0" b="0" a="178"/>
+	<shadow name="hd_weapon_shadow" dy="0.75" thickness="0.45" r="0" g="0" b="0" a="208"/>
 	<color name="hd_title" r="244" g="245" b="242"/>
 	<color name="hd_text" r="232" g="236" b="238"/>
 	<color name="hd_secondary" r="181" g="190" b="196"/>
