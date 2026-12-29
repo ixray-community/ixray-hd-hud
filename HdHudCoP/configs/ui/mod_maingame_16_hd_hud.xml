@@ -138,7 +138,7 @@
 		</flashing_icon>
 	</flashing_icons>
 
-	<quick_slots_panel override="remove"/>
+	<quick_slots_panel empty_red_glow_counter="0" override="replace"/>
 
 	<quick_slot0 override="remove"/>
 	<quick_slot1 override="remove"/>
@@ -153,6 +153,7 @@
 				<shadows style="hd_text_shadow"/>
 			</text>
 			<low_color color="hd_warning"/>
+			<empty_color color="hd_empty"/>
 		</counter>
 		<key x="0" y="0" width="12.8" height="12.8" stretch="1" first="1">
 			<texture a="200">ui_hd_hud_quick_slot_counter</texture>
