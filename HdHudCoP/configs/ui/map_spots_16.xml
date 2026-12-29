@@ -621,8 +621,6 @@
 			<texture r="235" g="247" b="255" shader="ui_task_arcs">ui\ui_actor_wave_mask</texture>
 		</static_border>
 		<compass x="0" y="0" vert_align="center" width="21.2" height="21.2" svg="ui_RP2_Secondary_mission.svg">ui_inGame2_PDA_icon_NewQuest_white<shadows style="hd_drop_soft"/></compass>
-		<texture_below svg="ui_RP2_Secondary_mission_below.svg">secondary_task_spot_below</texture_below>
-		<texture_above svg="ui_RP2_Secondary_mission_above.svg">secondary_task_spot_above</texture_above>
 	</secondary_task_spot_mini>
 
 	<ui_storyline_task_blink ttl="15" hint="disable_hint" location_level="-1">
