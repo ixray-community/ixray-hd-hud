@@ -1,0 +1,22 @@
+<w>
+	<icon_static x="0" y="0" width="49" height="29" stretch="1"/>
+
+	<time_static x="55" y="0" width="35" height="14">
+		<text font="letterica16" color="hd_muted">
+			<shadows style="hd_text_shadow"/>
+		</text>
+	</time_static>
+
+	<caption_static x="90" y="0" width="490" height="14">
+		<text font="letterica16" color="hd_accent">
+			<shadows style="hd_text_shadow"/>
+		</text>
+	</caption_static>
+
+	<msg_static x="55" y="13" width="545" height="14" complex_mode="1">
+		<text font="letterica16" color="hd_text">
+			<shadows style="hd_text_shadow"/>
+		</text>
+	</msg_static>
+
+</w>

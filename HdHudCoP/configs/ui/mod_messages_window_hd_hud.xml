@@ -1,0 +1,9 @@
+<window>
+	<caption_colors override="add">
+		<caption id="general_new_task" color="hd_accent"/>
+		<caption id="general_complete_task" color="hd_positive"/>
+		<caption id="general_fail_task" color="hd_negative"/>
+		<caption id="general_reverse_task" color="hd_warning"/>
+		<caption id="general_update_task" color="hd_secondary"/>
+	</caption_colors>
+</window>
