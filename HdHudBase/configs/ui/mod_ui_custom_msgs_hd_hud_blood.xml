@@ -1,0 +1,5 @@
+<header>
+	<hd_hud_blood x="0" y="0" width="1024" height="768" stretch="1" override="add">
+		<texture shader="ui_hd_hud_blood">ui\ixr_options\white</texture>
+	</hd_hud_blood>
+</header>

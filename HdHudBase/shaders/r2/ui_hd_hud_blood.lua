@@ -1,0 +1,10 @@
+function normal(shader, t_base, t_second, t_detail)
+	shader:begin("null", "ui_hd_hud_blood")
+		:fog(false)
+		:zb(false, false)
+		:blend(true, blend.srcalpha, blend.invsrcalpha)
+		:aref(false, 0)
+	shader:sampler("s_base"):texture("$user$albedo"):clamp():f_linear()
+	shader:sampler("s_blue_noise"):texture("shaders\\blue_noise_3x3"):wrap():f_linear()
+	shader:sampler("s_blood_mask"):texture("ui\\hd_hud_blood"):clamp():f_trilinear()
+end

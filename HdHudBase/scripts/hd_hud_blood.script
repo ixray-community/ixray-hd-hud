@@ -1,0 +1,83 @@
+local Lifetime = 5.8
+local MaxLayers = 4
+local Expires = {}
+local NextLayer = 1
+local BeforeHit
+local ImpactSide
+local ActiveUntil = 0
+
+local function visible()
+	return is_first_person() and level.is_ui_shown() and get_console():get_integer("g_actor_fx") ~= 0
+end
+
+local function clear()
+	BeforeHit = nil
+	ActiveUntil = 0
+	NextLayer = 1
+	local hud = get_hud()
+	for i = 1, #Expires do
+		if hud then
+			hud:RemoveCustomStatic("hd_hud_blood")
+		end
+		Expires[i] = nil
+	end
+end
+
+local function finish_hit(bleeding)
+	local rise = bleeding - BeforeHit
+	BeforeHit = nil
+	if rise <= 0.002 or not visible() then
+		return
+	end
+
+	local hud = get_hud()
+	if not hud then
+		return
+	end
+
+	local now = device():time_global()
+	if Expires[NextLayer] and Expires[NextLayer] > now then
+		hud:RemoveCustomStatic("hd_hud_blood")
+	end
+
+	local layer = hud:AddCustomStatic("hd_hud_blood", false, Lifetime)
+	local stamp = math.floor(now * 0.256) % 65536
+	local strength = math.floor(255 * math.min(1, math.sqrt(rise * 5)))
+	layer:wnd():SetTextureColor(GetARGB(ImpactSide * MaxLayers + NextLayer, math.floor(stamp / 256), stamp % 256, strength))
+	ActiveUntil = now + Lifetime * 1000
+	Expires[NextLayer] = ActiveUntil
+	NextLayer = NextLayer % MaxLayers + 1
+end
+
+local function on_hit(_, actor, damage, direction, attacker, bone, kind)
+	if BeforeHit then
+		finish_hit(actor.bleeding)
+	end
+	if damage > 0 and actor:alive() and (kind == hit.fire_wound or kind == hit.wound or kind == hit.explosion
+		or kind == hit.strike or kind == hit.physic_strike) then
+		BeforeHit = actor.bleeding
+		ImpactSide = math.floor(31.5 - 31 * clamp(direction:dotproduct(device().cam_right), -1, 1))
+	end
+end
+
+local function update()
+	if BeforeHit then
+		finish_hit(db.actor.bleeding)
+	elseif ActiveUntil > 0 then
+		if device():time_global() >= ActiveUntil then
+			ActiveUntil = 0
+		elseif not visible() then
+			clear()
+		end
+	end
+end
+
+function on_game_start()
+	local renderer = get_console():get_token("renderer")
+	if (renderer == "renderer_r2" or renderer == "renderer_r4") and system_ini():r_bool("actor_state_effects", "enabled") then
+		RegisterScriptCallback("actor_on_hit_callback", on_hit)
+		RegisterScriptCallback("update", update)
+		RegisterScriptCallback("actor_on_death", clear)
+		RegisterScriptCallback("actor_on_net_destroy", clear)
+	end
+end

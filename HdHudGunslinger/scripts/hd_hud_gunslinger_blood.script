@@ -1,0 +1,36 @@
+local original_update
+
+local function update(dt)
+	original_update(dt)
+
+	local hud = get_hud()
+	if not hud then
+		return
+	end
+
+	local main = hud:GetCustomStatic("gunsl_bloodyscreen_main")
+	local tail = hud:GetCustomStatic("gunsl_bloodyscreen_end")
+	if not main and not tail then
+		return
+	end
+
+	local preserve = db.actor.health < 0.15 or level.is_actor_burned() or not is_first_person() or get_console():get_integer("g_actor_fx") == 0
+	if main then
+		main:wnd():Show(preserve)
+	end
+	if tail and (preserve or hud:GetCustomStatic("hd_hud_blood")) then
+		tail:wnd():Show(preserve)
+	end
+end
+
+function on_game_start()
+	if original_update or not gunsl_bloodscreen or not gunsl_bloodscreen.Update then
+		return
+	end
+
+	local renderer = get_console():get_token("renderer")
+	if (renderer == "renderer_r2" or renderer == "renderer_r4") and system_ini():r_bool("actor_state_effects", "enabled") then
+		original_update = gunsl_bloodscreen.Update
+		gunsl_bloodscreen.Update = update
+	end
+end

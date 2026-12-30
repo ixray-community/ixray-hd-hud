@@ -1,0 +1,12 @@
+function normal(shader, t_base, t_second, t_detail)
+	shader:begin("stub_notransform_t", "ui_hd_hud_blood")
+		:fog(false)
+		:zb(false, false)
+		:blend(true, blend.srcalpha, blend.invsrcalpha)
+		:aref(false, 0)
+	shader:dx10texture("s_base", "$user$backbuffer")
+	shader:dx10texture("s_blue_noise", "shaders\\blue_noise_3x3")
+	shader:dx10texture("s_blood_mask", "ui\\hd_hud_blood")
+	shader:dx10sampler("smp_rtlinear")
+	shader:dx10sampler("smp_linear")
+end
