@@ -1,4 +1,5 @@
-<img width="960" height="700" alt="Logo" src="https://github.com/user-attachments/assets/9ee391be-a3d8-4200-b474-a787de9ebb74" />
+<img width="960" height="397" alt="Logo" src="https://github.com/user-attachments/assets/b75f5763-33e0-4a1f-bfab-dad0cce40299" />
+
 # Renewed Perception 2 (ver. 2.0) for IX-Ray Platform
 
 [English](#overview) | [Русский](#обзор)
