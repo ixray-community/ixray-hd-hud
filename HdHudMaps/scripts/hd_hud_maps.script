@@ -1,0 +1,12 @@
+function on_game_start()
+	if not render or not render.register_texture_profile then
+		return
+	end
+
+	if not render.register_texture_profile("hd_hud_maps", "hd_hud_maps.ltx", 100) or not render.set_texture_profile("hd_hud_maps", "maps") then
+		printf("! HD HUD: cannot apply map texture profile")
+		return
+	end
+
+	render.apply_texture_profiles()
+end
