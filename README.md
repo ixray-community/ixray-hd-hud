@@ -2,7 +2,7 @@
 
 [Список изменений на русском](./CHANGELOG.md#русский) · [Full changelog in English](./CHANGELOG.md#english)
 
-<img width="2560" height="1440" alt="ss_admin_07-31-25_22-37-50_(Затон)" src="https://github.com/user-attachments/assets/d556adab-f3ca-44c1-9157-6a296020699d" />
+<img width="650" height="350" alt="Превью" src="https://github.com/user-attachments/assets/60d44920-1027-4f56-9c29-13069127f9de" />
 
 ## Overview
 
