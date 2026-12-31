@@ -1,0 +1,5 @@
+<window override_target="motion_icon_16.xml">
+	<background x="180" y="637" width="94" height="125" stretch="1" override="replace" override_at="0">
+		<texture>ui_hud_stamina_full</texture>
+	</background>
+</window>

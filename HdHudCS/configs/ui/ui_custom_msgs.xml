@@ -1,7 +1,7 @@
 <header>
 
 		<hud_timer  x="869" y="0" width="155" height="66">
-				<text x="-15" y="23it" font="hd_title_36" color="hd_accent" align="r"/>
+				<text x="-15" y="23" font="hd_title_36" color="hd_accent" align="r"/>
 				<texture>ui_hud_timer_games</texture>
 		</hud_timer>
 
@@ -150,7 +150,7 @@
 		</cs_strelok_health>
 
 	<crow_timer  x="869" y="0" width="155" height="66">
-		<text x="20" y="23it" font="hd_title_36" color="hd_accent" align="c"/>
+		<text x="20" y="23" font="hd_title_36" color="hd_accent" align="c"/>
 		<texture>ui_hud_timer_games</texture>
 	</crow_timer>
 	<crow_timer_text x="852" y="80" width="157" height="67" light_anim="ui_slow_blinking_alpha" la_cyclic="1" la_texture="0" la_text="1" la_alpha="1">
@@ -158,11 +158,11 @@
 	</crow_timer_text>
 
 	<shooting_timer x="869" y="0" width="155" height="66">
-		<text x="20" y="23it" font="hd_title_36" color="hd_accent" align="c"/>
+		<text x="20" y="23" font="hd_title_36" color="hd_accent" align="c"/>
 		<texture>ui_hud_timer_games</texture>
 	</shooting_timer>
 	<shooting_counter  x="433" y="0" width="224" height="46">
-		<text x="2" y="6it" font="hd_title_36" color="hd_accent" align="c"/>
+		<text x="2" y="6" font="hd_title_36" color="hd_accent" align="c"/>
 		<texture>ui_hud_points_count</texture>
 	</shooting_counter>
 	<shooting_get_ready  x="212" y="300" width="600" height="68" complex_mode="1" light_anim="ui_slow_blinking_alpha">
@@ -208,6 +208,9 @@
 	<text font="hd_title_22" color="hd_warning"    align="c"/>
 	</mp_tdm_buy>
 	<can_use_weapon_now x="200" y="70" width="600" height="50" ttl="3">
-			<text font="hd_title_36"  color="hd_sand" align="c">can_use_weapon_now</text>
+			<text font="hd_title_36"  color="hd_sand" align="c">st_can_use_weapon_now</text>
 	</can_use_weapon_now>
+	<nv_tunnel x="0" y="0" width="1024" height="768" stretch="1">
+		<texture>hud\nvg_vignette</texture>
+	</nv_tunnel>
 </header>
