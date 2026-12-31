@@ -12,4 +12,16 @@
 	<string id="quick_use_str_4">
 		<text>$$ACTION_QUICK_USE_4$$</text>
 	</string>
+	<string id="ui_st_buy">
+		<text>Купить</text>
+	</string>
+	<string id="ui_st_sell">
+		<text>Продать</text>
+	</string>
+	<string id="ui_st_take_all_hint">
+		<text>Переместить все вещи в свой рюкзак ($$ACTION_SPRINT_TOGGLE$$)</text>
+	</string>
+	<string id="ui_hd_hud_close">
+		<text>Закрыть</text>
+	</string>
 </string_table>

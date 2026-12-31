@@ -1,0 +1,12 @@
+<w override_target="inventory_upgrade_16.xml">
+	<main x="0" y="0" width="356.5" height="768" override_at="0" override="replace"/>
+	<scheme x="46" y="280" width="276" height="488" override_at="1" override="replace"/>
+	<background x="0" y="0" width="356.5" height="768" stretch="1" override_at="3" override="replace">
+		<texture>ui_inGame2_inventory_backpack_new</texture>
+	</background>
+	<repair_button x="279" y="171" width="47" height="57" stretch="1" override_at="4" override="replace">
+		<window_name>repair_button</window_name>
+		<texture>ui_bt_repair</texture>
+		<hint_text delay="800">ui_repair_button_hint</hint_text>
+	</repair_button>
+</w>

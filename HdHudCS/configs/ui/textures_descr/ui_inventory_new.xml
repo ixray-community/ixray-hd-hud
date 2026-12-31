@@ -15,4 +15,7 @@
 		<texture id="ui_inGame2_inventory_af_block" x="1077" y="717" width="180" height="180"/>
 
 	</file>
+	<file name="ui\ui_addon_inventory_16" scale="2">
+		<texture id="ui_invaddon_trade_cs" x="555" y="921" width="469" height="45" />
+	</file>
 </w>
