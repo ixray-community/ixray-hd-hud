@@ -10,7 +10,7 @@
 			</dist_text>
 		</background>
 
-		<compass x="21" y="14" width="130" height="15" mode="strip" fov="176" heading_bias_deg="0.5" stretch="1">
+		<compass x="21" y="16" width="130" height="11" mode="strip" fov="45" heading_bias_deg="0.5" stretch="1">
 			<texture x="0" y="0" width="4096" height="32" color="hd_secondary">ui_RP2_compass_scale</texture>
 		</compass>
 
